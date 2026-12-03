@@ -40,7 +40,7 @@ export const mustInclude = {
     "2–3 minutes per side",
     "about 8 toasts",
     "brew-SKET-tah",
-    "0sqCPK8Rbcg",
+    "0xJNCIpBn_U",
   ],
   "chana-masala": [
     "15 oz / 425 g",
@@ -61,7 +61,7 @@ export const mustInclude = {
     "about 4 servings",
     "about 20 minutes",
     "CHAH-nah muh-SAH-lah",
-    "RY19rKoJwPA",
+    "2s23_wuJlMc",
   ],
   "peanut-tofu-bowl": [
     "14 oz (396 g)",
@@ -126,7 +126,7 @@ export const mustInclude = {
     "contains wheat",
     "about 30 minutes",
     "Nour Alhoda",
-    "fVt0bhjPHbk",
+    "LxHmRRO-Tlg",
   ],
   "vegan-pesto-pasta": [
     "12 oz (340 g)",
@@ -146,7 +146,7 @@ export const mustInclude = {
     "4 servings",
     "nils9three",
     "Vero Lova",
-    "kkXcp9DoeIk",
+    "QZsGuoYMer0",
   ],
   "vegan-cinnamon-rolls": [
     "2 cups (250 g)",

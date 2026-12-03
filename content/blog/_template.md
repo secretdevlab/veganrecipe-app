@@ -9,7 +9,7 @@ tags:
 hero: /blog/images/your-image.png
 heroAlt: Describe the hero image.
 youtube:
-  - RY19rKoJwPA
+  - 2s23_wuJlMc
 recipes:
   - chana-masala
 tools:

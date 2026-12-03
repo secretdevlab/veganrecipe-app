@@ -107,7 +107,7 @@ export function parseFrontMatter(raw) {
 export function isAffiliateUrl(url) {
   try {
     const host = new URL(url, "https://veganrecipe.app").hostname.toLowerCase();
-    return host === "amzn.to" || /(^|\.)amazon\.[a-z.]+$/.test(host);
+    return host === "amzn.to" || host.endsWith(".amzn.to") || host === "link.amazon" || host.endsWith(".link.amazon") || /(^|\.)amazon\.[a-z.]+$/.test(host);
   } catch {
     return false;
   }
