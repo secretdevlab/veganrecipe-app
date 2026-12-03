@@ -112,7 +112,9 @@ const cname = read("CNAME");
 const css = read("css/site.css");
 
 if (!home.includes(site.channelUrl)) fail("home page is missing the YouTube channel link");
-if (!/voiceovers are AI-generated/i.test(about)) fail("about page must say the voiceovers are AI-generated");
+if (/faceless|AI-generated|AI generated|stock images|stock photos|Pexels|Pixabay/i.test(about)) {
+  fail("about page still mentions a faceless channel, AI, or where the photos come from");
+}
 if (!about.includes(site.channelUrl)) fail("about page is missing the YouTube channel link");
 if (!robots.includes(`Sitemap: ${site.url}/sitemap.xml`) || !robots.includes("Allow: /")) {
   fail("robots.txt must allow crawling and point at the sitemap");

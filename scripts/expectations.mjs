@@ -304,6 +304,9 @@ export const mustExclude = {
 };
 
 export const globalBanned = [
+  "faceless",
+  "ai-generated",
+  "ai generated",
   "our own recipe",
   "our version",
   "house recipe",

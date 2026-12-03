@@ -86,7 +86,7 @@ function documentHtml({
   </main>
   <footer class="site-footer no-print">
     <div class="wrap footer-inner">
-      <p><strong>${escapeHtml(site.name)}</strong> · Voiceovers on the channel are AI-generated.</p>
+      <p><strong>${escapeHtml(site.name)}</strong></p>
       <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="/about/">About this site</a></p>
     </div>
   </footer>
@@ -270,7 +270,7 @@ export function renderRecipe(site, recipe, collection) {
         .join("")}</ul></section>`
     : "";
   const credit = recipe.photoCredit ? `<figcaption class="photo-credit">${escapeHtml(recipe.photoCredit)}</figcaption>` : "";
-  const main = `<article class="recipe">
+  const main = `<article class="recipe wrap">
     <p class="print-url">${escapeHtml(pageUrl(site, `/recipes/${recipe.slug}/`))}</p>
     ${breadcrumbs(crumbItems)}
     <header class="recipe-head">
@@ -632,7 +632,7 @@ export function renderCollection(site, collection, recipes) {
 
 export function renderAbout(site) {
   const path = "/about/";
-  const description = "Just Vegan Recipes is a faceless YouTube channel. The voiceovers are AI-generated. This site holds the full recipe for every video.";
+  const description = "Just Vegan Recipes is a YouTube channel. This site holds the full recipe for every video.";
   const crumbItems = [
     { label: "Home", href: "/" },
     { label: "About", href: path, path },
@@ -654,18 +654,17 @@ export function renderAbout(site) {
       breadcrumbLd(site, crumbItems),
     ],
   };
-  const main = `<article class="prose wrap">
+  const main = `<div class="wrap"><article class="prose">
     ${breadcrumbs(crumbItems)}
     <header class="page-head">
       <p class="eyebrow">${escapeHtml(site.domain)}</p>
       <h1>About</h1>
     </header>
-    <p>Just Vegan Recipes is a faceless YouTube channel. The voiceovers are AI-generated. Each video has a written recipe here, with the same amounts, temperatures, and times, so a video description can link straight to the method.</p>
+    <p>Just Vegan Recipes is a YouTube channel. Each video has a written recipe here, with the same amounts, temperatures, and times, so a video description can link straight to the method.</p>
     <p>Watch the channel: ${externalLink(site.channelUrl, "Just Vegan Recipes on YouTube")}.</p>
     <p>Where a recipe gives a protein figure, that number is an approximate total from <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener noreferrer">USDA FoodData Central<span class="sr-only"> (opens in a new tab)</span></a> for the amounts on the page. It is rounded to the nearest gram and described as “about” that many grams. Brands vary. These pages do not list calories or other nutrition numbers, and they are not medical advice.</p>
-    <p>Photos are stock images from Pexels and Pixabay. A photo credit appears when the photographer is named for that image.</p>
     <p>New recipes are added as videos go up. The recipe file format is documented in the project README for the script that publishes each one.</p>
-  </article>`;
+  </article></div>`;
   return documentHtml({
     site,
     title: `About | ${site.name}`,
@@ -689,12 +688,12 @@ export function renderNotFound(site) {
     url: `${site.url}/404.html`,
     description,
   };
-  const main = `<div class="wrap page-head">
+  const main = `<div class="wrap"><div class="page-head">
     <p class="eyebrow">404</p>
     <h1>That page is not here</h1>
     <p class="lede">${escapeHtml(description)}</p>
     <p><a class="text-link" href="/">Back to the recipes</a></p>
-  </div>`;
+  </div></div>`;
   return documentHtml({
     site,
     title: `Page not found | ${site.name}`,
