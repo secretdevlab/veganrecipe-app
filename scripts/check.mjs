@@ -2,6 +2,8 @@ import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ingredientLine, loadAll, pageUrl, tagSlug } from "./content.mjs";
+import { loadPosts, parseFrontMatter, tagSlug as blogTag } from "./blog.mjs";
+import { renderPost } from "./blog-render.mjs";
 import { collectionMustInclude, globalBanned, mustExclude, mustInclude } from "./expectations.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -63,6 +65,9 @@ const ALLOWED_HOSTS = new Set([
   "jissn.biomedcentral.com",
   "schema.org",
   "www.googletagmanager.com",
+  "www.amazon.com",
+  "amazon.com",
+  "amzn.to",
 ]);
 
 function assertUrls(html, where) {
@@ -132,6 +137,44 @@ if (!home.includes('alt="Just Vegan Recipes"') || !home.includes('src="/logo.png
 }
 if (!home.includes('href="/favicon.ico"') || !home.includes('href="/site.webmanifest"')) {
   fail("favicon links are missing");
+}
+if (!home.includes('href="/blog/"') || !home.includes("Latest articles")) fail("home page is missing the blog");
+if (!home.includes("As an Amazon Associate I earn from qualifying purchases.")) {
+  fail("footer is missing the Amazon Associate line");
+}
+if (!home.includes('href="/disclosure/"')) fail("footer is missing the disclosure link");
+const disclosure = read("disclosure/index.html");
+if (!disclosure.includes("Amazon Services LLC Associates Program")) fail("disclosure page is incomplete");
+const blogIndex = read("blog/index.html");
+const blogPost = read("blog/stocking-a-vegan-pantry/index.html");
+const feed = read("blog/feed.xml");
+if (!blogIndex.includes("Beginner") || !blogIndex.includes("Stocking a Vegan Pantry")) fail("blog index is missing the sample post");
+if (!blogPost.includes("youtube-nocookie.com/embed/RY19rKoJwPA")) fail("sample post is missing the YouTube embed");
+if (!blogPost.includes("/recipes/chana-masala/")) fail("sample post is missing a recipe link");
+if (!blogPost.includes('rel="canonical"')) fail("sample post is missing a canonical URL");
+if (!blogPost.includes("BlogPosting")) fail("sample post is missing Article JSON-LD");
+if (!feed.includes("<rss") || !feed.includes("stocking-a-vegan-pantry")) fail("blog feed is missing the sample post");
+if (/\bAI\b|ai-generated|artificial intelligence/i.test(blogPost)) fail("blog post mentions AI");
+const posts = loadPosts(root, recipeBySlug);
+if (posts.length < 1) fail("no blog posts were loaded");
+const templateRaw = readFileSync(join(root, "content", "blog", "_template.md"), "utf8");
+const template = parseFrontMatter(templateRaw);
+if (!template.data.products?.length || !template.data.tools?.length || !template.data.recipe?.title) {
+  fail("blog template is missing products, tools, or an embedded recipe");
+}
+const fixtureHtml = renderPost(site, {
+  ...posts[0],
+  affiliate: true,
+  products: [{ name: "Example oats", url: "https://www.amazon.com/dp/EXAMPLE", note: "A note" }],
+  tools: [{ name: "Example pot", url: "https://www.amazon.com/dp/EXAMPLE2", note: "" }],
+  recipe: template.data.recipe,
+  youtube: ["RY19rKoJwPA"],
+}, recipes, []);
+if (!fixtureHtml.includes('rel="sponsored nofollow noopener"')) fail("affiliate links are missing sponsored rel");
+if (!fixtureHtml.includes("Shop this post") || !fixtureHtml.includes("Kitchen tools")) fail("product sections are missing");
+if (!fixtureHtml.includes("This post contains affiliate links.")) fail("affiliate disclosure is missing on a post with products");
+if (!fixtureHtml.includes('"@type":"Recipe"') && !fixtureHtml.includes('"@type": "Recipe"')) {
+  fail("embedded recipe is missing Recipe JSON-LD");
 }
 
 const htmlFiles = [];
@@ -300,6 +343,11 @@ const expectedLocs = new Set([
   ...recipes.map((recipe) => pageUrl(site, `/recipes/${recipe.slug}/`)),
   ...collections.map((collection) => pageUrl(site, `/collections/${collection.slug}/`)),
   ...site.tags.map((tag) => pageUrl(site, `/tags/${tagSlug(tag.name)}/`)),
+  pageUrl(site, "/blog/"),
+  pageUrl(site, "/disclosure/"),
+  ...posts.map((post) => pageUrl(site, `/blog/${post.slug}/`)),
+  ...[...new Set(posts.map((post) => post.category))].map((category) => pageUrl(site, `/blog/category/${blogTag(category)}/`)),
+  ...[...new Set(posts.flatMap((post) => post.tags))].map((tag) => pageUrl(site, `/blog/tag/${blogTag(tag)}/`)),
 ]);
 for (const loc of expectedLocs) {
   if (!sitemapLocs.includes(loc)) fail(`sitemap is missing ${loc}`);

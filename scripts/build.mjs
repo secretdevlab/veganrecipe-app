@@ -1,7 +1,9 @@
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadAll, pageUrl, tagSlug } from "./content.mjs";
+import { loadPosts, paginate, tagSlug as blogTag } from "./blog.mjs";
+import { latestArticlesHtml, renderBlogIndex, renderDisclosure, renderFeed, renderPost } from "./blog-render.mjs";
 import {
   renderAbout,
   renderCollection,
@@ -16,6 +18,7 @@ import {
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "_site");
 const { site, recipes, collections } = loadAll(root);
+const posts = loadPosts(root, new Set(recipes.map((recipe) => recipe.slug)));
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, "css"), { recursive: true });
@@ -27,9 +30,54 @@ function write(relativePath, contents) {
   writeFileSync(file, contents);
 }
 
-write("index.html", renderHome(site, recipes, collections));
+write("index.html", renderHome(site, recipes, collections, latestArticlesHtml(posts)));
 write("about/index.html", renderAbout(site));
 write("404.html", renderNotFound(site));
+write("disclosure/index.html", renderDisclosure(site));
+
+const blogLede = "Practical notes on vegan cooking, groceries, and the recipes from the channel.";
+function writeBlogList(basePath, list, heading, lede, activeCategory) {
+  const { pages } = paginate(list, 1);
+  for (let page = 1; page <= pages; page += 1) {
+    const slice = paginate(list, page);
+    const relative = page === 1 ? `${basePath}index.html` : `${basePath}page/${page}/index.html`;
+    write(relative.replace(/^\//, ""), renderBlogIndex(site, {
+      posts: slice.posts,
+      page,
+      pages,
+      heading,
+      lede,
+      path: basePath,
+      activeCategory,
+    }));
+  }
+}
+writeBlogList("/blog/", posts, "Blog", blogLede, "all");
+const categories = [...new Set(posts.map((post) => post.category))];
+for (const category of categories) {
+  writeBlogList(
+    `/blog/category/${blogTag(category)}/`,
+    posts.filter((post) => post.category === category),
+    category,
+    `${category} articles from Just Vegan Recipes.`,
+    category,
+  );
+}
+const blogTags = [...new Set(posts.flatMap((post) => post.tags))];
+for (const tag of blogTags) {
+  writeBlogList(
+    `/blog/tag/${blogTag(tag)}/`,
+    posts.filter((post) => post.tags.includes(tag)),
+    tag,
+    `Articles tagged ${tag}.`,
+    null,
+  );
+}
+for (const post of posts) {
+  const related = posts.filter((item) => item.slug !== post.slug && item.category === post.category).slice(0, 3);
+  write(`blog/${post.slug}/index.html`, renderPost(site, post, recipes, related));
+}
+write("blog/feed.xml", renderFeed(site, posts));
 
 for (const recipe of recipes) {
   const collection = collections.find((item) => item.slug === recipe.collection) ?? null;
@@ -50,7 +98,21 @@ for (const tag of site.tags) {
 }
 
 const latest = recipes.map((recipe) => recipe.datePublished).sort().at(-1);
-const urls = [{ path: "/", lastmod: latest }, { path: "/about/", lastmod: latest }];
+const urls = [
+  { path: "/", lastmod: latest },
+  { path: "/about/", lastmod: latest },
+  { path: "/disclosure/", lastmod: posts[0]?.date || latest },
+  { path: "/blog/", lastmod: posts[0]?.date || latest },
+];
+for (const post of posts) urls.push({ path: `/blog/${post.slug}/`, lastmod: post.date });
+for (const category of categories) {
+  const members = posts.filter((post) => post.category === category);
+  urls.push({ path: `/blog/category/${blogTag(category)}/`, lastmod: members[0]?.date || latest });
+}
+for (const tag of blogTags) {
+  const members = posts.filter((post) => post.tags.includes(tag));
+  urls.push({ path: `/blog/tag/${blogTag(tag)}/`, lastmod: members[0]?.date || latest });
+}
 for (const recipe of recipes) urls.push({ path: `/recipes/${recipe.slug}/`, lastmod: recipe.datePublished });
 for (const collection of collections) {
   urls.push({ path: `/collections/${collection.slug}/`, lastmod: collection.datePublished });
@@ -71,6 +133,9 @@ write("robots.txt", renderRobots(site));
 write("CNAME", `${site.domain}\n`);
 
 cpSync(join(root, "assets", "images"), join(out, "images"), { recursive: true });
+if (existsSync(join(root, "content", "blog", "images"))) {
+  cpSync(join(root, "content", "blog", "images"), join(out, "blog", "images"), { recursive: true });
+}
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
