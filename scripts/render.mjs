@@ -7,13 +7,6 @@ import {
   tagSlug,
 } from "./content.mjs";
 
-const LOGO = `<svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
-  <rect width="32" height="32" rx="8" fill="#c24b2a"/>
-  <path d="M16 6.2c.5 2.4 1.4 3.5 3 4-1.8.7-2.5 2-2.9 3.8-.5-1.8-1.2-3.1-3-3.8 1.6-.5 2.5-1.6 2.9-4z" fill="#e7f3df"/>
-  <ellipse cx="16" cy="20.2" rx="7.2" ry="6.2" fill="#fff8f1"/>
-  <path d="M12.4 20.2c1 .9 2.5 1.4 4.1 1.3" fill="none" stroke="#c24b2a" stroke-width="1.4" stroke-linecap="round"/>
-</svg>`;
-
 function externalLink(href, label) {
   return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
 }
@@ -66,7 +59,11 @@ function documentHtml({
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${escapeHtml(imageUrl)}">
   <meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
@@ -76,7 +73,7 @@ function documentHtml({
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header no-print">
     <div class="wrap header-inner">
-      <a class="brand" href="/">${LOGO}<span>${escapeHtml(site.name)}</span></a>
+      <a class="brand" href="/"><img class="brand-logo" src="/logo.png" width="362" height="249" alt="Just Vegan Recipes"></a>
       <nav aria-label="Primary">
         <a href="/"${recipesCurrent}>Recipes</a>
         <a href="/about/"${aboutCurrent}>About</a>
