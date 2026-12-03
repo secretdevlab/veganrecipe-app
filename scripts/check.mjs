@@ -62,6 +62,7 @@ const ALLOWED_HOSTS = new Set([
   "fdc.nal.usda.gov",
   "jissn.biomedcentral.com",
   "schema.org",
+  "www.googletagmanager.com",
 ]);
 
 function assertUrls(html, where) {
