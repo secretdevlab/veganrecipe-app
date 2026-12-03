@@ -1,0 +1,85 @@
+{
+  "slug": "crispy-roasted-chickpeas",
+  "title": "Crispy Roasted Chickpeas",
+  "description": "Canned chickpeas roasted at 400°F (200°C) with garlic powder until crisp. Two snack servings in about 30 minutes, about 11 grams of protein per serving.",
+  "seriesOrder": 5,
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "cookLabel": "20–25 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "About 30 minutes. Roast 20–25 minutes at 400°F (200°C). They crisp more as they cool.",
+  "temperatures": [
+    "400°F (200°C)"
+  ],
+  "tags": [
+    "High-protein",
+    "Appetizers & snacks"
+  ],
+  "category": "Snack",
+  "keywords": [
+    "vegan",
+    "chickpeas",
+    "roasted",
+    "sheet pan"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 can (15 oz)",
+      "item": "chickpeas, drained and rinsed (about 1 1/2 cups)"
+    },
+    {
+      "amount": "1 Tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F (200°C). Pat the chickpeas very dry with a towel.",
+    "Toss the chickpeas with the oil, garlic powder, salt, and pepper. Spread them on a sheet pan.",
+    "Roast 20–25 minutes, shaking the pan halfway, until crisp. They crisp more as they cool."
+  ],
+  "notes": [
+    "This snack is one of five meals in the long video. The protein figure is for one serving, half of the batch."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 11 grams of protein",
+    "proteinContent": "11 g",
+    "scope": "per serving",
+    "caveat": "USDA FoodData Central reference for half of this batch, rounded to the nearest gram. Brands vary.",
+    "sources": [
+      {
+        "fdcId": "173757",
+        "name": "Chickpeas, mature seeds, cooked, boiled, without salt",
+        "amount": "123 g per serving",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173757/nutrients"
+      }
+    ]
+  },
+  "yield": "2 snack servings",
+  "datePublished": "2026-12-02",
+  "image": "/images/CsOiL4mkOsQ.jpg",
+  "imageAlt": "Video thumbnail showing a turmeric tofu skillet with mushrooms, spinach, tomatoes, and toast, beside folded tacos.",
+  "photoCredit": "Video thumbnail. Food photography via Pexels (Nic Wood; Polina Tankilevitch).",
+  "collection": "high-protein-vegan-meals",
+  "video": {
+    "id": "CsOiL4mkOsQ",
+    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
+    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
+    "uploadDate": "2026-12-02",
+    "duration": "PT8M16S",
+    "type": "long",
+    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  }
+}

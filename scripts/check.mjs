@@ -1,0 +1,314 @@
+import { readFileSync, existsSync, readdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { ingredientLine, loadAll, pageUrl, tagSlug } from "./content.mjs";
+import { collectionMustInclude, globalBanned, mustExclude, mustInclude } from "./expectations.mjs";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const out = join(root, "_site");
+const errors = [];
+
+function fail(message) {
+  errors.push(message);
+}
+
+function decode(html) {
+  return html
+    .replaceAll("&amp;", "&")
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"')
+    .replaceAll("&#39;", "'");
+}
+
+function read(relativePath) {
+  const file = join(out, relativePath);
+  if (!existsSync(file)) {
+    fail(`missing ${relativePath}`);
+    return "";
+  }
+  return readFileSync(file, "utf8");
+}
+
+function extractJsonLd(html) {
+  const blocks = [];
+  const re = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
+  let match;
+  while ((match = re.exec(html))) {
+    try {
+      blocks.push(JSON.parse(match[1]));
+    } catch (error) {
+      fail(`JSON-LD did not parse: ${error.message}`);
+    }
+  }
+  return blocks;
+}
+
+function nodesOf(data, type) {
+  const graph = data["@graph"] || [data];
+  return graph.filter((node) => node["@type"] === type);
+}
+
+function walkStrings(value, fn) {
+  if (typeof value === "string") fn(value);
+  else if (Array.isArray(value)) value.forEach((item) => walkStrings(item, fn));
+  else if (value && typeof value === "object") Object.values(value).forEach((item) => walkStrings(item, fn));
+}
+
+const ALLOWED_HOSTS = new Set([
+  "veganrecipe.app",
+  "www.youtube.com",
+  "www.youtube-nocookie.com",
+  "fdc.nal.usda.gov",
+  "jissn.biomedcentral.com",
+  "schema.org",
+]);
+
+function assertUrls(html, where) {
+  const found = new Set();
+  for (const match of html.matchAll(/(?:href|src|content)="(https?:\/\/[^"]+)"/g)) found.add(match[1]);
+  for (const block of extractJsonLd(html)) {
+    walkStrings(block, (value) => {
+      if (value.startsWith("http://") || value.startsWith("https://")) found.add(value);
+    });
+  }
+  for (const url of found) {
+    let parsed;
+    try {
+      parsed = new URL(url);
+    } catch {
+      fail(`${where} has an unparseable URL ${url}`);
+      continue;
+    }
+    if (parsed.protocol !== "https:") fail(`${where} uses a non-HTTPS URL ${url}`);
+    if (!ALLOWED_HOSTS.has(parsed.hostname)) fail(`${where} links to unexpected host ${parsed.hostname} (${url})`);
+  }
+}
+
+function assertTemps(text, where) {
+  const leftover = text.replace(/\d+°F \(\d+°C\)/g, "");
+  if (leftover.includes("°F") || leftover.includes("°C")) {
+    fail(`${where} has a temperature that is not Fahrenheit then Celsius`);
+  }
+}
+
+if (!existsSync(out)) fail("_site is missing. Run node scripts/build.mjs first.");
+
+const { site, recipes, collections } = loadAll(root);
+const recipeBySlug = new Map(recipes.map((recipe) => [recipe.slug, recipe]));
+
+for (const slug of Object.keys(mustInclude)) {
+  if (!recipeBySlug.has(slug)) fail(`seed recipe ${slug} is missing from recipes/`);
+}
+for (const recipe of recipes) {
+  if (!mustInclude[recipe.slug]) fail(`recipe ${recipe.slug} has no lock expectation list`);
+}
+
+const home = read("index.html");
+const about = read("about/index.html");
+const robots = read("robots.txt");
+const sitemap = read("sitemap.xml");
+const cname = read("CNAME");
+const css = read("css/site.css");
+
+if (!home.includes(site.channelUrl)) fail("home page is missing the YouTube channel link");
+if (!/voiceovers are AI-generated/i.test(about)) fail("about page must say the voiceovers are AI-generated");
+if (!about.includes(site.channelUrl)) fail("about page is missing the YouTube channel link");
+if (!robots.includes(`Sitemap: ${site.url}/sitemap.xml`) || !robots.includes("Allow: /")) {
+  fail("robots.txt must allow crawling and point at the sitemap");
+}
+if (cname.trim() !== site.domain) fail(`CNAME must be ${site.domain}`);
+if (!css.includes("@media print") || !css.includes(".video-block") || !css.includes("prefers-reduced-motion")) {
+  fail("stylesheet is missing print or reduced-motion rules");
+}
+if (!existsSync(join(out, "favicon.svg")) || !existsSync(join(out, "js/home.js"))) {
+  fail("favicon or home script was not copied");
+}
+
+const htmlFiles = [];
+function collectHtml(dir, prefix = "") {
+  for (const name of readdirSync(dir, { withFileTypes: true })) {
+    const relative = prefix ? `${prefix}/${name.name}` : name.name;
+    if (name.isDirectory()) collectHtml(join(dir, name.name), relative);
+    else if (name.name.endsWith(".html")) htmlFiles.push(relative);
+  }
+}
+collectHtml(out);
+
+const bannedScan = htmlFiles.map((file) => decode(read(file))).join("\n");
+for (const phrase of globalBanned) {
+  if (bannedScan.toLowerCase().includes(phrase.toLowerCase())) fail(`published HTML contains "${phrase}"`);
+}
+
+for (const recipe of recipes) {
+  const relative = `recipes/${recipe.slug}/index.html`;
+  const html = read(relative);
+  const text = decode(html);
+  if (!html.includes(`<link rel="canonical" href="${pageUrl(site, `/recipes/${recipe.slug}/`)}">`)) {
+    fail(`${recipe.slug} is missing its canonical URL`);
+  }
+  for (const key of ["og:title", "og:description", "og:image", "og:url", "og:type", "twitter:card"]) {
+    if (!html.includes(`property="${key}"`) && !html.includes(`name="${key}"`)) {
+      fail(`${recipe.slug} is missing ${key}`);
+    }
+  }
+  if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
+  if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  if (!html.includes('onclick="window.print()"')) fail(`${recipe.slug} is missing a print button`);
+  if (!html.includes(">Ingredients<") || !html.includes(">Steps<")) fail(`${recipe.slug} is missing ingredients or steps`);
+  for (const line of recipe.ingredients.map(ingredientLine)) {
+    if (!text.includes(line)) fail(`${recipe.slug} page is missing ingredient "${line}"`);
+  }
+  recipe.steps.forEach((step, index) => {
+    if (!text.includes(step)) fail(`${recipe.slug} page is missing step ${index + 1}`);
+  });
+  if (!text.includes(recipe.timeSummary)) fail(`${recipe.slug} is missing its time summary`);
+  if (recipe.photoCredit && !text.includes(recipe.photoCredit)) fail(`${recipe.slug} is missing its photo credit`);
+  for (const phrase of mustInclude[recipe.slug]) {
+    if (!text.includes(phrase)) fail(`${recipe.slug} is missing locked text: ${phrase}`);
+  }
+  for (const phrase of mustExclude[recipe.slug] ?? []) {
+    if (text.toLowerCase().includes(phrase.toLowerCase())) fail(`${recipe.slug} includes excluded text: ${phrase}`);
+  }
+  if (/\bcalories\b/i.test(text) || /\bkcal\b/i.test(text)) fail(`${recipe.slug} invents a calorie figure or mentions calories`);
+  assertTemps(text, recipe.slug);
+  assertUrls(html, recipe.slug);
+
+  const blocks = extractJsonLd(html);
+  if (blocks.length !== 1) fail(`${recipe.slug} should have one JSON-LD block`);
+  const block = blocks[0];
+  if (block?.["@context"] !== "https://schema.org") fail(`${recipe.slug} JSON-LD @context is wrong`);
+  const recipeNodes = block ? nodesOf(block, "Recipe") : [];
+  const crumbs = block ? nodesOf(block, "BreadcrumbList") : [];
+  if (recipeNodes.length !== 1) fail(`${recipe.slug} JSON-LD needs one Recipe`);
+  if (crumbs.length !== 1) fail(`${recipe.slug} JSON-LD needs one BreadcrumbList`);
+  const node = recipeNodes[0] || {};
+  if (node.name !== recipe.title) fail(`${recipe.slug} JSON-LD name mismatch`);
+  if (node.description !== recipe.description) fail(`${recipe.slug} JSON-LD description mismatch`);
+  if (node.datePublished !== recipe.datePublished) fail(`${recipe.slug} JSON-LD date mismatch`);
+  if (node.totalTime !== recipe.totalTime) fail(`${recipe.slug} JSON-LD totalTime mismatch`);
+  const hasPrep = Object.hasOwn(node, "prepTime");
+  const hasCook = Object.hasOwn(node, "cookTime");
+  if (hasPrep !== hasCook) fail(`${recipe.slug} JSON-LD sets prepTime and cookTime separately`);
+  if (recipe.prepTime || recipe.cookTime) {
+    if (node.prepTime !== recipe.prepTime || node.cookTime !== recipe.cookTime) {
+      fail(`${recipe.slug} JSON-LD prep/cook times do not match`);
+    }
+  } else if (hasPrep || hasCook) {
+    fail(`${recipe.slug} JSON-LD includes a prep or cook time that was not paired in the data`);
+  }
+  const yieldValues = Array.isArray(node.recipeYield) ? node.recipeYield : [node.recipeYield];
+  if (!yieldValues.includes(recipe.yield) || !yieldValues.includes(String(recipe.yieldCount))) {
+    fail(`${recipe.slug} JSON-LD recipeYield is missing the count or the yield text`);
+  }
+  const expectedLines = recipe.ingredients.map(ingredientLine);
+  if (JSON.stringify(node.recipeIngredient) !== JSON.stringify(expectedLines)) {
+    fail(`${recipe.slug} JSON-LD ingredients do not match the page data`);
+  }
+  const instructionText = (node.recipeInstructions || []).map((step) => step.text);
+  if (JSON.stringify(instructionText) !== JSON.stringify(recipe.steps)) {
+    fail(`${recipe.slug} JSON-LD steps do not match the page data`);
+  }
+  if ((node.recipeInstructions || []).some((step) => /^\s*step\s+\d+/i.test(step.text || ""))) {
+    fail(`${recipe.slug} JSON-LD steps include a step number`);
+  }
+  const imageUrl = node.image?.[0]?.url;
+  if (imageUrl !== `${site.url}${recipe.image}`) fail(`${recipe.slug} JSON-LD image URL is wrong`);
+  if (node.video?.["@type"] !== "VideoObject") fail(`${recipe.slug} JSON-LD is missing VideoObject`);
+  if (node.video?.embedUrl !== `https://www.youtube.com/embed/${recipe.video.id}`) {
+    fail(`${recipe.slug} JSON-LD embedUrl is wrong`);
+  }
+  for (const key of ["name", "description", "thumbnailUrl", "uploadDate", "duration"]) {
+    if (!node.video?.[key]) fail(`${recipe.slug} JSON-LD video is missing ${key}`);
+  }
+  if (node.video?.name !== recipe.video.title) fail(`${recipe.slug} JSON-LD video name mismatch`);
+  if (node.video?.uploadDate !== recipe.video.uploadDate) fail(`${recipe.slug} JSON-LD uploadDate mismatch`);
+  if (node.video?.duration !== recipe.video.duration) fail(`${recipe.slug} JSON-LD video duration mismatch`);
+  if (node.author?.name !== site.name) fail(`${recipe.slug} JSON-LD author mismatch`);
+  if (node.suitableForDiet !== "https://schema.org/VeganDiet") fail(`${recipe.slug} JSON-LD diet mismatch`);
+  if (recipe.nutrition) {
+    if (node.nutrition?.proteinContent !== recipe.nutrition.proteinContent) {
+      fail(`${recipe.slug} JSON-LD proteinContent mismatch`);
+    }
+    if (node.nutrition?.calories || node.nutrition?.fatContent || node.nutrition?.carbohydrateContent) {
+      fail(`${recipe.slug} JSON-LD includes nutrition that was not locked`);
+    }
+    if (!text.includes(recipe.nutrition.proteinLabel)) fail(`${recipe.slug} is missing the protein sentence`);
+  } else if (node.nutrition) {
+    fail(`${recipe.slug} JSON-LD has nutrition that the recipe does not`);
+  }
+  if (JSON.stringify(node).includes("calories")) fail(`${recipe.slug} JSON-LD mentions calories`);
+}
+
+if (collections.length !== 1) fail("expected one collection page");
+for (const collection of collections) {
+  const relative = `collections/${collection.slug}/index.html`;
+  const html = read(relative);
+  const text = decode(html);
+  if (!html.includes(`youtube-nocookie.com/embed/${collection.video.id}`)) {
+    fail("collection page does not embed the long video");
+  }
+  for (const phrase of collectionMustInclude) {
+    if (!text.includes(phrase)) fail(`collection page is missing locked text: ${phrase}`);
+  }
+  for (const slug of collection.recipes) {
+    if (!html.includes(`/recipes/${slug}/`)) fail(`collection page does not link to ${slug}`);
+  }
+  const blocks = extractJsonLd(html);
+  const page = blocks[0] ? nodesOf(blocks[0], "CollectionPage") : [];
+  const list = blocks[0] ? nodesOf(blocks[0], "ItemList") : [];
+  if (page.length !== 1 || list.length !== 1) fail("collection JSON-LD needs CollectionPage and ItemList");
+  if (page[0]?.video?.["@type"] !== "VideoObject") fail("collection JSON-LD is missing VideoObject");
+  if (page[0]?.video?.embedUrl !== `https://www.youtube.com/embed/${collection.video.id}`) {
+    fail("collection JSON-LD embedUrl is wrong");
+  }
+  if (list[0]?.itemListElement?.length !== collection.recipes.length) {
+    fail("collection ItemList length does not match the recipes");
+  }
+  assertUrls(html, collection.slug);
+  assertTemps(text, collection.slug);
+  if (/\bcalories\b/i.test(text)) fail("collection page mentions calories");
+}
+
+const homeBlocks = extractJsonLd(home);
+const homeList = homeBlocks[0] ? nodesOf(homeBlocks[0], "ItemList") : [];
+const homeSite = homeBlocks[0] ? nodesOf(homeBlocks[0], "WebSite") : [];
+if (homeSite.length !== 1) fail("home JSON-LD needs a WebSite");
+if (homeList[0]?.itemListElement?.length !== recipes.length) fail("home ItemList does not list every recipe");
+if (!home.includes('id="q"') || !home.includes('type="search"')) fail("home page is missing search");
+for (const tag of site.tags) {
+  const path = `tags/${tagSlug(tag.name)}/index.html`;
+  const html = read(path);
+  if (!html.includes(`<h1>${tag.name}</h1>`) && !html.includes(`<h1>${tag.name.replaceAll("&", "&amp;")}</h1>`)) {
+    fail(`tag page ${tag.name} is missing its heading`);
+  }
+}
+
+const sitemapLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+const expectedLocs = new Set([
+  pageUrl(site, "/"),
+  pageUrl(site, "/about/"),
+  ...recipes.map((recipe) => pageUrl(site, `/recipes/${recipe.slug}/`)),
+  ...collections.map((collection) => pageUrl(site, `/collections/${collection.slug}/`)),
+  ...site.tags.map((tag) => pageUrl(site, `/tags/${tagSlug(tag.name)}/`)),
+]);
+for (const loc of expectedLocs) {
+  if (!sitemapLocs.includes(loc)) fail(`sitemap is missing ${loc}`);
+}
+if (sitemapLocs.length !== expectedLocs.size) fail("sitemap has unexpected URLs");
+
+for (const recipe of recipes) {
+  if (!existsSync(join(out, "images", `${recipe.video.id}.jpg`))) {
+    fail(`built image missing for ${recipe.video.id}`);
+  }
+}
+
+if (htmlFiles.length === 0) fail("no HTML pages were built");
+
+if (errors.length) {
+  console.error(`Check failed with ${errors.length} problem${errors.length === 1 ? "" : "s"}:`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`Checked ${recipes.length} recipe pages, ${collections.length} collection, ${site.tags.length} categories, and JSON-LD.`);

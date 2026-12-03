@@ -1,0 +1,141 @@
+{
+  "slug": "chocolate-peanut-smoothie",
+  "title": "Post-Workout Chocolate Peanut Smoothie",
+  "description": "Chocolate peanut smoothie with unsweetened soy milk, silken tofu, and hemp seeds. One large glass, about 5 minutes, about 33 grams of protein, and no protein powder.",
+  "datePublished": "2026-12-01",
+  "yield": "1 large glass (about 2 to 2 1/4 cups)",
+  "yieldLabel": "1 glass",
+  "yieldCount": 1,
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "5 min",
+  "timeSummary": "About 5 minutes active time. No stove, no soak, and no rest. Blend about 45–60 seconds.",
+  "tags": [
+    "High-protein",
+    "Drinks"
+  ],
+  "category": "Drink",
+  "keywords": [
+    "vegan",
+    "no protein powder",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 large (136 g)",
+      "item": "frozen banana, peeled and broken into chunks"
+    },
+    {
+      "amount": "1 cup (244 g)",
+      "item": "unsweetened soy milk"
+    },
+    {
+      "amount": "150 g",
+      "item": "soft silken tofu"
+    },
+    {
+      "amount": "2 Tbsp (32 g)",
+      "item": "natural peanut butter, smooth and unsweetened"
+    },
+    {
+      "amount": "2 Tbsp (20 g)",
+      "item": "hulled hemp seeds"
+    },
+    {
+      "amount": "1 Tbsp (5.4 g)",
+      "item": "unsweetened cocoa powder"
+    },
+    {
+      "amount": "2 (48 g)",
+      "item": "Medjool dates, pitted"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "vanilla extract"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt"
+    },
+    {
+      "amount": "4",
+      "item": "ice cubes"
+    }
+  ],
+  "steps": [
+    "Add the unsweetened soy milk and the silken tofu to a blender.",
+    "Add the frozen banana chunks, peanut butter, hemp seeds, cocoa powder, pitted Medjool dates, vanilla extract, salt, and ice cubes.",
+    "Blend on high until completely smooth, about 45–60 seconds, stopping once to scrape the jar if needed.",
+    "Pour into a tall glass and drink right away."
+  ],
+  "notes": [
+    "Drain any packing water from the tofu. Use soft silken tofu, the spoonable kind, not firm or extra-firm.",
+    "Use plain unsweetened soy milk. The protein figure is for unsweetened soy milk.",
+    "Use peanut butter made from peanuts, with no honey. If the jar is already salted, taste before adding the pinch of salt.",
+    "If the dates are very dry, an optional soak in a little hot water for 5 minutes, then a drain, can soften them before blending.",
+    "No protein powder. A scoop would mean this protein figure no longer applies.",
+    "Use plain vanilla extract, not a dairy creamer, and plain cocoa, not a drinking-chocolate mix."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 33 grams of protein",
+    "proteinContent": "33 g",
+    "scope": "per glass",
+    "caveat": "USDA FoodData Central reference for these amounts, rounded to the nearest gram. Brands vary. Vanilla, salt, and ice are not included in the total.",
+    "sources": [
+      {
+        "fdcId": "2705405",
+        "name": "Soy milk, unsweetened",
+        "amount": "1 cup (244 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2705405/nutrients"
+      },
+      {
+        "fdcId": "174292",
+        "name": "Tofu, silken, soft",
+        "amount": "150 g",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174292/nutrients"
+      },
+      {
+        "fdcId": "172470",
+        "name": "Peanut butter, smooth style, without salt",
+        "amount": "2 Tbsp (32 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172470/nutrients"
+      },
+      {
+        "fdcId": "170148",
+        "name": "Seeds, hemp seed, hulled",
+        "amount": "2 Tbsp (20 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170148/nutrients"
+      },
+      {
+        "fdcId": "169593",
+        "name": "Cocoa, dry powder, unsweetened",
+        "amount": "1 Tbsp (5.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169593/nutrients"
+      },
+      {
+        "fdcId": "173944",
+        "name": "Bananas, raw",
+        "amount": "1 large (136 g), frozen",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+      },
+      {
+        "fdcId": "168191",
+        "name": "Dates, medjool",
+        "amount": "2 pitted (48 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168191/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "q4mOA2EHhZI",
+    "title": "This Vegan Smoothie Has 33g of Protein | No Powder",
+    "url": "https://www.youtube.com/watch?v=q4mOA2EHhZI",
+    "uploadDate": "2026-12-01",
+    "duration": "PT46S",
+    "type": "short",
+    "description": "Chocolate peanut smoothie with unsweetened soy milk, silken tofu, and hemp seeds. One large glass, about 5 minutes, about 33 grams of protein, and no protein powder."
+  },
+  "image": "/images/q4mOA2EHhZI.jpg",
+  "imageAlt": "Video thumbnail of a chocolate smoothie in a ribbed glass on a cocoa-dusted surface."
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "turmeric-tofu-breakfast-skillet",
+  "title": "Turmeric Tofu Breakfast Skillet",
+  "description": "Golden extra-firm tofu with mushrooms, spinach, and cherry tomatoes, served with whole-wheat toast. Two servings in about 20 minutes, about 30 grams of protein per serving.",
+  "seriesOrder": 2,
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "About 20 minutes.",
+  "tags": [
+    "High-protein",
+    "Breakfast"
+  ],
+  "category": "Breakfast",
+  "keywords": [
+    "vegan",
+    "tofu",
+    "mushrooms",
+    "spinach"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 block (14 oz / 396 g)",
+      "item": "extra-firm tofu"
+    },
+    {
+      "amount": "8 oz (227 g)",
+      "item": "white mushrooms, sliced"
+    },
+    {
+      "amount": "3 cups (90 g)",
+      "item": "baby spinach"
+    },
+    {
+      "amount": "10",
+      "item": "cherry tomatoes, halved"
+    },
+    {
+      "amount": "1 Tbsp",
+      "item": "soy sauce"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "ground turmeric"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "2 slices",
+      "item": "whole-wheat bread, toasted"
+    },
+    {
+      "amount": "2 Tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "",
+      "item": "Salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Pat the tofu dry with a towel and cut it into 3/4-inch cubes.",
+    "Heat 1 Tbsp oil in a large nonstick skillet over medium-high heat. Cook the tofu 8–10 minutes, turning, until golden. Sprinkle on the turmeric, garlic powder, and soy sauce, toss 1 minute, then move the tofu to a plate.",
+    "Add the other 1 Tbsp oil and the mushrooms. Cook about 5 minutes, until browned. Add the tomatoes for 2 minutes, then the spinach until just wilted, about 1 minute.",
+    "Return the tofu, season with salt and pepper, and serve with the toast."
+  ],
+  "notes": [
+    "Contains soy and wheat. Choose a whole-wheat loaf with no milk, eggs, or honey.",
+    "Use soy sauce, not fish sauce.",
+    "This skillet is one of five meals in the long video. The protein figure is for one serving, half of this batch."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 30 grams of protein",
+    "proteinContent": "30 g",
+    "scope": "per serving",
+    "caveat": "USDA FoodData Central reference for half of this batch, rounded to the nearest gram. Brands vary. Turmeric, garlic powder, oil, salt, and pepper are not included.",
+    "sources": [
+      {
+        "fdcId": "174290",
+        "name": "Tofu, extra firm, prepared with nigari",
+        "amount": "198 g (half the block)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174290/nutrients"
+      },
+      {
+        "fdcId": "169251",
+        "name": "Mushrooms, white, raw",
+        "amount": "113.5 g (half of 8 oz)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169251/nutrients"
+      },
+      {
+        "fdcId": "168462",
+        "name": "Spinach, raw",
+        "amount": "45 g (1 1/2 cups)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168462/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "85 g (5 cherry tomatoes)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      },
+      {
+        "fdcId": "174277",
+        "name": "Soy sauce made from soy and wheat (shoyu)",
+        "amount": "8 g (half of 1 Tbsp)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174277/nutrients"
+      },
+      {
+        "fdcId": "172688",
+        "name": "Bread, whole-wheat, commercially prepared",
+        "amount": "32 g (1 slice)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172688/nutrients"
+      }
+    ]
+  },
+  "yield": "2 servings",
+  "datePublished": "2026-12-02",
+  "image": "/images/CsOiL4mkOsQ.jpg",
+  "imageAlt": "Video thumbnail showing a turmeric tofu skillet with mushrooms, spinach, tomatoes, and toast, beside folded tacos.",
+  "photoCredit": "Video thumbnail. Food photography via Pexels (Nic Wood; Polina Tankilevitch).",
+  "collection": "high-protein-vegan-meals",
+  "video": {
+    "id": "CsOiL4mkOsQ",
+    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
+    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
+    "uploadDate": "2026-12-02",
+    "duration": "PT8M16S",
+    "type": "long",
+    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  }
+}

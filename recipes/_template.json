@@ -1,0 +1,39 @@
+{
+  "slug": "replace-with-slug",
+  "title": "Recipe title",
+  "description": "One or two sentences used as the intro, meta description, and schema description. Include a locked protein figure here only when one exists, and phrase it as about N grams.",
+  "datePublished": "2026-12-03",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "About 30 minutes.",
+  "temperatures": [],
+  "tags": ["Quick dinners"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["vegan", "weeknight"],
+  "ingredients": [
+    { "amount": "1 cup", "item": "example ingredient" }
+  ],
+  "steps": [
+    "Write the step without a leading step number."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": "XXXXXXXXXXX",
+    "title": "Exact YouTube title",
+    "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+    "uploadDate": "2026-12-03",
+    "duration": "PT45S",
+    "type": "short",
+    "description": "Same short description as the recipe, or the full video description when several recipes share one video."
+  },
+  "image": "/images/XXXXXXXXXXX.jpg",
+  "imageAlt": "Short description of what the photo actually shows.",
+  "photoCredit": null
+}

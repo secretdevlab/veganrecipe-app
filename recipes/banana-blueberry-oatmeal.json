@@ -1,0 +1,122 @@
+{
+  "slug": "banana-blueberry-oatmeal",
+  "title": "Banana Blueberry Oatmeal",
+  "description": "Rolled oats cooked in unsweetened soy milk and topped with banana, blueberries, pecans, and chia. One bowl in about 10 minutes, about 17 grams of protein.",
+  "seriesOrder": 1,
+  "yieldLabel": "1 bowl",
+  "yieldCount": 1,
+  "cookLabel": "5 min",
+  "totalTime": "PT10M",
+  "totalLabel": "10 min",
+  "timeSummary": "About 10 minutes. Cook the oats about 5 minutes, then let the pot sit 1 minute off the heat.",
+  "tags": [
+    "High-protein",
+    "Breakfast"
+  ],
+  "category": "Breakfast",
+  "keywords": [
+    "vegan",
+    "oats",
+    "blueberries",
+    "no protein powder"
+  ],
+  "ingredients": [
+    {
+      "amount": "1/2 cup (40 g)",
+      "item": "rolled oats"
+    },
+    {
+      "amount": "1 cup",
+      "item": "unsweetened soy milk"
+    },
+    {
+      "amount": "1/2 large",
+      "item": "banana, sliced"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "blueberries"
+    },
+    {
+      "amount": "2 Tbsp",
+      "item": "chopped pecans"
+    },
+    {
+      "amount": "1/2 oz (14 g)",
+      "item": "chia seeds (about 1 heaping Tbsp)"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt"
+    }
+  ],
+  "steps": [
+    "Warm the soy milk with a pinch of salt in a small pot over medium heat until it just simmers. Keep the heat at medium so it does not boil over.",
+    "Stir in the oats and cook about 5 minutes, stirring, until thick and creamy.",
+    "Stir in the chia seeds, take the pot off the heat, and let it sit 1 minute.",
+    "Pour the oatmeal into a bowl and top it with the banana, blueberries, and pecans."
+  ],
+  "notes": [
+    "Use plain unsweetened soy milk.",
+    "This bowl is one of five meals in the long video. The protein figure is for this bowl only."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 17 grams of protein",
+    "proteinContent": "17 g",
+    "scope": "per bowl",
+    "caveat": "USDA FoodData Central reference for these amounts, rounded to the nearest gram. Brands vary. The pinch of salt is not included.",
+    "sources": [
+      {
+        "fdcId": "173904",
+        "name": "Cereals, oats, regular and quick, not fortified, dry",
+        "amount": "1/2 cup (40 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173904/nutrients"
+      },
+      {
+        "fdcId": "175215",
+        "name": "Soymilk, unsweetened, with added calcium, vitamins A and D",
+        "amount": "1 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175215/nutrients"
+      },
+      {
+        "fdcId": "173944",
+        "name": "Bananas, raw",
+        "amount": "1/2 large",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+      },
+      {
+        "fdcId": "171711",
+        "name": "Blueberries, raw",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+      },
+      {
+        "fdcId": "170182",
+        "name": "Nuts, pecans",
+        "amount": "2 Tbsp chopped",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170182/nutrients"
+      },
+      {
+        "fdcId": "170554",
+        "name": "Seeds, chia seeds, dried",
+        "amount": "1/2 oz (14 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170554/nutrients"
+      }
+    ]
+  },
+  "yield": "1 bowl",
+  "datePublished": "2026-12-02",
+  "image": "/images/CsOiL4mkOsQ.jpg",
+  "imageAlt": "Video thumbnail showing a turmeric tofu skillet with mushrooms, spinach, tomatoes, and toast, beside folded tacos.",
+  "photoCredit": "Video thumbnail. Food photography via Pexels (Nic Wood; Polina Tankilevitch).",
+  "collection": "high-protein-vegan-meals",
+  "video": {
+    "id": "CsOiL4mkOsQ",
+    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
+    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
+    "uploadDate": "2026-12-02",
+    "duration": "PT8M16S",
+    "type": "long",
+    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  }
+}
