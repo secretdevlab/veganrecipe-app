@@ -15,7 +15,7 @@ function absoluteImage(site, imagePath) {
   return `${site.url}${imagePath}`;
 }
 
-function documentHtml({
+export function documentHtml({
   site,
   title,
   description,
@@ -67,6 +67,7 @@ function documentHtml({
   <link rel="preload" href="/fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="${escapeHtml(`${site.name} articles`)}" href="${escapeHtml(`${site.url}/blog/feed.xml`)}">
   ${jsonLdScript(jsonLd)}
 </head>
 <body>
@@ -76,6 +77,7 @@ function documentHtml({
       <a class="brand" href="/"><img class="brand-logo" src="/logo.png" width="362" height="249" alt="Just Vegan Recipes"></a>
       <nav aria-label="Primary">
         <a href="/"${recipesCurrent}>Recipes</a>
+        <a href="/blog/"${current === "blog" ? ' aria-current="page"' : ""}>Blog</a>
         <a href="/about/"${aboutCurrent}>About</a>
         ${externalLink(site.channelUrl, "YouTube")}
       </nav>
@@ -87,7 +89,8 @@ function documentHtml({
   <footer class="site-footer no-print">
     <div class="wrap footer-inner">
       <p><strong>${escapeHtml(site.name)}</strong></p>
-      <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="/about/">About this site</a></p>
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+      <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="/about/">About this site</a> · <a href="/disclosure/">Affiliate disclosure</a></p>
     </div>
   </footer>
   ${includeSearchScript ? `<script src="/js/home.js" defer></script>` : ""}
@@ -362,7 +365,7 @@ function card(site, recipe) {
   </article>`;
 }
 
-export function renderHome(site, recipes, collections) {
+export function renderHome(site, recipes, collections, articlesHtml = "") {
   const lede = "Full ingredient lists and numbered steps for every video, with the same amounts, temperatures, and times.";
   const jsonLd = {
     "@context": "https://schema.org",
@@ -412,6 +415,7 @@ export function renderHome(site, recipes, collections) {
         </div>
       </article>`)
       .join("")}
+    ${articlesHtml}
     <form class="search no-print" role="search" action="/" method="get">
       <label for="q">Search recipes</label>
       <input id="q" name="q" type="search" placeholder="Try tofu, lentils, cinnamon" autocomplete="off" aria-controls="recipe-grid">

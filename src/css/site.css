@@ -518,3 +518,53 @@ h3 { font-size: 1.25rem; margin: 0 0 0.35rem; }
   .steps li, .stat { break-inside: avoid; }
   @page { margin: 0.6in; }
 }
+
+.blog-list { padding-bottom: 2rem; }
+.post-body {
+  max-width: 42rem;
+  font-size: 1.08rem;
+}
+.post-body h2 { margin-top: 1.8rem; }
+.post-body p, .post-body li { max-width: 42rem; }
+.post-body ul, .post-body ol { padding-left: 1.2rem; }
+.post-body img { border-radius: 12px; }
+.affiliate-note {
+  background: #fff4e4;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  max-width: 42rem;
+}
+.recipe-link-list, .shop-list ul { display: grid; gap: 0.8rem; padding: 0; list-style: none; }
+.recipe-link-card {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: 0.8rem;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+.recipe-link-card img { width: 7.5rem; height: 5.2rem; object-fit: cover; display: block; }
+.recipe-link-card span { display: grid; padding-right: 0.8rem; }
+.shop-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+}
+.shop-list a { font-weight: 700; }
+.pager { margin: 0.5rem 0 2.5rem; }
+.pager p { display: flex; gap: 1rem; align-items: center; }
+.back-link { margin: 2rem 0 3rem; }
+.embedded-recipe {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.1rem 1.1rem 1.25rem;
+  margin-top: 1.5rem;
+}
+.latest-articles { margin-top: 1.5rem; }
