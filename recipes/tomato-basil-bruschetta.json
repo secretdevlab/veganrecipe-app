@@ -1,0 +1,77 @@
+{
+  "slug": "tomato-basil-bruschetta",
+  "title": "Classic Tomato Basil Bruschetta",
+  "description": "Toasted baguette with tomatoes, garlic, basil, and olive oil. About 8 toasts in about 15 minutes. Pronounced brew-SKET-tah.",
+  "datePublished": "2026-12-01",
+  "yield": "about 8 toasts (one baguette)",
+  "yieldLabel": "8 toasts",
+  "yieldCount": 8,
+  "cookLabel": "8 min",
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "About 15 minutes total. Toast in the oven about 8 minutes. A grill pan or skillet takes about 2–3 minutes per side.",
+  "temperatures": [
+    "400°F (200°C)"
+  ],
+  "tags": [
+    "World dishes",
+    "Appetizers & snacks"
+  ],
+  "cuisine": "Italian",
+  "category": "Appetizer",
+  "keywords": [
+    "vegan",
+    "tomatoes",
+    "basil",
+    "15 minutes"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 plain baguette (about 250 g)",
+      "item": "cut into 8 slices"
+    },
+    {
+      "amount": "4 ripe medium tomatoes (about 500 g)",
+      "item": "diced"
+    },
+    {
+      "amount": "2",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1/4 cup (about 10 g)",
+      "item": "fresh basil leaves, chopped"
+    },
+    {
+      "amount": "3 Tbsp",
+      "item": "extra virgin olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F (200°C). Slice the baguette into 8 pieces. Brush the cut sides with 1 Tbsp of the olive oil.",
+    "Toast the slices on a baking sheet until golden, about 8 minutes, turning once. A grill pan or skillet can be used instead, about 2–3 minutes per side, until golden.",
+    "Meanwhile, dice the tomatoes and drain off excess juice. Mince the garlic and chop the basil. Toss the tomatoes with the garlic, basil, the remaining 2 Tbsp olive oil, and the salt.",
+    "Spoon the tomatoes onto the warm toasts and serve right away."
+  ],
+  "notes": [
+    "Choose a plain baguette or ciabatta. Some loaves contain milk, butter, or honey, so check the label. Skip sweet bread and milk bread.",
+    "Fresh basil only, not dried.",
+    "Cherry tomatoes can stand in for the medium tomatoes at the same 500 g weight.",
+    "Both garlic cloves go into the tomato mixture."
+  ],
+  "video": {
+    "id": "0sqCPK8Rbcg",
+    "title": "Classic Tomato Bruschetta in 15 Minutes | 6 Ingredients",
+    "url": "https://www.youtube.com/watch?v=0sqCPK8Rbcg",
+    "uploadDate": "2026-12-01",
+    "duration": "PT48S",
+    "type": "short",
+    "description": "Toasted baguette with tomatoes, garlic, basil, and olive oil. About 8 toasts in about 15 minutes. Pronounced brew-SKET-tah."
+  },
+  "image": "/images/0sqCPK8Rbcg.jpg",
+  "imageAlt": "Video thumbnail of toasted bread topped with diced tomatoes and herbs, next to a bottle of olive oil."
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "peanut-tofu-bowl",
+  "title": "Peanut Tofu and Broccoli Rice Bowl",
+  "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two large bowls in about 25 minutes, about 37 grams of protein per bowl.",
+  "datePublished": "2026-12-01",
+  "yield": "2 large bowls",
+  "yieldLabel": "2 bowls",
+  "yieldCount": 2,
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "About 25 minutes. The tofu takes about 8–10 minutes on the stove, or about 15–20 minutes baked at 400°F (200°C). The broccoli takes about 5 minutes.",
+  "temperatures": [
+    "400°F (200°C)"
+  ],
+  "tags": [
+    "High-protein",
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "tofu",
+    "peanut sauce",
+    "rice bowl"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 block, 14 oz (396 g)",
+      "item": "extra-firm tofu, drained and cubed"
+    },
+    {
+      "amount": "4 cups (about 360 g)",
+      "item": "broccoli florets"
+    },
+    {
+      "amount": "2 cups (316 g)",
+      "item": "cooked long-grain white rice"
+    },
+    {
+      "amount": "4 Tbsp (64 g)",
+      "item": "smooth peanut butter"
+    },
+    {
+      "amount": "2 Tbsp (32 g)",
+      "item": "soy sauce"
+    },
+    {
+      "amount": "2",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "red pepper flakes"
+    },
+    {
+      "amount": "2 Tbsp",
+      "item": "neutral oil, for the tofu"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "hot water, to loosen the sauce, plus more as needed"
+    },
+    {
+      "amount": "As needed",
+      "item": "salt, only if the soy sauce needs it"
+    }
+  ],
+  "steps": [
+    "Start the rice if it is not already cooked. Pat the tofu dry and cube it. Cook the cubes in the oil over medium-high heat until golden on most sides, about 8–10 minutes. They can also be baked at 400°F (200°C) for about 15–20 minutes, turned once.",
+    "Steam or sauté the broccoli until tender-crisp, about 5 minutes.",
+    "Whisk the peanut butter, soy sauce, garlic, red pepper flakes, and hot water until smooth and pourable.",
+    "Toss the tofu and broccoli with the sauce. Divide the rice into two bowls and spoon the tofu and broccoli on top. Serve right away."
+  ],
+  "notes": [
+    "If you cook the rice from scratch, start with about 2/3 cup (125 g) dry long-grain white rice.",
+    "Unsweetened or no-salt-added peanut butter is fine, and regular smooth peanut butter may be used. A powdered peanut product would change the protein figure.",
+    "Tamari can stand in for soy sauce at the stove. The protein figure uses soy sauce (shoyu).",
+    "Use plain extra-firm tofu. The protein figure is for plain extra-firm tofu prepared with nigari.",
+    "This bowl does not use fish sauce, egg, dairy, or protein powder."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 37 grams of protein",
+    "proteinContent": "37 g",
+    "scope": "per bowl",
+    "caveat": "USDA FoodData Central reference for one bowl, which is half of this batch: 198 g extra-firm tofu, 180 g broccoli, 158 g (1 cup) cooked rice, 32 g (2 Tbsp) peanut butter, and 16 g (1 Tbsp) soy sauce. Rounded to the nearest gram. Brands vary.",
+    "sources": [
+      {
+        "fdcId": "174290",
+        "name": "Tofu, extra firm, prepared with nigari",
+        "amount": "198 g per bowl",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174290/nutrients"
+      },
+      {
+        "fdcId": "172470",
+        "name": "Peanut butter, smooth style, without salt",
+        "amount": "32 g (2 Tbsp) per bowl",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172470/nutrients"
+      },
+      {
+        "fdcId": "168878",
+        "name": "Rice, white, long-grain, regular, enriched, cooked",
+        "amount": "158 g (1 cup) per bowl",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168878/nutrients"
+      },
+      {
+        "fdcId": "170379",
+        "name": "Broccoli, raw",
+        "amount": "180 g per bowl",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170379/nutrients"
+      },
+      {
+        "fdcId": "174277",
+        "name": "Soy sauce made from soy and wheat (shoyu)",
+        "amount": "16 g (1 Tbsp) per bowl",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174277/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "Mk5SHoSgYQo",
+    "title": "This Peanut Tofu Bowl Has 37g of Protein",
+    "url": "https://www.youtube.com/watch?v=Mk5SHoSgYQo",
+    "uploadDate": "2026-12-01",
+    "duration": "PT48S",
+    "type": "short",
+    "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two large bowls in about 25 minutes, about 37 grams of protein per bowl."
+  },
+  "image": "/images/Mk5SHoSgYQo.jpg",
+  "imageAlt": "Video thumbnail of tofu and broccoli in a peanut sauce.",
+  "photoCredit": "Photo: Alesia Kozik, Pexels."
+}

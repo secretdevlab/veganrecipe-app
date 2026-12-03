@@ -1,0 +1,78 @@
+{
+  "slug": "mujaddara",
+  "title": "Mujaddara with Bulgur",
+  "description": "Brown lentils and bulgur with crispy fried onions. The Arabic name means pockmarked. Four servings in about 30 minutes.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "About 30 minutes: about 3 minutes to bring the lentils to a boil, 12 minutes of simmering, 12 minutes for the bulgur, and 5 minutes of resting. Fry the onions at the same time, 15–20 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "cuisine": "Levantine",
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "lentils",
+    "bulgur",
+    "fried onions"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 cup (about 190 g)",
+      "item": "dried brown lentils, rinsed"
+    },
+    {
+      "amount": "1 cup (about 140 g)",
+      "item": "bulgur, medium or coarse (not fine bulgur)"
+    },
+    {
+      "amount": "2 large",
+      "item": "yellow onions, thinly sliced"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "ground cumin"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "3 1/2 cups",
+      "item": "water"
+    }
+  ],
+  "steps": [
+    "Bring the lentils and 3 1/2 cups water to a boil, then simmer 12 minutes. The lentils should still be a little firm. Do not drain them.",
+    "Meanwhile, heat the 1/4 cup olive oil in a skillet over medium-high heat. Fry the sliced onions, stirring often, until deep brown and some are crispy, 15–20 minutes.",
+    "Stir the bulgur, cumin, and salt into the lentils. Cover and cook on low for 12 minutes, until the water is absorbed. Add a splash of water if the pot looks dry.",
+    "Take the pot off the heat and rest, covered, 5 minutes. Fluff, fold in half the onions, and pile the rest on top. Serve warm or at room temperature."
+  ],
+  "notes": [
+    "The name mujaddara is Arabic for pockmarked: the lentils sitting in the grain look like pockmarks. It is especially popular in the Levant, including versions made with bulgur instead of rice, and it is topped with fried onions.",
+    "Use medium or coarse bulgur from the grains aisle, not fine bulgur. Bulgur is cracked wheat, so this dish contains wheat.",
+    "One pot for the lentils and bulgur, and one skillet for the onions. No soaking.",
+    "Gram weights are typical cup weights for measuring."
+  ],
+  "video": {
+    "id": "fVt0bhjPHbk",
+    "title": "Mujaddara: The Lentil Dish Named \"Pockmarked\" | 30 Minutes",
+    "url": "https://www.youtube.com/watch?v=fVt0bhjPHbk",
+    "uploadDate": "2026-12-02",
+    "duration": "PT49S",
+    "type": "short",
+    "description": "Brown lentils and bulgur with crispy fried onions. The Arabic name means pockmarked. Four servings in about 30 minutes."
+  },
+  "image": "/images/fVt0bhjPHbk.jpg",
+  "imageAlt": "Video thumbnail of lentils and bulgur topped with dark fried onions.",
+  "photoCredit": "Photo: Nour Alhoda, Pexels."
+}

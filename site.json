@@ -1,0 +1,47 @@
+{
+  "name": "Just Vegan Recipes",
+  "domain": "veganrecipe.app",
+  "url": "https://veganrecipe.app",
+  "channelUrl": "https://www.youtube.com/channel/UCCWNDGPzl5wsb49IRjfXsEA",
+  "channelId": "UCCWNDGPzl5wsb49IRjfXsEA",
+  "locale": "en",
+  "description": "Full vegan recipes for every Just Vegan Recipes video: ingredients, amounts, steps, and times.",
+  "defaultImage": "/images/CsOiL4mkOsQ.jpg",
+  "defaultImageAlt": "Thumbnail for the high-protein vegan meals video, with a turmeric tofu skillet and folded tacos.",
+  "imageWidth": 1280,
+  "imageHeight": 720,
+  "tags": [
+    {
+      "name": "World dishes",
+      "description": "Dishes tied to a particular cuisine, from weeknight dals to lentils and grain."
+    },
+    {
+      "name": "High-protein",
+      "description": "Recipes that publish a USDA FoodData Central protein figure for the amounts on the page."
+    },
+    {
+      "name": "Quick dinners",
+      "description": "Meals that come together in about 30 minutes."
+    },
+    {
+      "name": "Sweets",
+      "description": "Desserts and baked sweets."
+    },
+    {
+      "name": "Breakfast",
+      "description": "Morning bowls and skillets."
+    },
+    {
+      "name": "Drinks",
+      "description": "Blended drinks."
+    },
+    {
+      "name": "Appetizers & snacks",
+      "description": "Smaller plates, snacks, and starters."
+    },
+    {
+      "name": "Soups",
+      "description": "Soups and brothy pots."
+    }
+  ]
+}

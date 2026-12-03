@@ -1,0 +1,116 @@
+{
+  "slug": "vegan-cinnamon-rolls",
+  "title": "Easy Vegan Cinnamon Rolls",
+  "description": "Soft cinnamon rolls leavened with baking powder, baked at 400°F (200°C), and finished with a powdered-sugar glaze. Eight rolls in about 30 minutes. No yeast.",
+  "datePublished": "2026-12-02",
+  "yield": "8 rolls",
+  "yieldLabel": "8 rolls",
+  "yieldCount": 8,
+  "prepLabel": "10 min",
+  "cookLabel": "18–20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "About 30 minutes: about 10 minutes to mix, roll, and shape while the oven heats, then bake 18 to 20 minutes. Make the glaze while the rolls bake. No yeast, no rise, and no rest.",
+  "temperatures": [
+    "400°F (200°C)"
+  ],
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "baking powder",
+    "no yeast",
+    "cinnamon"
+  ],
+  "ingredients": [
+    {
+      "group": "Dough",
+      "amount": "2 cups (250 g)",
+      "item": "all-purpose flour"
+    },
+    {
+      "group": "Dough",
+      "amount": "2 tsp",
+      "item": "baking powder"
+    },
+    {
+      "group": "Dough",
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "group": "Dough",
+      "amount": "3/4 cup",
+      "item": "unsweetened soy or oat milk (any plain unsweetened plant milk; soy or oat is best)"
+    },
+    {
+      "group": "Dough",
+      "amount": "1/3 cup (75 g)",
+      "item": "vegan butter, melted"
+    },
+    {
+      "group": "Filling",
+      "amount": "3 Tbsp",
+      "item": "vegan butter, softened"
+    },
+    {
+      "group": "Filling",
+      "amount": "1/3 cup packed",
+      "item": "organic brown sugar"
+    },
+    {
+      "group": "Filling",
+      "amount": "1 Tbsp",
+      "item": "ground cinnamon"
+    },
+    {
+      "group": "Glaze",
+      "amount": "3/4 cup",
+      "item": "organic powdered sugar"
+    },
+    {
+      "group": "Glaze",
+      "amount": "1 Tbsp",
+      "item": "plant milk, plus more as needed to thin"
+    },
+    {
+      "group": "Glaze",
+      "amount": "1/2 tsp",
+      "item": "vanilla extract"
+    },
+    {
+      "group": "Pan",
+      "amount": "A little",
+      "item": "oil or vegan butter, for the pan"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F (200°C). Grease a 9-inch round pan, or line a baking sheet.",
+    "Stir the flour, baking powder, salt, plant milk, and melted vegan butter into a soft dough.",
+    "Roll the dough on a floured counter into a rectangle about 9 x 12 inches (23 x 30 cm).",
+    "Spread the 3 Tbsp of soft vegan butter over the dough. Sprinkle on the brown sugar and cinnamon.",
+    "Roll the dough up from the long side into a tight log. Slice it into 8 rolls. Set them cut-side up in the pan.",
+    "Bake 18 to 20 minutes, until golden.",
+    "While the rolls bake, whisk the powdered sugar, 1 Tbsp plant milk, and vanilla into a glaze. Drizzle it over the warm rolls."
+  ],
+  "notes": [
+    "Use vegan butter with no milk, whey, or casein. Stick-style or a plant butter both work.",
+    "Use organic or vegan-labeled brown sugar and powdered sugar. Some conventional cane sugar is filtered with bone char.",
+    "Contains wheat. Contains soy if the plant milk or the vegan butter is soy.",
+    "No honey, dairy butter, dairy milk, or egg."
+  ],
+  "video": {
+    "id": "T3eiHTslsUY",
+    "title": "Easy Vegan Cinnamon Rolls (No Yeast, 30 Minutes)",
+    "url": "https://www.youtube.com/watch?v=T3eiHTslsUY",
+    "uploadDate": "2026-12-02",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "Soft cinnamon rolls leavened with baking powder, baked at 400°F (200°C), and finished with a powdered-sugar glaze. Eight rolls in about 30 minutes. No yeast."
+  },
+  "image": "/images/T3eiHTslsUY.jpg",
+  "imageAlt": "Video thumbnail of glazed cinnamon rolls on a dark plate.",
+  "photoCredit": "Photo: Jess Loiterton, Pexels."
+}

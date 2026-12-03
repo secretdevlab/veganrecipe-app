@@ -1,0 +1,99 @@
+{
+  "slug": "chana-masala",
+  "title": "20-Minute Chana Masala",
+  "description": "Chickpea curry with canned tomatoes and warm spices. About 4 servings in about 20 minutes. Pronounced CHAH-nah muh-SAH-lah.",
+  "datePublished": "2026-12-01",
+  "yield": "about 4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "About 20 minutes in one skillet or saucepan.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "cuisine": "Indian",
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "chickpeas",
+    "weeknight",
+    "20 minutes"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 cans (15 oz / 425 g each)",
+      "item": "chickpeas, drained and rinsed (about 3 cups / 500 g drained)"
+    },
+    {
+      "amount": "1 can (14.5 oz / 411 g)",
+      "item": "crushed tomatoes"
+    },
+    {
+      "amount": "1 medium (about 150 g)",
+      "item": "yellow onion, diced"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1 Tbsp",
+      "item": "fresh ginger, grated (or 1 tsp ground ginger)"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "garam masala"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "ground cumin"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "ground turmeric"
+    },
+    {
+      "amount": "2 Tbsp",
+      "item": "neutral oil or olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt, plus more to taste"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "water, as needed to loosen the gravy"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "fresh cilantro leaves, chopped, for finishing"
+    },
+    {
+      "amount": "Optional",
+      "item": "lemon wedges, to serve"
+    }
+  ],
+  "steps": [
+    "Warm the oil in a large skillet over medium heat. Cook the onion until soft, about 5 minutes. Stir in the garlic and ginger for 30 seconds.",
+    "Stir in the garam masala, cumin, and turmeric until fragrant, about 30 seconds. Add the crushed tomatoes and cook 2 minutes.",
+    "Add the drained chickpeas, salt, and the water. Simmer uncovered, stirring now and then, about 10 minutes, until the gravy thickens and coats the chickpeas. Add a splash more water if it gets too tight.",
+    "Taste for salt. Finish with the cilantro and a squeeze of lemon. Serve with plain rice, or with flatbread. Some naan or roti contains milk, yogurt, or ghee, so check the label."
+  ],
+  "notes": [
+    "Garam masala here is a dry spice blend.",
+    "Plain rice is a straightforward side. If you serve flatbread, check the label."
+  ],
+  "video": {
+    "id": "RY19rKoJwPA",
+    "title": "20-Minute Chana Masala | Indian Chickpea Curry",
+    "url": "https://www.youtube.com/watch?v=RY19rKoJwPA",
+    "uploadDate": "2026-12-01",
+    "duration": "PT46S",
+    "type": "short",
+    "description": "Chickpea curry with canned tomatoes and warm spices. About 4 servings in about 20 minutes. Pronounced CHAH-nah muh-SAH-lah."
+  },
+  "image": "/images/RY19rKoJwPA.jpg",
+  "imageAlt": "Video thumbnail of a bowl of chickpea curry."
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "high-protein-vegan-meals",
+  "title": "5 Easy High-Protein Vegan Meals for Athletes",
+  "description": "Five vegan meals from one video, each ready in about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein.",
+  "datePublished": "2026-12-02",
+  "image": "/images/CsOiL4mkOsQ.jpg",
+  "imageAlt": "Video thumbnail showing a turmeric tofu skillet with mushrooms, spinach, tomatoes, and toast, beside folded tacos.",
+  "photoCredit": "Video thumbnail. Food photography via Pexels.",
+  "video": {
+    "id": "CsOiL4mkOsQ",
+    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
+    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
+    "uploadDate": "2026-12-02",
+    "duration": "PT8M16S",
+    "type": "long",
+    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  },
+  "recipes": [
+    "banana-blueberry-oatmeal",
+    "turmeric-tofu-breakfast-skillet",
+    "red-lentil-soup",
+    "black-bean-corn-tacos",
+    "crispy-roasted-chickpeas"
+  ],
+  "proteinNote": "The per-recipe figures are about 17, 30, 18, 24, and 11 grams. One serving of each is about 100 grams of protein. These are USDA FoodData Central reference values for the amounts in each recipe. Brands vary.",
+  "generalNote": "A position stand from the International Society of Sports Nutrition (Jäger and others, 2017) describes an overall daily protein intake of 1.4–2.0 grams per kilogram of body weight as sufficient for most exercising individuals. It says protein doses should ideally be spread every 3–4 hours, and that physically active people can get their daily protein from whole foods. It also says endurance athletes should get enough carbohydrate, and that adding protein may help offset muscle damage and promote recovery. That is general information from the paper, not medical advice, and it is not a claim about any single recipe on this page. Needs vary.",
+  "generalNoteUrl": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
+  "generalNoteLinkLabel": "Jäger and others, Journal of the International Society of Sports Nutrition (2017)",
+  "photoCredits": [
+    "Banana blueberry oatmeal: eat kubba and Polina Tankilevitch, Pexels.",
+    "Turmeric tofu breakfast skillet: Nic Wood, Pexels.",
+    "Red lentil soup: Alex Bayev and Rukiye Demir, Pexels.",
+    "Black bean and corn tacos: Polina Tankilevitch, Pexels.",
+    "Crispy roasted chickpeas: Mustafa Akın and Ebubekir, Pexels."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "vegan-pesto-pasta",
+  "title": "Insanely Good Vegan Pesto Pasta",
+  "description": "Spaghetti with basil pesto blended from raw cashews, lemon, and nutritional yeast. No cheese. Four servings in about 20 minutes.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings (about 6 cups of dressed pasta)",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "cookLabel": "10 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "About 20 minutes. The water comes to a boil in about 8 minutes while the sauce is blended, about 1 minute. Boil the spaghetti about 10 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "cuisine": "Italian",
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "basil",
+    "pasta",
+    "no cheese"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz (340 g)",
+      "item": "dried spaghetti"
+    },
+    {
+      "amount": "3/4 cup (about 100 g)",
+      "item": "raw cashews"
+    },
+    {
+      "amount": "2 cups packed",
+      "item": "fresh basil leaves"
+    },
+    {
+      "amount": "2",
+      "item": "garlic cloves"
+    },
+    {
+      "amount": "3 Tbsp (about 1 large lemon)",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "3 Tbsp",
+      "item": "nutritional yeast"
+    },
+    {
+      "amount": "3 Tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "3/4 tsp",
+      "item": "salt, plus salt for the pasta water"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "freshly ground black pepper"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "hot pasta water, reserved from the pot"
+    }
+  ],
+  "steps": [
+    "Boil the spaghetti in well-salted water, about 10 minutes, or follow the package for al dente.",
+    "Before draining, scoop out 1/2 cup of the hot pasta water, then drain the pasta.",
+    "Blend the cashews, basil, garlic, lemon juice, nutritional yeast, olive oil, 3/4 tsp salt, 1/4 tsp black pepper, and the 1/2 cup hot pasta water until smooth, about 1 minute.",
+    "Toss the sauce with the hot drained pasta. Add a splash more pasta water if it needs to loosen. Serve right away."
+  ],
+  "notes": [
+    "Plain dried spaghetti is durum semolina and water. Check the label: no egg noodles and no fresh egg pasta.",
+    "Use raw, unsalted cashews, not roasted. If the blender is weak, cover the cashews with hot water for 10 minutes, then drain, before blending.",
+    "No cheese. The nutritional yeast is what seasons the sauce.",
+    "Contains wheat."
+  ],
+  "video": {
+    "id": "kkXcp9DoeIk",
+    "title": "Insanely Good Vegan Pesto Pasta",
+    "url": "https://www.youtube.com/watch?v=kkXcp9DoeIk",
+    "uploadDate": "2026-12-02",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "Spaghetti with basil pesto blended from raw cashews, lemon, and nutritional yeast. No cheese. Four servings in about 20 minutes."
+  },
+  "image": "/images/kkXcp9DoeIk.jpg",
+  "imageAlt": "Video thumbnail of spaghetti coated in green basil pesto.",
+  "photoCredit": "Photos: nils9three, Pixabay; Vero Lova, Pexels."
+}

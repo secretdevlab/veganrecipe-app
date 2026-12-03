@@ -1,0 +1,106 @@
+{
+  "slug": "buffalo-cauliflower-wings",
+  "title": "Buffalo Cauliflower Wings",
+  "description": "Baked cauliflower tossed in cayenne hot sauce, with a vegan ranch and celery and carrot sticks. About 4 snack servings in about 30 minutes. No chicken.",
+  "datePublished": "2026-12-01",
+  "yield": "about 4 snack servings (1 medium head of cauliflower)",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "cookLabel": "20 min + 5 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "About 30 minutes. Oven only. Bake about 20 minutes, then 5 minutes more after the hot sauce.",
+  "temperatures": [
+    "425°F (220°C)"
+  ],
+  "tags": [
+    "Appetizers & snacks"
+  ],
+  "category": "Appetizer",
+  "keywords": [
+    "vegan",
+    "cauliflower",
+    "baked",
+    "game-day snack"
+  ],
+  "ingredients": [
+    {
+      "group": "Cauliflower",
+      "amount": "1 medium head (about 700 g)",
+      "item": "cauliflower, cut into bite-size florets"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1/2 cup (60 g)",
+      "item": "all-purpose flour"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1/2 cup",
+      "item": "water, for the batter"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1 tsp",
+      "item": "garlic powder, divided"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1/2 tsp",
+      "item": "salt, for the batter"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1/2 cup",
+      "item": "cayenne hot sauce (a vinegar-and-cayenne red hot sauce)"
+    },
+    {
+      "group": "Cauliflower",
+      "amount": "1 Tbsp",
+      "item": "oil, stirred into the hot sauce"
+    },
+    {
+      "group": "Ranch and sides",
+      "amount": "1/4 cup (60 g)",
+      "item": "vegan mayonnaise"
+    },
+    {
+      "group": "Ranch and sides",
+      "amount": "1 Tbsp",
+      "item": "lemon juice"
+    },
+    {
+      "group": "Ranch and sides",
+      "amount": "2",
+      "item": "celery stalks, cut into sticks"
+    },
+    {
+      "group": "Ranch and sides",
+      "amount": "2 medium",
+      "item": "carrots, cut into sticks"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 425°F (220°C). Line a baking sheet. Whisk the flour, 1/2 tsp of the garlic powder, the salt, and 1/2 cup water into a thick batter. Toss the cauliflower florets in the batter and spread them out.",
+    "Bake until the edges are browned and crisp, about 20 minutes, turning once halfway through.",
+    "Stir the hot sauce with the 1 Tbsp oil. Toss the baked florets in the sauce and return them to the oven for 5 minutes.",
+    "Stir the vegan mayonnaise with the lemon juice and the remaining 1/2 tsp garlic powder. Serve the wings right away with that ranch, the celery, and the carrot sticks."
+  ],
+  "notes": [
+    "Use mayonnaise labeled vegan.",
+    "Cayenne hot sauce is typically vinegar, cayenne, and salt. Check the label for anchovy, honey, or dairy.",
+    "The white dip is this vegan ranch."
+  ],
+  "video": {
+    "id": "bscWU6clWy8",
+    "title": "Buffalo Cauliflower Wings in 30 Minutes | No Chicken",
+    "url": "https://www.youtube.com/watch?v=bscWU6clWy8",
+    "uploadDate": "2026-12-01",
+    "duration": "PT46S",
+    "type": "short",
+    "description": "Baked cauliflower tossed in cayenne hot sauce, with a vegan ranch and celery and carrot sticks. About 4 snack servings in about 30 minutes. No chicken."
+  },
+  "image": "/images/bscWU6clWy8.jpg",
+  "imageAlt": "Video thumbnail of cauliflower florets in a basket with celery, carrots, and a white dip.",
+  "photoCredit": "Photo: Rodrigo Morelos Oseguera, Pexels."
+}
