@@ -346,12 +346,7 @@ function card(site, recipe) {
     ? `<p class="card-protein">${escapeHtml(recipe.nutrition.proteinLabel)}</p>`
     : "";
   const badge = recipe.video.type === "short" ? `<span class="badge">Short</span>` : "";
-  const media = recipe.collection
-    ? `<a class="card-media card-series" href="/recipes/${escapeHtml(recipe.slug)}/">
-        <span class="series-num" aria-hidden="true">${recipe.seriesOrder}</span>
-        <span class="series-label">Recipe ${recipe.seriesOrder}</span>
-      </a>`
-    : `<a class="card-media" href="/recipes/${escapeHtml(recipe.slug)}/">
+  const media = `<a class="card-media" href="/recipes/${escapeHtml(recipe.slug)}/">
         <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" loading="lazy">
         ${badge}
       </a>`;

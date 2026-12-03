@@ -29,7 +29,7 @@ After a video is uploaded, add one JSON file and one image. Do not edit the HTML
 
 1. Copy `recipes/_template.json` to `recipes/<slug>.json`. The slug is lowercase words separated by hyphens, and it must match the file name (`chana-masala.json` has `"slug": "chana-masala"`). Files whose names start with `_` are ignored.
 2. Fill in the fields below. Use only the locked amounts, temperatures, times, and nutrition. Do not invent a calorie count or a health claim.
-3. Save the video thumbnail as `assets/images/<videoId>.jpg`. The recipe's `image` field must be `/images/<videoId>.jpg`.
+3. Save the picture as `assets/images/<name>.jpg`. Point `image` at `/images/<name>.jpg`. Use the video thumbnail, or a separate photo for that dish when one video contains several recipes.
 4. If the video contains more than one recipe, add one JSON file per recipe, give them the same `video` object, set `collection` to a shared slug, set `seriesOrder` to 1, 2, 3… in video order, and add or update `collections/<slug>.json` so its `recipes` array lists those slugs in the same order.
 5. Run `node scripts/build.mjs` and `node scripts/check.mjs`.
 6. Commit the JSON file and the image, then push to `main`. GitHub Actions publishes the site.
@@ -73,7 +73,7 @@ A photo credit is a short line such as `Photo: Nour Alhoda, Pexels.` when the ph
 | `video` | yes | `id`, `title`, `url` (`https://www.youtube.com/watch?v=<id>`), `uploadDate`, `duration` (ISO 8601), `type` (`short` or `long`), `description`. |
 | `collection` | no | Slug of a file in `collections/`. Required together with `seriesOrder`. |
 | `seriesOrder` | no | 1-based position in that collection. |
-| `image` | yes | `/images/<videoId>.jpg`. |
+| `image` | yes | `/images/<file>.jpg` in `assets/images/`. It can be the video thumbnail or a different photo for that recipe. |
 | `imageAlt` | yes | What the picture shows. |
 | `photoCredit` | no | Plain-text credit, or omit it. |
 | `imageWidth`, `imageHeight` | no | Default 1280×720 from `site.json`. |

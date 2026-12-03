@@ -305,11 +305,7 @@ function normalizeRecipe(raw, fileName, site, root) {
   assertTemperatureText(raw.description, `${fileName} description`);
 
   const video = normalizeVideo(raw.video, `${fileName} video`);
-  if (raw.image !== `/images/${video.id}.jpg`) {
-    fail(`${fileName} image must be /images/${video.id}.jpg`);
-  }
-  const imageFile = join(root, "assets", "images", `${video.id}.jpg`);
-  if (!existsSync(imageFile)) fail(`${fileName} is missing ${imageFile}`);
+  assertImagePath(raw.image, fileName, root);
 
   if (Boolean(raw.collection) !== Boolean(raw.seriesOrder)) {
     fail(`${fileName} collection and seriesOrder must be set together`);
@@ -337,6 +333,14 @@ function normalizeRecipe(raw, fileName, site, root) {
     imageWidth: raw.imageWidth ?? site.imageWidth,
     imageHeight: raw.imageHeight ?? site.imageHeight,
   };
+}
+
+function assertImagePath(image, where, root) {
+  if (typeof image !== "string" || !/^\/images\/[A-Za-z0-9._-]+\.jpg$/.test(image)) {
+    fail(`${where} image must be a path like /images/dish.jpg`);
+  }
+  const imageFile = join(root, "assets", image.slice(1));
+  if (!existsSync(imageFile)) fail(`${where} is missing ${imageFile}`);
 }
 
 function normalizeCollection(raw, fileName, recipes) {

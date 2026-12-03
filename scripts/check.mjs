@@ -300,8 +300,9 @@ for (const loc of expectedLocs) {
 if (sitemapLocs.length !== expectedLocs.size) fail("sitemap has unexpected URLs");
 
 for (const recipe of recipes) {
-  if (!existsSync(join(out, "images", `${recipe.video.id}.jpg`))) {
-    fail(`built image missing for ${recipe.video.id}`);
+  const imageName = recipe.image.replace(/^\/images\//, "");
+  if (!existsSync(join(out, "images", imageName))) {
+    fail(`built image missing for ${recipe.slug}: ${recipe.image}`);
   }
 }
 
