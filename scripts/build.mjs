@@ -74,6 +74,9 @@ cpSync(join(root, "assets", "images"), join(out, "images"), { recursive: true })
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
-cpSync(join(root, "src", "favicon.svg"), join(out, "favicon.svg"));
+cpSync(join(root, "assets", "brand", "logo.png"), join(out, "logo.png"));
+for (const icon of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"]) {
+  cpSync(join(root, "assets", "icons", icon), join(out, icon));
+}
 
 console.log(`Built ${recipes.length} recipes and ${collections.length} collection page${collections.length === 1 ? "" : "s"} (${urls.length} URLs).`);

@@ -124,8 +124,14 @@ if (cname.trim() !== site.domain) fail(`CNAME must be ${site.domain}`);
 if (!css.includes("@media print") || !css.includes(".video-block") || !css.includes("prefers-reduced-motion")) {
   fail("stylesheet is missing print or reduced-motion rules");
 }
-if (!existsSync(join(out, "favicon.svg")) || !existsSync(join(out, "js/home.js"))) {
-  fail("favicon or home script was not copied");
+for (const file of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "logo.png", "js/home.js"]) {
+  if (!existsSync(join(out, file))) fail(`missing built file ${file}`);
+}
+if (!home.includes('alt="Just Vegan Recipes"') || !home.includes('src="/logo.png"') || !home.includes('href="/"')) {
+  fail("home header logo is missing");
+}
+if (!home.includes('href="/favicon.ico"') || !home.includes('href="/site.webmanifest"')) {
+  fail("favicon links are missing");
 }
 
 const htmlFiles = [];

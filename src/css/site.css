@@ -132,15 +132,21 @@ a:hover { color: var(--tomato-dark); }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
   color: var(--ink);
   text-decoration: none;
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: 1.2rem;
-  letter-spacing: -0.02em;
+  line-height: 0;
 }
-.brand:hover { color: var(--tomato-dark); }
+.brand-logo {
+  display: block;
+  height: 48px;
+  width: auto;
+  border-radius: 4px;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+@media (min-width: 720px) {
+  .brand-logo { height: 64px; }
+}
 
 .site-header nav {
   display: flex;
