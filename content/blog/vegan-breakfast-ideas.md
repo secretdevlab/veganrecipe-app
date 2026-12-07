@@ -13,6 +13,7 @@ heroAlt: A vegan breakfast table with a stack of pancakes topped with berries an
 youtube:
   - CsOiL4mkOsQ
   - q4mOA2EHhZI
+  - uJjlghiMYxI
 recipes:
   - banana-blueberry-oatmeal
   - turmeric-tofu-breakfast-skillet

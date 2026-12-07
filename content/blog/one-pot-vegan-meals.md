@@ -11,6 +11,7 @@ tags:
 hero: /blog/images/one-pot-vegan-meals.jpg
 heroAlt: A white enameled pot of tomato basil pasta with burst cherry tomatoes and torn basil, a wooden spoon resting inside, on a gas stove.
 youtube:
+  - wihQ4T2TrYw
   - ebYGXsV4NWg
   - 2s23_wuJlMc
 recipes:

@@ -14,6 +14,8 @@ youtube:
   - 2s23_wuJlMc
   - Mk5SHoSgYQo
   - QZsGuoYMer0
+  - wihQ4T2TrYw
+  - SsaDru6xo3Q
 recipes:
   - chana-masala
   - peanut-tofu-bowl

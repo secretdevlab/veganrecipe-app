@@ -12,6 +12,7 @@ hero: /blog/images/vegan-egg-substitutes-for-baking.jpg
 heroAlt: Egg-free baking ingredients on a floured counter, a bowl of flaxseed gel, a ripe banana on a plate, a jar of applesauce, and a bowl of whipped aquafaba, beside a tray of baked muffins.
 youtube:
   - T3eiHTslsUY
+  - uJjlghiMYxI
 recipes:
   - vegan-cinnamon-rolls
   - banana-blueberry-oatmeal
