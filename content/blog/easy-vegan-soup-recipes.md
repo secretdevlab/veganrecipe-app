@@ -13,6 +13,7 @@ heroAlt: A gray bowl of black bean, corn, and tomato soup with a spoon on a wood
 youtube:
   - ebYGXsV4NWg
   - ScNhZRfW9s8
+  - Od0x7UUONP8
 recipes:
   - red-lentil-soup
 tools:
@@ -86,7 +87,7 @@ Two cans of black beans, fire-roasted diced tomatoes, onion, garlic, chili powde
 
 ### 3. Red lentil soup
 
-Red lentils, onion, carrot, tomato paste, cumin, and paprika, simmered in water and blended smooth, then topped with a paprika oil drizzle and lemon. About 30 minutes for four servings. The full method is on the [red lentil soup recipe page](/recipes/red-lentil-soup/).
+Red lentils, onion, carrot, tomato paste, cumin, and paprika, simmered in water and blended smooth, then topped with a paprika oil drizzle and lemon. About 30 minutes for four servings. The full method is on the [red lentil soup recipe page](/recipes/red-lentil-soup/). Short on time or no blender? The short video on this page shows a 25-minute version where you whisk the lentils until creamy instead of blending.
 
 ### 4. Minestrone
 
