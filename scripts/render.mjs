@@ -75,7 +75,7 @@ export function documentHtml({
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header no-print">
     <div class="wrap header-inner">
-      <a class="brand" href="/"><img class="brand-logo" src="/logo.png" width="362" height="249" alt="Just Vegan Recipes"></a>
+      <a class="brand" href="/"><picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="102" height="72" alt="Just Vegan Recipes"></picture></a>
       <nav aria-label="Primary">
         <a href="/"${recipesCurrent}>Recipes</a>
         <a href="/blog/"${current === "blog" ? ' aria-current="page"' : ""}>Blog</a>

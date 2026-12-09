@@ -139,7 +139,9 @@ if (existsSync(join(root, "content", "blog", "images"))) {
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
-cpSync(join(root, "assets", "brand", "logo.png"), join(out, "logo.png"));
+for (const file of ["logo.png", "logo.webp", "logo-2x.png", "logo-2x.webp"]) {
+  cpSync(join(root, "assets", "brand", file), join(out, file));
+}
 for (const icon of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"]) {
   cpSync(join(root, "assets", "icons", icon), join(out, icon));
 }
