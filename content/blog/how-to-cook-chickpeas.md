@@ -13,6 +13,7 @@ heroAlt: A colander of rinsed chickpeas by the sink, a bowl of dried chickpeas s
 youtube:
   - LwudvBP4wqo
   - 2s23_wuJlMc
+  - o8axqyh97H8
 recipes:
   - crispy-roasted-chickpeas
   - chana-masala
@@ -122,7 +123,7 @@ A 30-minute one-pot chili made with two cans of chickpeas instead of beans. It i
 
 ### Falafel with cashew cucumber sauce
 
-Canned chickpeas pulsed with garlic, dill, and cumin, shaped into small patties, and pan-fried. It is a weeknight-friendly take that skips deep frying.
+Canned chickpeas pulsed with garlic, dill, and cumin, shaped into small patties, and pan-fried. It is a weeknight-friendly take that skips deep frying. The short video on this page shows the falafel and the cashew cucumber sauce step by step, all in about 30 minutes.
 
 ## Chickpea nutrition, from USDA
 
