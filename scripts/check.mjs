@@ -129,11 +129,17 @@ if (cname.trim() !== site.domain) fail(`CNAME must be ${site.domain}`);
 if (!css.includes("@media print") || !css.includes(".video-block") || !css.includes("prefers-reduced-motion")) {
   fail("stylesheet is missing print or reduced-motion rules");
 }
-for (const file of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "logo.png", "js/home.js"]) {
+for (const file of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "logo.png", "logo.webp", "logo-2x.png", "logo-2x.webp", "js/home.js"]) {
   if (!existsSync(join(out, file))) fail(`missing built file ${file}`);
 }
 if (!home.includes('alt="Just Vegan Recipes"') || !home.includes('src="/logo.png"') || !home.includes('href="/"')) {
   fail("home header logo is missing");
+}
+if (!home.includes('srcset="/logo.png 1x, /logo-2x.png 2x"') || !home.includes('srcset="/logo.webp 1x, /logo-2x.webp 2x"')) {
+  fail("header logo is missing 1x and 2x sources");
+}
+if (css.includes("image-rendering: pixelated") || css.includes("image-rendering: crisp-edges")) {
+  fail("header logo uses pixelated rendering");
 }
 if (!home.includes('href="/favicon.ico"') || !home.includes('href="/site.webmanifest"')) {
   fail("favicon links are missing");

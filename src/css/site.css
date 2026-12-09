@@ -138,16 +138,14 @@ a:hover { color: var(--tomato-dark); }
   text-decoration: none;
   line-height: 0;
 }
+.brand picture { display: block; }
 .brand-logo {
   display: block;
-  height: 48px;
+  height: 52px;
   width: auto;
-  border-radius: 4px;
-  image-rendering: crisp-edges;
-  image-rendering: pixelated;
 }
 @media (min-width: 720px) {
-  .brand-logo { height: 64px; }
+  .brand-logo { height: 72px; }
 }
 
 .site-header nav {
