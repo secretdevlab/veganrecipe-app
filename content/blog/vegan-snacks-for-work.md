@@ -12,7 +12,7 @@ hero: /blog/images/vegan-snacks-for-work.jpg
 heroAlt: Packed vegan snacks on a desk next to a closed laptop, garlicky edamame with sesame seeds, hummus with carrot and cucumber sticks, a jar of roasted chickpeas, almonds, and an apple.
 youtube:
   - iCeyRTDZOCo
-  - wAJ3MOPQcik
+  - GoODK312WSM
   - 061FGnGnGd4
 recipes:
   - crispy-roasted-chickpeas
