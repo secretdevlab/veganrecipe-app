@@ -13,7 +13,7 @@ heroAlt: A rice bowl with golden tofu cubes, broccoli, and peanut sauce next to 
 youtube:
   - CsOiL4mkOsQ
   - Mk5SHoSgYQo
-  - q4mOA2EHhZI
+  - 8dWkvO5lGmo
 recipes:
   - peanut-tofu-bowl
   - chocolate-peanut-smoothie
