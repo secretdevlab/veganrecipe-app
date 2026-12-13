@@ -13,7 +13,7 @@ heroAlt: A spread of everyday vegan snacks on a wooden table, guacamole, tomato 
 youtube:
   - -R89_LQBjbE
   - LwudvBP4wqo
-  - 0xJNCIpBn_U
+  - ci7d3YXPUF4
 recipes:
   - tomato-basil-bruschetta
 tools:

@@ -13,7 +13,7 @@ hero: /blog/images/easy-vegan-appetizers.jpg
 heroAlt: A spread of vegan appetizers on a wooden table, with tomato basil bruschetta on a white platter, a bowl of buffalo cauliflower bites, a bowl of roasted chickpeas, and smashed cucumber salad with sesame seeds.
 youtube:
   - 061FGnGnGd4
-  - 0xJNCIpBn_U
+  - ci7d3YXPUF4
   - bscWU6clWy8
 recipes:
   - tomato-basil-bruschetta
