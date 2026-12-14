@@ -11,9 +11,7 @@ tags:
 hero: /blog/images/vegan-breakfast-ideas.jpg
 heroAlt: A vegan breakfast table with a stack of pancakes topped with berries and maple syrup, a bowl of banana blueberry oatmeal, and avocado toast with cherry tomatoes.
 youtube:
-  - CsOiL4mkOsQ
-  - 8dWkvO5lGmo
-  - uJjlghiMYxI
+  - 8i5qFtJ3_nU
 recipes:
   - banana-blueberry-oatmeal
   - turmeric-tofu-breakfast-skillet

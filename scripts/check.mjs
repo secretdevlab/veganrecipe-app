@@ -151,7 +151,10 @@ if (!home.includes("As an Amazon Associate I earn from qualifying purchases.")) 
 if (!home.includes('href="/disclosure/"')) fail("footer is missing the disclosure link");
 const disclosure = read("disclosure/index.html");
 if (!disclosure.includes("Amazon Services LLC Associates Program")) fail("disclosure page is incomplete");
-const blogIndex = read("blog/index.html");
+const blogPageDir = join(out, "blog", "page");
+const blogIndex = [read("blog/index.html")]
+  .concat(existsSync(blogPageDir) ? readdirSync(blogPageDir).map((n) => read(`blog/page/${n}/index.html`)) : [])
+  .join("\n");
 const blogPost = read("blog/stocking-a-vegan-pantry/index.html");
 const feed = read("blog/feed.xml");
 if (!blogIndex.includes("Beginner") || !blogIndex.includes("Stocking a Vegan Pantry")) fail("blog index is missing the sample post");

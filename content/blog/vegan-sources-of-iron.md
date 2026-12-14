@@ -10,8 +10,6 @@ tags:
   - lentils
 hero: /blog/images/vegan-sources-of-iron.jpg
 heroAlt: Bowls of iron-rich plant foods on a wooden table, cooked lentils, chickpeas, cubed tofu, spinach, pumpkin seeds, and rolled oats, with a red bell pepper, cherry tomatoes, and half an orange.
-youtube:
-  - CsOiL4mkOsQ
 recipes:
   - red-lentil-soup
   - mujaddara

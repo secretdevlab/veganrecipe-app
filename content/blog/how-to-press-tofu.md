@@ -12,7 +12,6 @@ hero: /blog/images/how-to-press-tofu.jpg
 heroAlt: A block of extra-firm tofu wrapped in a kitchen towel on a wooden cutting board, pressed under a cast iron skillet weighed down with two cans, with tofu cubes and a knife beside it.
 youtube:
   - Mk5SHoSgYQo
-  - SsaDru6xo3Q
 recipes:
   - peanut-tofu-bowl
   - turmeric-tofu-breakfast-skillet

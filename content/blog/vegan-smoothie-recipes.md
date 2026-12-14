@@ -12,8 +12,8 @@ tags:
 hero: /blog/images/vegan-smoothie-recipes.jpg
 heroAlt: Two tall glasses of thick, bright green smoothie flecked with blended spinach, side by side on a worn wooden table.
 youtube:
-  - 8dWkvO5lGmo
-  - cgeJj5clZho
+  - 8i5qFtJ3_nU
+  - xmy3sWsrrI8
 recipes:
   - chocolate-peanut-smoothie
 tools:

@@ -14,7 +14,6 @@ youtube:
   - ebYGXsV4NWg
   - LxHmRRO-Tlg
   - 2s23_wuJlMc
-  - wihQ4T2TrYw
 recipes:
   - mujaddara
   - chana-masala
