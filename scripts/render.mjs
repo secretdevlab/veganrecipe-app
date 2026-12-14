@@ -7,13 +7,114 @@ import {
   tagSlug,
 } from "./content.mjs";
 
-function externalLink(href, label) {
-  return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
+const ICON = {
+  clock: "/theme/icon_clock.png",
+  pot: "/theme/icon_pot.png",
+  cutlery: "/theme/icon_cutlery.png",
+};
+
+const ARROW = `<svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+const PLAY = `<svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10.3-6.8c.6-.4.6-1.2 0-1.6L9.6 4.4C8.9 3.9 8 4.4 8 5.2z" fill="currentColor"/></svg>`;
+const SEARCH_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>`;
+const MENU_SVG = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>`;
+
+function externalLink(href, label, className = "", icon = "") {
+  const cls = className ? ` class="${className}"` : "";
+  return `<a${cls} href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${icon}${escapeHtml(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
 }
 
 function absoluteImage(site, imagePath) {
   return `${site.url}${imagePath}`;
 }
+
+function logoHtml() {
+  return `<picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="102" height="72" alt="Just Vegan Recipes"></picture>`;
+}
+
+function pageTitle(escapedText) {
+  return `<div class="title-ci"><h1>${escapedText}</h1><i class="brush" aria-hidden="true"></i></div>`;
+}
+
+function sectionTitle(escapedText, id = "") {
+  const idAttr = id ? ` id="${id}"` : "";
+  return `<h2 class="sec-title"${idAttr}>${escapedText}<i class="brush" aria-hidden="true"></i></h2>`;
+}
+
+function clock(iso) {
+  const match = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(iso || "");
+  if (!match) return "";
+  const hours = Number(match[1] || 0);
+  const minutes = Number(match[2] || 0);
+  const seconds = String(Number(match[3] || 0)).padStart(2, "0");
+  if (hours) return `${hours}:${String(minutes).padStart(2, "0")}:${seconds}`;
+  return `${minutes}:${seconds}`;
+}
+
+function statCell(src, label, value, compact) {
+  const shown = value ? escapeHtml(value) : "—";
+  const missing = value ? "" : ` aria-label="${escapeHtml(label)}: not listed separately"`;
+  if (compact) {
+    return `<div class="m"${missing}><img src="${src}" alt="" width="24" height="24"><span class="t"><span class="l">${escapeHtml(label)}</span><span class="v">${shown}</span></span></div>`;
+  }
+  return `<div class="c"${missing}><img src="${src}" alt="" width="54" height="54"><span class="l">${escapeHtml(label)}</span><span class="v">${shown}</span></div>`;
+}
+
+function statsBar(recipe) {
+  return `<div class="stats" aria-label="Prep, cook, and servings">${statCell(ICON.clock, "Prep Time", recipe.prepLabel, false)}${statCell(ICON.pot, "Cook Time", recipe.cookLabel, false)}${statCell(ICON.cutlery, "Serves", recipe.yieldLabel, false)}</div>`;
+}
+
+function miniStats(recipe) {
+  return `<div class="mini">${statCell(ICON.clock, "Prep", recipe.prepLabel, true)}${statCell(ICON.pot, "Cook", recipe.cookLabel, true)}${statCell(ICON.cutlery, "Serves", recipe.yieldLabel, true)}</div>`;
+}
+
+function searchForm(search) {
+  const controls = search.controls ? ` aria-controls="recipe-grid"` : "";
+  return `<form class="search no-print" id="site-search" role="search" action="${escapeHtml(search.action)}" method="get">
+        <label class="sr-only" for="q">${escapeHtml(search.label)}</label>
+        <input id="q" name="q" type="search" placeholder="${escapeHtml(search.placeholder)}" autocomplete="off"${controls}>
+        <button type="submit">${SEARCH_SVG}<span class="sr-only">${escapeHtml(search.label)}</span></button>
+      </form>`;
+}
+
+const MENU_SCRIPT = `<script>
+(function () {
+  var header = document.querySelector(".hdr");
+  if (!header) return;
+  var menuBtn = header.querySelector("[data-menu-toggle]");
+  var searchBtn = header.querySelector("[data-search-toggle]");
+  var input = header.querySelector("#q");
+  function setOpen(btn, open, openLabel, closeLabel) {
+    if (!btn) return;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    var label = btn.querySelector(".sr-only");
+    if (label) label.textContent = open ? closeLabel : openLabel;
+  }
+  if (menuBtn) {
+    menuBtn.addEventListener("click", function () {
+      var open = header.classList.toggle("is-menu");
+      header.classList.remove("is-search");
+      setOpen(menuBtn, open, "Open menu", "Close menu");
+      setOpen(searchBtn, false, "Open search", "Close search");
+    });
+  }
+  if (searchBtn) {
+    searchBtn.addEventListener("click", function () {
+      var open = header.classList.toggle("is-search");
+      header.classList.remove("is-menu");
+      setOpen(searchBtn, open, "Open search", "Close search");
+      setOpen(menuBtn, false, "Open menu", "Close menu");
+      if (open && input) input.focus();
+    });
+  }
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    header.classList.remove("is-menu");
+    header.classList.remove("is-search");
+    setOpen(menuBtn, false, "Open menu", "Close menu");
+    setOpen(searchBtn, false, "Open search", "Close search");
+  });
+})();
+</script>`;
 
 export function documentHtml({
   site,
@@ -27,11 +128,20 @@ export function documentHtml({
   main,
   current,
   includeSearchScript = false,
+  search = null,
 }) {
   const canonical = pageUrl(site, canonicalPath);
   const imageUrl = absoluteImage(site, image);
   const recipesCurrent = current === "recipes" ? ` aria-current="page"` : "";
   const aboutCurrent = current === "about" ? ` aria-current="page"` : "";
+  const blogCurrent = current === "blog" ? ` aria-current="page"` : "";
+  const searchConfig = search ?? {
+    action: "/",
+    label: "Search recipes",
+    placeholder: "Search recipes…",
+    controls: false,
+  };
+  const year = new Date().getFullYear();
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,7 +154,7 @@ export function documentHtml({
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
-  <meta name="theme-color" content="#f8fbf6">
+  <meta name="theme-color" content="#FBCC04">
   <meta property="og:site_name" content="${escapeHtml(site.name)}">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
@@ -65,35 +175,70 @@ export function documentHtml({
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/fonts/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/roboto-900italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jost-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
   <link rel="alternate" type="application/rss+xml" title="${escapeHtml(`${site.name} articles`)}" href="${escapeHtml(`${site.url}/blog/feed.xml`)}">
   ${jsonLdScript(jsonLd)}
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <header class="site-header no-print">
-    <div class="wrap header-inner">
-      <a class="brand" href="/"><picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="102" height="72" alt="Just Vegan Recipes"></picture></a>
-      <nav aria-label="Primary">
+  <header class="hdr no-print">
+    <div class="wrap">
+      <a class="logo" href="/">${logoHtml()}</a>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="/"${recipesCurrent}>Recipes</a>
-        <a href="/blog/"${current === "blog" ? ' aria-current="page"' : ""}>Blog</a>
+        <a href="/blog/"${blogCurrent}>Blog</a>
         <a href="/about/"${aboutCurrent}>About</a>
-        ${externalLink(site.channelUrl, "YouTube")}
+        ${externalLink(site.channelUrl, "YouTube", "nav-yt")}
       </nav>
+      <div class="sp"></div>
+      ${searchForm(searchConfig)}
+      ${externalLink(site.channelUrl, "Watch on YouTube", "btn yellow sm watch-btn", PLAY)}
+      <div class="burger">
+        <button class="icon-btn" type="button" data-search-toggle aria-expanded="false" aria-controls="site-search">${SEARCH_SVG}<span class="sr-only">Open search</span></button>
+        <button class="icon-btn y" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">${MENU_SVG}<span class="sr-only">Open menu</span></button>
+      </div>
     </div>
   </header>
   <main id="content">
     ${main}
   </main>
-  <footer class="site-footer no-print">
-    <div class="wrap footer-inner">
-      <p><strong>${escapeHtml(site.name)}</strong></p>
-      <p>As an Amazon Associate I earn from qualifying purchases.</p>
-      <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="/about/">About this site</a> · <a href="/disclosure/">Affiliate disclosure</a></p>
+  <footer class="ftr no-print">
+    <div class="wrap">
+      <div class="top">
+        <div class="brand-col">
+          <a class="logo" href="/">${logoHtml()}</a>
+          <p class="tag">Full ingredient lists and numbered steps for every video, with the same amounts, temperatures, and times.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/">Recipes</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/about/">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Channel</h2>
+          <ul>
+            <li>${externalLink(site.channelUrl, "YouTube")}</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Info</h2>
+          <ul>
+            <li><a href="/disclosure/">Affiliate disclosure</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bot">
+        <p>© ${year} ${escapeHtml(site.name)} · ${escapeHtml(site.domain)}</p>
+        <p>As an Amazon Associate I earn from qualifying purchases.</p>
+      </div>
     </div>
   </footer>
+  ${MENU_SCRIPT}
   ${includeSearchScript ? `<script src="/js/home.js" defer></script>` : ""}
 </body>
 </html>
@@ -125,9 +270,9 @@ function breadcrumbLd(site, items) {
   };
 }
 
-function tagLinks(tags) {
-  return `<ul class="tag-list">${tags
-    .map((tag) => `<li><a href="/tags/${tagSlug(tag)}/">${escapeHtml(tag)}</a></li>`)
+function tagPills(tags) {
+  return `<ul class="tag-pills">${tags
+    .map((tag) => `<li><a class="pill-head mint sm" href="/tags/${tagSlug(tag)}/">${escapeHtml(tag)}</a></li>`)
     .join("")}</ul>`;
 }
 
@@ -140,13 +285,6 @@ function videoFrame(video) {
     </div>
     <p class="video-caption">${externalLink(video.url, `Watch “${video.title}” on YouTube`)}</p>
   </div>`;
-}
-
-function stat(label, value) {
-  if (!value) {
-    return `<div class="stat"><span class="stat-label">${escapeHtml(label)}</span><span class="stat-value" aria-label="Not listed separately">—</span></div>`;
-  }
-  return `<div class="stat"><span class="stat-label">${escapeHtml(label)}</span><span class="stat-value">${escapeHtml(value)}</span></div>`;
 }
 
 function ingredientList(ingredients) {
@@ -163,11 +301,10 @@ function ingredientList(ingredients) {
       const items = group.items
         .map((ingredient) => {
           const amount = ingredient.amount
-            ? `<span class="amount">${escapeHtml(ingredient.amount)}</span>`
+            ? `<span class="amount">${escapeHtml(ingredient.amount)}</span> `
             : "";
           const note = ingredient.note ? `<span class="ingredient-note">${escapeHtml(ingredient.note)}</span>` : "";
-          const className = ingredient.amount ? "" : ` class="no-amount"`;
-          return `<li${className}>${amount}<span class="item">${escapeHtml(ingredient.item)}${note}</span></li>`;
+          return `<li><label><input class="cb" type="checkbox"><span class="ing-line">${amount}<span class="item">${escapeHtml(ingredient.item)}</span>${note}</span></label></li>`;
         })
         .join("");
       return `${heading}<ul class="ingredients">${items}</ul>`;
@@ -257,6 +394,10 @@ function nutritionBlock(nutrition) {
   </section>`;
 }
 
+function arcs() {
+  return `<div class="arc a1" aria-hidden="true"></div><div class="arc a2" aria-hidden="true"></div>`;
+}
+
 export function renderRecipe(site, recipe, collection) {
   const crumbItems = [
     { label: "Home", href: "/" },
@@ -274,50 +415,65 @@ export function renderRecipe(site, recipe, collection) {
         .join("")}</ul></section>`
     : "";
   const credit = recipe.photoCredit ? `<figcaption class="photo-credit">${escapeHtml(recipe.photoCredit)}</figcaption>` : "";
-  const main = `<article class="recipe wrap">
+  const watchLabel = recipe.video.type === "short" ? "Watch the Short" : "Watch the video";
+  const kind = recipe.video.type === "short" ? "Short" : "Long video";
+  const duration = clock(recipe.video.duration);
+  const main = `<article class="recipe">
     <p class="print-url">${escapeHtml(pageUrl(site, `/recipes/${recipe.slug}/`))}</p>
-    ${breadcrumbs(crumbItems)}
-    <header class="recipe-head">
-      ${series}
-      <h1>${escapeHtml(recipe.title)}</h1>
-      <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(recipe.datePublished)}">${escapeHtml(formatDate(recipe.datePublished))}</time></p>
-      <p class="lede">${escapeHtml(recipe.description)}</p>
-      ${tagLinks(recipe.tags)}
-    </header>
-    <div class="stats" aria-label="Time and yield">
-      ${stat("Prep", recipe.prepLabel)}
-      ${stat("Cook", recipe.cookLabel)}
-      ${stat("Total", recipe.totalLabel)}
-      ${stat("Yield", recipe.yieldLabel)}
-      ${recipe.nutrition ? stat("Protein", `about ${recipe.nutrition.proteinContent}`) : ""}
-    </div>
-    <p class="time-summary">${escapeHtml(recipe.timeSummary)}</p>
-    <p class="no-print"><button class="print-btn" type="button" onclick="window.print()">Print recipe</button></p>
-    <nav class="jump no-print" aria-label="On this page">
-      <a href="#ingredients">Ingredients</a>
-      <a href="#steps">Steps</a>
-      ${recipe.nutrition ? `<a href="#protein">Protein</a>` : ""}
-    </nav>
-    <figure class="hero-photo">
-      <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
-      ${credit}
-    </figure>
-    ${videoFrame(recipe.video)}
-    <div class="recipe-columns">
-      <section class="ingredients-panel" id="ingredients" aria-labelledby="ingredients-heading">
-        <h2 id="ingredients-heading">Ingredients</h2>
+    <div class="wrap">${breadcrumbs(crumbItems)}</div>
+    <section class="rhero">
+      ${arcs()}
+      <div class="wrap"><div class="grid">
+        <div>
+          ${tagPills(recipe.tags)}
+          <p><span class="pill-head yellow sm">${escapeHtml(kind)}${duration ? ` · ${escapeHtml(duration)}` : ""}</span></p>
+          ${series}
+          ${pageTitle(escapeHtml(recipe.title))}
+          <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(recipe.datePublished)}">${escapeHtml(formatDate(recipe.datePublished))}</time></p>
+          <p class="lead">${escapeHtml(recipe.description)}</p>
+          <p class="time-summary">${escapeHtml(recipe.timeSummary)}</p>
+          ${statsBar(recipe)}
+          <div class="ctas">
+            <a class="btn yellow" href="#steps">Jump to steps ${ARROW}</a>
+            ${externalLink(recipe.video.url, watchLabel, "btn white", PLAY)}
+            <button class="btn white print-btn no-print" type="button" onclick="window.print()">Print recipe</button>
+          </div>
+          <nav class="jump no-print" aria-label="On this page">
+            <a href="#ingredients">Ingredients</a>
+            <a href="#steps">Steps</a>
+            ${recipe.nutrition ? `<a href="#protein">Protein</a>` : ""}
+            ${recipe.notes.length ? `<a href="#notes">Notes</a>` : ""}
+          </nav>
+        </div>
+        <figure class="pw">
+          <div class="photo">
+            <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
+          </div>
+          ${credit}
+        </figure>
+      </div></div>
+    </section>
+    <section class="wrap ingwrap">
+      <div class="ing" id="ingredients">
+        <h2 id="ingredients-heading" class="pill-head yellow">Ingredients</h2>
+        <div class="ttl"><i aria-hidden="true"></i><p>${escapeHtml(recipe.title)}</p><i aria-hidden="true"></i></div>
         <p class="yield-line">Yield: ${escapeHtml(recipe.yield)}</p>
         ${ingredientList(recipe.ingredients)}
-      </section>
-      <section id="steps" aria-labelledby="steps-heading">
-        <h2 id="steps-heading">Steps</h2>
+      </div>
+      <div class="vid">${videoFrame(recipe.video)}</div>
+    </section>
+    <section class="dirs" id="steps" aria-labelledby="steps-heading">
+      <div class="wrap">
+        <div class="head"><h2 id="steps-heading" class="pill-head">Steps</h2></div>
         <ol class="steps">${recipe.steps
-          .map((step, index) => `<li id="step-${index + 1}">${escapeHtml(step)}</li>`)
+          .map((step, index) => `<li id="step-${index + 1}"><span class="n" aria-hidden="true">${index + 1}</span><p>${escapeHtml(step)}</p></li>`)
           .join("")}</ol>
-      </section>
+      </div>
+    </section>
+    <div class="wrap">
+      ${notes}
+      ${nutritionBlock(recipe.nutrition)}
     </div>
-    ${notes}
-    ${nutritionBlock(recipe.nutrition)}
   </article>`;
   return documentHtml({
     site,
@@ -333,7 +489,7 @@ export function renderRecipe(site, recipe, collection) {
   });
 }
 
-function card(site, recipe) {
+function card(recipe) {
   const search = [
     recipe.title,
     recipe.description,
@@ -345,29 +501,28 @@ function card(site, recipe) {
   ]
     .join(" ")
     .toLowerCase();
-  const kicker = recipe.collection ? "Long video" : recipe.tags[0];
   const protein = recipe.nutrition
     ? `<p class="card-protein">${escapeHtml(recipe.nutrition.proteinLabel)}</p>`
     : "";
-  const badge = recipe.video.type === "short" ? `<span class="badge">Short</span>` : "";
-  const media = `<a class="card-media" href="/recipes/${escapeHtml(recipe.slug)}/">
+  return `<article class="rcard" data-recipe data-search="${escapeHtml(search)}">
+    <a class="rcard-link" href="/recipes/${escapeHtml(recipe.slug)}/">
+      <div class="ph">
         <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" loading="lazy">
-        ${badge}
-      </a>`;
-  return `<article class="card" data-recipe data-search="${escapeHtml(search)}">
-    ${media}
-    <div class="card-body">
-      <p class="kicker">${escapeHtml(kicker)}</p>
-      <h3><a href="/recipes/${escapeHtml(recipe.slug)}/">${escapeHtml(recipe.title)}</a></h3>
-      <p class="card-meta">${escapeHtml(recipe.totalLabel)} · ${escapeHtml(recipe.yieldLabel)}</p>
+        <span class="pill-head mint sm">${escapeHtml(recipe.tags[0] || recipe.category)}</span>
+      </div>
+      <h3>${escapeHtml(recipe.title)}</h3>
+      ${miniStats(recipe)}
       ${protein}
-      ${tagLinks(recipe.tags)}
-    </div>
+    </a>
   </article>`;
 }
 
+function watchLabelFor(video) {
+  return video.type === "short" ? "Watch the Short" : "Watch the video";
+}
+
 export function renderHome(site, recipes, collections, articlesHtml = "") {
-  const lede = "Full ingredient lists and numbered steps for every video, with the same amounts, temperatures, and times.";
+  const feature = recipes[0];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -397,45 +552,92 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
       },
     ],
   };
-  const main = `<div class="wrap">
-    <header class="page-head">
-      <p class="eyebrow">${escapeHtml(site.domain)}</p>
-      <h1>${escapeHtml(site.name)}</h1>
-      <p class="lede">${escapeHtml(lede)}</p>
-    </header>
-    ${collections
-      .map((collection) => `<article class="feature">
-        <a class="feature-media" href="/collections/${escapeHtml(collection.slug)}/">
-          <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}">
-        </a>
-        <div class="feature-body">
-          <p class="kicker">Long video · ${collection.recipes.length} recipes</p>
-          <h2><a href="/collections/${escapeHtml(collection.slug)}/">${escapeHtml(collection.title)}</a></h2>
-          <p>${escapeHtml(collection.description)}</p>
-          <p><a class="text-link" href="/collections/${escapeHtml(collection.slug)}/">Open the collection</a></p>
+  const hero = feature
+    ? `<section class="hero">
+      ${arcs()}
+      <div class="wrap"><div class="grid">
+        <div>
+          ${pageTitle(escapeHtml(feature.title))}
+          <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(feature.datePublished)}">${escapeHtml(formatDate(feature.datePublished))}</time></p>
+          <p class="lead">${escapeHtml(feature.description)}</p>
+          ${statsBar(feature)}
+          <div class="ctas">
+            <a class="btn yellow" href="/recipes/${escapeHtml(feature.slug)}/">See the recipe ${ARROW}</a>
+            ${externalLink(feature.video.url, watchLabelFor(feature.video), "btn white", PLAY)}
+          </div>
         </div>
-      </article>`)
-      .join("")}
-    ${articlesHtml}
-    <form class="search no-print" role="search" action="/" method="get">
-      <label for="q">Search recipes</label>
-      <input id="q" name="q" type="search" placeholder="Try tofu, lentils, cinnamon" autocomplete="off" aria-controls="recipe-grid">
-    </form>
-    <noscript><p class="noscript-note">Search filters this list in the browser. Category links work without JavaScript, and every recipe is listed below.</p></noscript>
-    <nav class="tag-nav no-print" aria-label="Categories">
-      <ul class="tag-list">${site.tags
-        .map((tag) => `<li><a href="/tags/${tagSlug(tag.name)}/">${escapeHtml(tag.name)}</a></li>`)
-        .join("")}</ul>
-    </nav>
-    <div class="list-head">
-      <h2>All recipes</h2>
-      <p id="result-count">${recipes.length} recipes</p>
-    </div>
-    <p id="empty" class="empty" hidden>No recipes match that search.</p>
-    <div class="grid" id="recipe-grid">
-      ${recipes.map((recipe) => card(site, recipe)).join("")}
-    </div>
-  </div>`;
+        <div class="pw">
+          <a class="photo" href="/recipes/${escapeHtml(feature.slug)}/">
+            <img src="${escapeHtml(feature.image)}" width="${feature.imageWidth}" height="${feature.imageHeight}" alt="${escapeHtml(feature.imageAlt)}" fetchpriority="high">
+          </a>
+          ${feature.photoCredit ? `<p class="photo-credit">${escapeHtml(feature.photoCredit)}</p>` : ""}
+        </div>
+      </div></div>
+    </section>`
+    : "";
+  const shorts = recipes.filter((recipe) => recipe.video.type === "short");
+  const shortsHtml = shorts.length
+    ? `<div class="watch-label"><span class="pill-head yellow sm">Shorts</span><span class="bar" aria-hidden="true"></span></div>
+      <div class="shorts">${shorts
+        .map((recipe) => `<a class="short" href="/recipes/${escapeHtml(recipe.slug)}/"><span class="v"><img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="" loading="lazy"></span><span class="sr-only">${escapeHtml(recipe.title)}</span></a>`)
+        .join("")}</div>`
+    : "";
+  const watch = collections
+    .map((collection) => `<div class="watch-feature">
+        <a class="vthumb" href="/collections/${escapeHtml(collection.slug)}/">
+          <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}">
+          <span class="play">${PLAY}</span>
+          <span class="dur">${escapeHtml(clock(collection.video.duration))}</span>
+        </a>
+        <div class="watch-copy">
+          <span class="pill-head mint sm">Long video · ${collection.recipes.length} recipes</span>
+          <h3><a href="/collections/${escapeHtml(collection.slug)}/">${escapeHtml(collection.title)}</a></h3>
+          <p>${escapeHtml(collection.description)}</p>
+          <a class="btn white sm" href="/collections/${escapeHtml(collection.slug)}/">${PLAY} Watch now</a>
+        </div>
+      </div>`)
+    .join("");
+  const tiles = site.tags
+    .map((tag) => {
+      const sample = recipes.find((recipe) => recipe.tags.includes(tag.name));
+      if (!sample) return "";
+      return `<a class="tile" href="/tags/${tagSlug(tag.name)}/">
+        <img src="${escapeHtml(sample.image)}" width="${sample.imageWidth}" height="${sample.imageHeight}" alt="" loading="lazy">
+        <span class="lab"><b>${escapeHtml(tag.name)}</b><span class="go" aria-hidden="true">${ARROW}</span></span>
+      </a>`;
+    })
+    .join("");
+  const main = `${hero}
+    <section class="sect" id="recipes">
+      <div class="wrap">
+        <div class="sec-head">
+          ${sectionTitle("Latest recipes")}
+          <p id="result-count" class="count">${recipes.length === 1 ? "1 recipe" : `${recipes.length} recipes`}</p>
+        </div>
+        <noscript><p class="noscript-note">Search filters this list in the browser. Category links work without JavaScript, and every recipe is listed below.</p></noscript>
+        <p id="empty" class="empty" hidden>No recipes match that search.</p>
+        <div class="grid3" id="recipe-grid">
+          ${recipes.map((recipe) => card(recipe)).join("")}
+        </div>
+      </div>
+    </section>
+    <section class="sect">
+      <div class="wrap">
+        <div class="sec-head">
+          ${sectionTitle("Watch on YouTube")}
+          ${externalLink(site.channelUrl, "Subscribe", "btn yellow sm", ARROW)}
+        </div>
+        ${watch}
+        ${shortsHtml}
+      </div>
+    </section>
+    <section class="sect">
+      <div class="wrap">
+        <div class="sec-head">${sectionTitle("Browse collections")}</div>
+        <div class="coll">${tiles}</div>
+      </div>
+    </section>
+    ${articlesHtml}`;
   return documentHtml({
     site,
     title: `${site.name} | Vegan recipes from the channel`,
@@ -448,6 +650,12 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
     main,
     current: "recipes",
     includeSearchScript: true,
+    search: {
+      action: "/",
+      label: "Search recipes",
+      placeholder: "Try tofu, lentils, cinnamon",
+      controls: true,
+    },
   });
 }
 
@@ -485,21 +693,17 @@ export function renderTag(site, tag, recipes) {
   const main = `<div class="wrap">
     ${breadcrumbs(crumbItems)}
     <header class="page-head">
-      <p class="eyebrow">Category</p>
-      <h1>${escapeHtml(tag.name)}</h1>
+      <p><span class="pill-head mint sm">Category</span></p>
+      ${pageTitle(escapeHtml(tag.name))}
       <p class="lede">${escapeHtml(tag.description)}</p>
     </header>
-    <form class="search no-print" role="search" action="${escapeHtml(path)}" method="get">
-      <label for="q">Search these recipes</label>
-      <input id="q" name="q" type="search" placeholder="Filter by name or ingredient" autocomplete="off" aria-controls="recipe-grid">
-    </form>
-    <div class="list-head">
-      <h2>Recipes</h2>
-      <p id="result-count">${recipes.length === 1 ? "1 recipe" : `${recipes.length} recipes`}</p>
+    <div class="sec-head">
+      <h2 class="sec-title">Recipes<i class="brush" aria-hidden="true"></i></h2>
+      <p id="result-count" class="count">${recipes.length === 1 ? "1 recipe" : `${recipes.length} recipes`}</p>
     </div>
     <p id="empty" class="empty" hidden>No recipes match that search.</p>
-    <div class="grid" id="recipe-grid">
-      ${recipes.map((recipe) => card(site, recipe)).join("")}
+    <div class="grid3" id="recipe-grid">
+      ${recipes.map((recipe) => card(recipe)).join("")}
     </div>
   </div>`;
   const image = recipes[0]?.image || site.defaultImage;
@@ -516,6 +720,12 @@ export function renderTag(site, tag, recipes) {
     main,
     current: "recipes",
     includeSearchScript: true,
+    search: {
+      action: path,
+      label: "Search these recipes",
+      placeholder: "Filter by name or ingredient",
+      controls: true,
+    },
   });
 }
 
@@ -573,9 +783,14 @@ export function renderCollection(site, collection, recipes) {
     .map((recipe, index) => {
       const protein = recipe.nutrition ? ` · ${escapeHtml(recipe.nutrition.proteinLabel)}` : "";
       return `<li class="collection-item">
-        <p class="kicker">Recipe ${index + 1}</p>
-        <h3><a href="/recipes/${escapeHtml(recipe.slug)}/">${escapeHtml(recipe.title)}</a></h3>
-        <p>${escapeHtml(recipe.totalLabel)} · ${escapeHtml(recipe.yieldLabel)}${protein}</p>
+        <a class="collection-card" href="/recipes/${escapeHtml(recipe.slug)}/">
+          <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="" loading="lazy">
+          <span>
+            <span class="kicker">Recipe ${index + 1}</span>
+            <strong>${escapeHtml(recipe.title)}</strong>
+            <span class="card-meta">${escapeHtml(recipe.totalLabel)} · ${escapeHtml(recipe.yieldLabel)}${protein}</span>
+          </span>
+        </a>
         <p>${escapeHtml(recipe.description)}</p>
       </li>`;
     })
@@ -584,37 +799,50 @@ export function renderCollection(site, collection, recipes) {
   const credit = collection.photoCredit
     ? `<figcaption class="photo-credit">${escapeHtml(collection.photoCredit)}</figcaption>`
     : "";
-  const main = `<article class="collection wrap">
+  const main = `<article class="collection">
     <p class="print-url">${escapeHtml(url)}</p>
-    ${breadcrumbs(crumbItems)}
-    <header class="recipe-head">
-      <p class="kicker">Long video · ${recipes.length} recipes</p>
-      <h1>${escapeHtml(collection.title)}</h1>
-      <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(collection.datePublished)}">${escapeHtml(formatDate(collection.datePublished))}</time></p>
-      <p class="lede">${escapeHtml(collection.description)}</p>
-    </header>
-    <figure class="hero-photo">
-      <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}" fetchpriority="high">
-      ${credit}
-    </figure>
-    ${videoFrame(collection.video)}
-    <section class="protein-block">
-      <h2>Protein across the five meals</h2>
-      <p>${escapeHtml(collection.proteinNote)}</p>
+    <div class="wrap">${breadcrumbs(crumbItems)}</div>
+    <section class="rhero">
+      ${arcs()}
+      <div class="wrap"><div class="grid">
+        <div>
+          <p><span class="pill-head mint sm">Long video · ${recipes.length} recipes</span></p>
+          ${pageTitle(escapeHtml(collection.title))}
+          <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(collection.datePublished)}">${escapeHtml(formatDate(collection.datePublished))}</time></p>
+          <p class="lead">${escapeHtml(collection.description)}</p>
+          <div class="ctas">
+            <a class="btn yellow" href="#recipes-in-video">Recipes in this video ${ARROW}</a>
+            ${externalLink(collection.video.url, "Watch on YouTube", "btn white", PLAY)}
+          </div>
+        </div>
+        <figure class="pw">
+          <div class="photo">
+            <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}" fetchpriority="high">
+          </div>
+          ${credit}
+        </figure>
+      </div></div>
     </section>
-    <section>
-      <h2>Recipes in this video</h2>
-      <ol class="collection-list">${items}</ol>
-    </section>
-    <section class="notes">
-      <h2>A note on protein and exercise</h2>
-      <p>${escapeHtml(collection.generalNote)}</p>
-      <p>${externalLink(collection.generalNoteUrl, collection.generalNoteLinkLabel)}</p>
-    </section>
-    <section class="notes">
-      <h2>Photo credits</h2>
-      <ul>${credits}</ul>
-    </section>
+    <div class="wrap">
+      ${videoFrame(collection.video)}
+      <section class="protein-block">
+        <h2>Protein across the five meals</h2>
+        <p>${escapeHtml(collection.proteinNote)}</p>
+      </section>
+      <section id="recipes-in-video">
+        <h2>Recipes in this video</h2>
+        <ol class="collection-list">${items}</ol>
+      </section>
+      <section class="notes">
+        <h2>A note on protein and exercise</h2>
+        <p>${escapeHtml(collection.generalNote)}</p>
+        <p>${externalLink(collection.generalNoteUrl, collection.generalNoteLinkLabel)}</p>
+      </section>
+      <section class="notes">
+        <h2>Photo credits</h2>
+        <ul>${credits}</ul>
+      </section>
+    </div>
   </article>`;
   return documentHtml({
     site,
@@ -654,11 +882,10 @@ export function renderAbout(site) {
       breadcrumbLd(site, crumbItems),
     ],
   };
-  const main = `<div class="wrap"><article class="prose">
+  const main = `<div class="wrap prose-page"><article class="prose">
     ${breadcrumbs(crumbItems)}
     <header class="page-head">
-      <p class="eyebrow">${escapeHtml(site.domain)}</p>
-      <h1>About</h1>
+      ${pageTitle("About")}
     </header>
     <p>Just Vegan Recipes is a YouTube channel. Each video has a written recipe here, with the same amounts, temperatures, and times, so a video description can link straight to the method.</p>
     <p>Watch the channel: ${externalLink(site.channelUrl, "Just Vegan Recipes on YouTube")}.</p>
@@ -689,10 +916,11 @@ export function renderNotFound(site) {
     description,
   };
   const main = `<div class="wrap"><div class="page-head">
-    <p class="eyebrow">404</p>
-    <h1>That page is not here</h1>
+    <p><span class="pill-head yellow sm">404</span></p>
+    <h1 class="serif">That page is not here</h1>
+    <i class="brush cta-brush" aria-hidden="true"></i>
     <p class="lede">${escapeHtml(description)}</p>
-    <p><a class="text-link" href="/">Back to the recipes</a></p>
+    <p><a class="btn yellow" href="/">Back to the recipes ${ARROW}</a></p>
   </div></div>`;
   return documentHtml({
     site,

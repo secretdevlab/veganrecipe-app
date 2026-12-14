@@ -137,6 +137,7 @@ if (existsSync(join(root, "content", "blog", "images"))) {
   cpSync(join(root, "content", "blog", "images"), join(out, "blog", "images"), { recursive: true });
 }
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });
+cpSync(join(root, "assets", "theme"), join(out, "theme"), { recursive: true });
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
 for (const file of ["logo.png", "logo.webp", "logo-2x.png", "logo-2x.webp"]) {
