@@ -37,38 +37,42 @@ function pager(basePath, page, pages) {
   return `<nav class="pager" aria-label="Articles"><p>${newer}<span>Page ${page} of ${pages}</span>${older}</p></nav>`;
 }
 
+const ARROW = `<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+
 function postCard(post) {
-  return `<article class="card">
-    <a class="card-media" href="/blog/${escapeHtml(post.slug)}/">
-      <img src="${escapeHtml(post.hero)}" width="1280" height="720" alt="${escapeHtml(post.heroAlt)}" loading="lazy">
-    </a>
-    <div class="card-body">
-      <p class="kicker">${escapeHtml(post.category)}</p>
-      <h3><a href="/blog/${escapeHtml(post.slug)}/">${escapeHtml(post.title)}</a></h3>
+  return `<article class="rcard">
+    <a class="rcard-link" href="/blog/${escapeHtml(post.slug)}/">
+      <div class="ph">
+        <img src="${escapeHtml(post.hero)}" width="1280" height="720" alt="${escapeHtml(post.heroAlt)}" loading="lazy">
+        <span class="pill-head mint sm">${escapeHtml(post.category)}</span>
+      </div>
+      <h3>${escapeHtml(post.title)}</h3>
       <p class="card-meta"><time datetime="${escapeHtml(post.date)}">${escapeHtml(formatDate(post.date))}</time> · ${post.readingMinutes} min read</p>
-      <p>${escapeHtml(post.description)}</p>
-    </div>
+      <p class="excerpt">${escapeHtml(post.description)}</p>
+    </a>
   </article>`;
 }
 
 export function latestArticlesHtml(posts) {
   if (!posts.length) return "";
-  return `<section class="latest-articles" aria-labelledby="latest-articles-heading">
-    <div class="list-head">
-      <h2 id="latest-articles-heading">Latest articles</h2>
-      <p><a class="text-link" href="/blog/">All articles</a></p>
+  return `<section class="sect latest-articles" aria-labelledby="latest-articles-heading">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="latest-articles-heading" class="sec-title">Latest articles<i class="brush" aria-hidden="true"></i></h2>
+        <a class="btn white sm" href="/blog/">All articles ${ARROW}</a>
+      </div>
+      <div class="grid3">${posts.slice(0, 3).map(postCard).join("")}</div>
     </div>
-    <div class="grid">${posts.slice(0, 3).map(postCard).join("")}</div>
   </section>`;
 }
 
 function categoryNav(active) {
   const cats = ["Recipes", "Nutrition", "Guides", "Lifestyle", "Ingredients"];
-  const all = `<li><a href="/blog/"${active === "all" ? ' aria-current="page"' : ""}>All</a></li>`;
+  const all = `<li><a class="pill-head sm${active === "all" ? " yellow" : " mint"}" href="/blog/"${active === "all" ? ' aria-current="page"' : ""}>All</a></li>`;
   const rest = cats
     .map((name) => {
-      const current = active === name ? ' aria-current="page"' : "";
-      return `<li><a href="/blog/category/${tagSlug(name)}/"${current}>${escapeHtml(name)}</a></li>`;
+      const current = active === name;
+      return `<li><a class="pill-head sm${current ? " yellow" : " mint"}" href="/blog/category/${tagSlug(name)}/"${current ? ' aria-current="page"' : ""}>${escapeHtml(name)}</a></li>`;
     })
     .join("");
   return `<nav class="tag-nav" aria-label="Blog categories"><ul class="tag-list">${all}${rest}</ul></nav>`;
@@ -104,12 +108,12 @@ export function renderBlogIndex(site, { posts, page, pages, heading, lede, path,
   const main = `<div class="wrap">
     ${crumbs(crumbItems)}
     <header class="page-head">
-      <p class="eyebrow">Journal</p>
-      <h1>${escapeHtml(heading)}</h1>
+      <p><span class="pill-head mint sm">Journal</span></p>
+      <div class="title-ci"><h1>${escapeHtml(heading)}</h1><i class="brush" aria-hidden="true"></i></div>
       <p class="lede">${escapeHtml(lede)}</p>
     </header>
     ${categoryNav(activeCategory)}
-    <div class="grid blog-list">
+    <div class="grid3 blog-list">
       ${posts.map(postCard).join("") || "<p>No articles in this list yet.</p>"}
     </div>
     ${pager(path, page, pages)}
@@ -141,11 +145,12 @@ function youtubeBlock(id, recipes) {
 
 function linkedRecipeCard(recipe) {
   return `<a class="recipe-link-card" href="/recipes/${escapeHtml(recipe.slug)}/">
-    <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}">
+    <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="">
     <span>
       <span class="kicker">Recipe</span>
       <strong>${escapeHtml(recipe.title)}</strong>
       <span class="card-meta">${escapeHtml(recipe.totalLabel)} · ${escapeHtml(recipe.yieldLabel)}</span>
+      <span class="sr-only">${escapeHtml(recipe.imageAlt)}</span>
     </span>
   </a>`;
 }
@@ -169,19 +174,21 @@ function embeddedRecipeHtml(recipe) {
     .map(([name, items]) => {
       const heading = name ? `<h3>${escapeHtml(name)}</h3>` : "";
       const rows = items
-        .map((item) => `<li><span class="amount">${escapeHtml(item.amount || "")}</span><span class="item">${escapeHtml(item.item)}</span></li>`)
+        .map((item) => `<li><span class="amount">${escapeHtml(item.amount || "")}</span> <span class="item">${escapeHtml(item.item)}</span></li>`)
         .join("");
       return `${heading}<ul class="ingredients">${rows}</ul>`;
     })
     .join("");
-  const steps = recipe.steps.map((step, index) => `<li id="post-step-${index + 1}">${escapeHtml(step)}</li>`).join("");
+  const steps = recipe.steps
+    .map((step, index) => `<li id="post-step-${index + 1}"><span class="n" aria-hidden="true">${index + 1}</span><p>${escapeHtml(step)}</p></li>`)
+    .join("");
   return `<section class="embedded-recipe" id="recipe">
     <h2>${escapeHtml(recipe.title)}</h2>
     <p>${escapeHtml(recipe.description)}</p>
     <p class="card-meta">${escapeHtml(recipe.totalLabel)} · ${escapeHtml(recipe.yield)}</p>
-    <h3>Ingredients</h3>
+    <h3 class="pill-head yellow sm">Ingredients</h3>
     ${lists}
-    <h3>Steps</h3>
+    <h3 class="pill-head sm">Steps</h3>
     <ol class="steps">${steps}</ol>
   </section>`;
 }
@@ -239,28 +246,30 @@ export function renderPost(site, post, recipes, related) {
     .map((slug) => recipes.find((recipe) => recipe.slug === slug))
     .filter(Boolean);
   const relatedHtml = related.length
-    ? `<section><h2>More articles</h2><div class="grid">${related.map(postCard).join("")}</div></section>`
+    ? `<section class="sect"><div class="sec-head"><h2 class="sec-title">More articles<i class="brush" aria-hidden="true"></i></h2></div><div class="grid3">${related.map(postCard).join("")}</div></section>`
     : "";
-  const main = `<article class="post wrap">
-    ${crumbs(crumbItems)}
-    ${post.affiliate ? `<p class="affiliate-note">${escapeHtml(AFFILIATE_NOTE)}</p>` : ""}
-    <header class="recipe-head">
-      <p class="kicker"><a href="/blog/category/${tagSlug(post.category)}/">${escapeHtml(post.category)}</a></p>
-      <h1>${escapeHtml(post.title)}</h1>
-      <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(post.date)}">${escapeHtml(formatDate(post.date))}</time> · ${post.readingMinutes} min read</p>
-      <p class="lede">${escapeHtml(post.description)}</p>
-    </header>
-    <figure class="hero-photo">
-      <img src="${escapeHtml(post.hero)}" width="1280" height="720" alt="${escapeHtml(post.heroAlt)}" fetchpriority="high">
-    </figure>
-    ${post.youtube.map((id) => youtubeBlock(id, recipes)).join("")}
-    <div class="post-body">${post.html}</div>
-    ${linked.length ? `<section class="related-recipes"><h2>Recipes from the channel</h2><div class="recipe-link-list">${linked.map(linkedRecipeCard).join("")}</div></section>` : ""}
-    ${post.recipe ? embeddedRecipeHtml(post.recipe) : ""}
-    ${linkList("Kitchen tools", post.tools)}
-    ${linkList("Shop this post", post.products)}
-    ${relatedHtml}
-    <p class="back-link"><a class="text-link" href="/blog/">Back to the blog</a></p>
+  const main = `<article class="post-page">
+    <div class="wrap">
+      ${crumbs(crumbItems)}
+      ${post.affiliate ? `<p class="affiliate-note">${escapeHtml(AFFILIATE_NOTE)}</p>` : ""}
+      <header class="page-head">
+        <p><a class="pill-head mint sm" href="/blog/category/${tagSlug(post.category)}/">${escapeHtml(post.category)}</a></p>
+        <div class="title-ci"><h1>${escapeHtml(post.title)}</h1><i class="brush" aria-hidden="true"></i></div>
+        <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(post.date)}">${escapeHtml(formatDate(post.date))}</time> · ${post.readingMinutes} min read</p>
+        <p class="lede">${escapeHtml(post.description)}</p>
+      </header>
+      <figure class="hero-photo">
+        <img src="${escapeHtml(post.hero)}" width="1280" height="720" alt="${escapeHtml(post.heroAlt)}" fetchpriority="high">
+      </figure>
+      ${post.youtube.map((id) => youtubeBlock(id, recipes)).join("")}
+      <div class="post-body">${post.html}</div>
+      ${linked.length ? `<section class="related-recipes"><h2>Recipes from the channel</h2><div class="recipe-link-list">${linked.map(linkedRecipeCard).join("")}</div></section>` : ""}
+      ${post.recipe ? embeddedRecipeHtml(post.recipe) : ""}
+      ${linkList("Kitchen tools", post.tools)}
+      ${linkList("Shop this post", post.products)}
+      ${relatedHtml}
+      <p class="back-link"><a href="/blog/">Back to the blog</a></p>
+    </div>
   </article>`;
   return documentHtml({
     site,
@@ -283,10 +292,10 @@ export function renderDisclosure(site) {
     { label: "Home", href: "/" },
     { label: "Affiliate disclosure", href: path },
   ];
-  const main = `<article class="prose wrap">
+  const main = `<article class="prose wrap prose-page">
     ${crumbs(crumbItems)}
     <header class="page-head">
-      <h1>Affiliate disclosure</h1>
+      <div class="title-ci"><h1>Affiliate disclosure</h1><i class="brush" aria-hidden="true"></i></div>
     </header>
     <p>Just Vegan Recipes participates in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.</p>
     <p>When a link on this site is an affiliate link, Just Vegan Recipes may earn a commission if you buy through it. That does not change the price you pay.</p>
