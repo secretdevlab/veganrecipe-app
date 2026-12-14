@@ -25,7 +25,7 @@ export const mustInclude = {
     "FDC 169593",
     "FDC 173944",
     "FDC 168191",
-    "8dWkvO5lGmo",
+    "8i5qFtJ3_nU",
     "No protein powder",
   ],
   "tomato-basil-bruschetta": [
@@ -189,7 +189,7 @@ export const mustInclude = {
     "FDC 171711",
     "FDC 170182",
     "FDC 170554",
-    "CsOiL4mkOsQ",
+    "R_NtvBqkHJE",
   ],
   "turmeric-tofu-breakfast-skillet": [
     "14 oz / 396 g",
@@ -212,7 +212,7 @@ export const mustInclude = {
     "FDC 170457",
     "FDC 172688",
     "113.5 g",
-    "CsOiL4mkOsQ",
+    "R_NtvBqkHJE",
   ],
   "red-lentil-soup": [
     "1 1/2 cups (288 g)",
@@ -235,7 +235,7 @@ export const mustInclude = {
     "FDC 170000",
     "FDC 170393",
     "FDC 170459",
-    "CsOiL4mkOsQ",
+    "Od0x7UUONP8",
   ],
   "black-bean-corn-tacos": [
     "about 1 1/2 cups",
@@ -256,7 +256,7 @@ export const mustInclude = {
     "FDC 171705",
     "FDC 175037",
     "129 g per serving",
-    "CsOiL4mkOsQ",
+    "R_NtvBqkHJE",
   ],
   "crispy-roasted-chickpeas": [
     "about 1 1/2 cups",
@@ -269,7 +269,7 @@ export const mustInclude = {
     "about 30 minutes",
     "FDC 173757",
     "123 g per serving",
-    "CsOiL4mkOsQ",
+    "R_NtvBqkHJE",
   ],
 };
 
@@ -278,7 +278,7 @@ export const collectionMustInclude = [
   "about 17, 30, 18, 24, and 11 grams",
   "no protein powder",
   "about 30 minutes or less",
-  "CsOiL4mkOsQ",
+  "R_NtvBqkHJE",
   "1.4–2.0",
   "jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
   "banana-blueberry-oatmeal",

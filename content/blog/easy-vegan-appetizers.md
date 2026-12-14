@@ -117,6 +117,8 @@ Brush toasted baguette slices with vegan pesto, or spread a thin layer under the
 
 Fine bulgur, lots of parsley, mint, tomatoes, green onions, lemon juice, and olive oil come together in about 20 minutes. For a party, spoon it into small cups or onto thick cucumber rounds so guests can grab a bite. Bulgur is wheat, so label it for guests who avoid gluten.
 
+::youtube 0tRG76AZt0o | Lebanese Tabbouleh in 20 Minutes | Vegan by Default
+
 ### 10. A big vegetable platter with two dips
 
 Carrot and celery sticks, cucumber rounds, cherry tomatoes, snap peas, and bell pepper strips around a bowl of hummus and a bowl of guacamole. Add tortilla chips, olives, and other [accidentally vegan foods](/blog/accidentally-vegan-foods/) from the store to fill out the board with no extra cooking.

@@ -75,7 +75,7 @@ export function documentHtml({
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header no-print">
     <div class="wrap header-inner">
-      <a class="brand" href="/"><picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="102" height="72" alt="Just Vegan Recipes"></picture></a>
+      <a class="brand" href="/"><picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="100" height="72" alt="Just Vegan Recipes"></picture></a>
       <nav aria-label="Primary">
         <a href="/"${recipesCurrent}>Recipes</a>
         <a href="/blog/"${current === "blog" ? ' aria-current="page"' : ""}>Blog</a>
@@ -131,10 +131,12 @@ function tagLinks(tags) {
     .join("")}</ul>`;
 }
 
-function videoFrame(video) {
+function videoFrame(video, { related = false } = {}) {
   const short = video.type === "short" ? " is-short" : "";
   const src = `https://www.youtube-nocookie.com/embed/${video.id}`;
+  const label = related ? `<p class="kicker">More from the channel</p>` : "";
   return `<div class="video-block no-print">
+    ${label}
     <div class="video-frame${short}">
       <iframe src="${escapeHtml(src)}" title="${escapeHtml(`YouTube video: ${video.title}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
@@ -211,7 +213,9 @@ function recipeJsonLd(site, recipe, crumbItems) {
     suitableForDiet: "https://schema.org/VeganDiet",
     inLanguage: "en",
     mainEntityOfPage: url,
-    video: {
+  };
+  if (recipe.video) {
+    node.video = {
       "@type": "VideoObject",
       name: recipe.video.title,
       description: recipe.video.description,
@@ -219,8 +223,8 @@ function recipeJsonLd(site, recipe, crumbItems) {
       uploadDate: recipe.video.uploadDate,
       duration: recipe.video.duration,
       embedUrl: `https://www.youtube.com/embed/${recipe.video.id}`,
-    },
-  };
+    };
+  }
   if (recipe.prepTime && recipe.cookTime) {
     node.prepTime = recipe.prepTime;
     node.cookTime = recipe.cookTime;
@@ -302,7 +306,7 @@ export function renderRecipe(site, recipe, collection) {
       <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
       ${credit}
     </figure>
-    ${videoFrame(recipe.video)}
+    ${recipe.video ? videoFrame(recipe.video) : videoFrame(recipe.relatedVideo, { related: true })}
     <div class="recipe-columns">
       <section class="ingredients-panel" id="ingredients" aria-labelledby="ingredients-heading">
         <h2 id="ingredients-heading">Ingredients</h2>
@@ -345,11 +349,11 @@ function card(site, recipe) {
   ]
     .join(" ")
     .toLowerCase();
-  const kicker = recipe.collection ? "Long video" : recipe.tags[0];
+  const kicker = recipe.video?.type === "long" ? "Long video" : recipe.tags[0];
   const protein = recipe.nutrition
     ? `<p class="card-protein">${escapeHtml(recipe.nutrition.proteinLabel)}</p>`
     : "";
-  const badge = recipe.video.type === "short" ? `<span class="badge">Short</span>` : "";
+  const badge = recipe.video?.type === "short" ? `<span class="badge">Short</span>` : "";
   const media = `<a class="card-media" href="/recipes/${escapeHtml(recipe.slug)}/">
         <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" loading="lazy">
         ${badge}
@@ -409,7 +413,7 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
           <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}">
         </a>
         <div class="feature-body">
-          <p class="kicker">Long video · ${collection.recipes.length} recipes</p>
+          <p class="kicker">${collection.videoRole === "related" ? "Collection" : "Long video"} · ${collection.recipes.length} recipes</p>
           <h2><a href="/collections/${escapeHtml(collection.slug)}/">${escapeHtml(collection.title)}</a></h2>
           <p>${escapeHtml(collection.description)}</p>
           <p><a class="text-link" href="/collections/${escapeHtml(collection.slug)}/">Open the collection</a></p>
@@ -588,7 +592,7 @@ export function renderCollection(site, collection, recipes) {
     <p class="print-url">${escapeHtml(url)}</p>
     ${breadcrumbs(crumbItems)}
     <header class="recipe-head">
-      <p class="kicker">Long video · ${recipes.length} recipes</p>
+      <p class="kicker">${collection.videoRole === "related" ? "Collection" : "Long video"} · ${recipes.length} recipes</p>
       <h1>${escapeHtml(collection.title)}</h1>
       <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(collection.datePublished)}">${escapeHtml(formatDate(collection.datePublished))}</time></p>
       <p class="lede">${escapeHtml(collection.description)}</p>
@@ -597,13 +601,13 @@ export function renderCollection(site, collection, recipes) {
       <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}" fetchpriority="high">
       ${credit}
     </figure>
-    ${videoFrame(collection.video)}
+    ${videoFrame(collection.video, { related: collection.videoRole === "related" })}
     <section class="protein-block">
       <h2>Protein across the five meals</h2>
       <p>${escapeHtml(collection.proteinNote)}</p>
     </section>
     <section>
-      <h2>Recipes in this video</h2>
+      <h2>${collection.videoRole === "related" ? "Recipes in this collection" : "Recipes in this video"}</h2>
       <ol class="collection-list">${items}</ol>
     </section>
     <section class="notes">

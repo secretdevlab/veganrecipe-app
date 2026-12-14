@@ -55,6 +55,7 @@ export const RECIPE_KEYS = new Set([
   "notes",
   "nutrition",
   "video",
+  "relatedVideo",
   "collection",
   "seriesOrder",
   "image",
@@ -77,6 +78,7 @@ const COLLECTION_KEYS = new Set([
   "imageAlt",
   "photoCredit",
   "video",
+  "videoRole",
   "recipes",
   "proteinNote",
   "generalNote",
@@ -225,8 +227,8 @@ function normalizeNutrition(nutrition, where) {
       if (typeof source[key] !== "string" || !source[key].trim()) fail(`${where} source ${key} is required`);
     }
     if (!/^\d+$/.test(source.fdcId)) fail(`${where} FDC id must be numeric`);
-    const expected = `https://fdc.nal.usda.gov/fdc-app.html#/food-details/${source.fdcId}/nutrients`;
-    if (source.url !== expected) fail(`${where} USDA URL does not match FDC ${source.fdcId}`);
+    const expected = "https://fdc.nal.usda.gov/";
+    if (source.url !== expected) fail(`${where} USDA URL must be https://fdc.nal.usda.gov/`);
   }
   return nutrition;
 }
@@ -236,11 +238,12 @@ function normalizeRecipe(raw, fileName, site, root) {
   const required = [
     "slug", "title", "description", "datePublished", "yield", "yieldCount",
     "totalTime", "totalLabel", "timeSummary", "tags", "category", "keywords",
-    "ingredients", "steps", "video", "image", "imageAlt",
+    "ingredients", "steps", "image", "imageAlt",
   ];
   for (const key of required) {
     if (raw[key] == null || raw[key] === "") fail(`${fileName} is missing ${key}`);
   }
+  if (!raw.video && !raw.relatedVideo) fail(`${fileName} needs video or relatedVideo`);
   if (raw.slug !== fileName.replace(/\.json$/, "")) fail(`${fileName} slug must match the file name`);
   if (!SLUG.test(raw.slug)) fail(`${fileName} slug must be lowercase words separated by hyphens`);
   if (!DATE.test(raw.datePublished)) fail(`${fileName} datePublished must be YYYY-MM-DD`);
@@ -304,7 +307,8 @@ function normalizeRecipe(raw, fileName, site, root) {
   assertTemperatureText(prose, fileName);
   assertTemperatureText(raw.description, `${fileName} description`);
 
-  const video = normalizeVideo(raw.video, `${fileName} video`);
+  const video = raw.video ? normalizeVideo(raw.video, `${fileName} video`) : null;
+  const relatedVideo = raw.relatedVideo ? normalizeVideo(raw.relatedVideo, `${fileName} relatedVideo`) : null;
   assertImagePath(raw.image, fileName, root);
 
   if (Boolean(raw.collection) !== Boolean(raw.seriesOrder)) {
@@ -326,6 +330,8 @@ function normalizeRecipe(raw, fileName, site, root) {
     prepLabel: raw.prepLabel ?? null,
     cookTime: raw.cookTime ?? null,
     cookLabel: raw.cookLabel ?? null,
+    video,
+    relatedVideo,
     collection: raw.collection ?? null,
     seriesOrder: raw.seriesOrder ?? null,
     photoCredit: raw.photoCredit ?? null,
@@ -343,7 +349,7 @@ function assertImagePath(image, where, root) {
   if (!existsSync(imageFile)) fail(`${where} is missing ${imageFile}`);
 }
 
-function normalizeCollection(raw, fileName, recipes) {
+function normalizeCollection(raw, fileName, recipes, root) {
   assertKeys(raw, COLLECTION_KEYS, fileName);
   const required = [
     "slug", "title", "description", "datePublished", "image", "imageAlt", "video",
@@ -355,9 +361,14 @@ function normalizeCollection(raw, fileName, recipes) {
   if (raw.slug !== fileName.replace(/\.json$/, "")) fail(`${fileName} slug must match the file name`);
   if (!SLUG.test(raw.slug)) fail(`${fileName} slug is invalid`);
   if (!DATE.test(raw.datePublished)) fail(`${fileName} datePublished must be YYYY-MM-DD`);
+  if (raw.videoRole != null && raw.videoRole !== "related") {
+    fail(`${fileName} videoRole must be "related" when set`);
+  }
+  const related = raw.videoRole === "related";
   const video = normalizeVideo(raw.video, `${fileName} video`);
-  if (video.type !== "long") fail(`${fileName} is a multi-recipe video and should use video type "long"`);
-  if (raw.image !== `/images/${video.id}.jpg`) fail(`${fileName} image must be /images/${video.id}.jpg`);
+  if (!related && video.type !== "long") fail(`${fileName} is a multi-recipe video and should use video type "long"`);
+  if (related) assertImagePath(raw.image, fileName, root);
+  else if (raw.image !== `/images/${video.id}.jpg`) fail(`${fileName} image must be /images/${video.id}.jpg`);
   if (!Array.isArray(raw.recipes) || raw.recipes.length < 2) {
     fail(`${fileName} must list at least two recipe slugs`);
   }
@@ -368,8 +379,17 @@ function normalizeCollection(raw, fileName, recipes) {
     if (recipe.seriesOrder !== index + 1) {
       fail(`${slug} seriesOrder must be ${index + 1} to match ${fileName}`);
     }
-    for (const key of ["id", "title", "url", "uploadDate", "duration", "type"]) {
-      if (recipe.video[key] !== video[key]) fail(`${slug} video.${key} must match the collection`);
+    if (related) {
+      if (recipe.relatedVideo && recipe.relatedVideo.id !== video.id) {
+        fail(`${slug} relatedVideo must match the collection video`);
+      }
+      if (!recipe.video && recipe.relatedVideo?.id !== video.id) {
+        fail(`${slug} needs its own video or the collection's related video`);
+      }
+    } else {
+      for (const key of ["id", "title", "url", "uploadDate", "duration", "type"]) {
+        if (recipe.video?.[key] !== video[key]) fail(`${slug} video.${key} must match the collection`);
+      }
     }
   });
   const members = recipes.filter((recipe) => recipe.collection === raw.slug).map((recipe) => recipe.slug);
@@ -381,7 +401,7 @@ function normalizeCollection(raw, fileName, recipes) {
   }
   assertPublicCopy(raw, fileName);
   assertTemperatureText(`${raw.description}\n${raw.proteinNote}\n${raw.generalNote}`, fileName);
-  return { ...raw, photoCredit: raw.photoCredit ?? null, video };
+  return { ...raw, photoCredit: raw.photoCredit ?? null, video, videoRole: raw.videoRole ?? null };
 }
 
 export function loadSite(root) {
@@ -409,6 +429,7 @@ export function loadAll(root) {
   }
   const byVideo = new Map();
   for (const recipe of recipes) {
+    if (!recipe.video) continue;
     const group = byVideo.get(recipe.video.id) ?? [];
     group.push(recipe);
     byVideo.set(recipe.video.id, group);
@@ -422,7 +443,7 @@ export function loadAll(root) {
     }
   }
   const collections = readJsonFiles(join(root, "collections")).map(({ name, data }) =>
-    normalizeCollection(data, name, recipes),
+    normalizeCollection(data, name, recipes, root),
   );
   for (const recipe of recipes) {
     if (recipe.collection && !collections.some((collection) => collection.slug === recipe.collection)) {

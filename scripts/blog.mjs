@@ -145,6 +145,18 @@ function renderInline(text, flags) {
   return html;
 }
 
+export function youtubeEmbedHtml(id, title) {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(id)) fail(`YouTube id is not 11 characters: ${id}`);
+  const name = String(title || "").trim();
+  if (!name) fail(`YouTube embed ${id} needs a title`);
+  return `<div class="video-block no-print">
+    <div class="video-frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(id)}" title="${escapeHtml(`YouTube video: ${name}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="video-caption"><a href="https://www.youtube.com/watch?v=${escapeHtml(id)}" target="_blank" rel="noopener noreferrer">Watch “${escapeHtml(name)}” on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>`;
+}
+
 export function markdownToHtml(markdown) {
   const flags = { affiliate: false };
   const lines = markdown.replace(/\r\n/g, "\n").split("\n");
@@ -152,9 +164,16 @@ export function markdownToHtml(markdown) {
   let i = 0;
   const isList = (line) => line.startsWith("- ") || /^\d+\.\s/.test(line);
   const isHeading = (line) => line.startsWith("#");
+  const youtubeLine = (line) => line.match(/^::youtube\s+([A-Za-z0-9_-]{11})\s+\|\s+(.+)$/);
   while (i < lines.length) {
     const line = lines[i];
     if (!line.trim()) {
+      i += 1;
+      continue;
+    }
+    const embedded = youtubeLine(line);
+    if (embedded) {
+      blocks.push(youtubeEmbedHtml(embedded[1], embedded[2].trim()));
       i += 1;
       continue;
     }
@@ -192,7 +211,7 @@ export function markdownToHtml(markdown) {
       continue;
     }
     const paragraph = [];
-    while (i < lines.length && lines[i].trim() && !isHeading(lines[i]) && !isList(lines[i])) {
+    while (i < lines.length && lines[i].trim() && !isHeading(lines[i]) && !isList(lines[i]) && !youtubeLine(lines[i])) {
       paragraph.push(lines[i].trim());
       i += 1;
     }
@@ -247,10 +266,16 @@ export function normalizePost(data, body, fileName, root, recipeSlugs) {
   const heroFile = join(root, "content", "blog", "images", data.hero.slice("/blog/images/".length));
   if (!existsSync(heroFile)) fail(`${fileName} is missing ${heroFile}`);
   const tags = asArray(data.tags).map(String);
-  const youtube = asArray(data.youtube).map(String);
-  for (const id of youtube) {
+  const youtube = asArray(data.youtube).map((item) => {
+    if (item && typeof item === "object") {
+      const id = String(item.id || "");
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) fail(`${fileName} has a YouTube id that is not 11 characters: ${id}`);
+      return { id, title: item.title ? String(item.title) : "" };
+    }
+    const id = String(item);
     if (!/^[A-Za-z0-9_-]{11}$/.test(id)) fail(`${fileName} has a YouTube id that is not 11 characters: ${id}`);
-  }
+    return { id, title: "" };
+  });
   const recipes = asArray(data.recipes).map(String);
   for (const slug of recipes) {
     if (!recipeSlugs.has(slug)) fail(`${fileName} links to unknown recipe ${slug}`);

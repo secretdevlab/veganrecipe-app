@@ -12,8 +12,11 @@ tags:
 hero: /blog/images/vegan-smoothie-recipes.jpg
 heroAlt: Two tall glasses of thick, bright green smoothie flecked with blended spinach, side by side on a worn wooden table.
 youtube:
-  - 8dWkvO5lGmo
-  - cgeJj5clZho
+  - id: 7gEz6_zvEGA
+    title: 10 Delicious Vegan Smoothie Recipes
+  - 8i5qFtJ3_nU
+  - id: cgeJj5clZho
+    title: "Pineapple Cilantro Smoothie: Bright, Creamy & Tropical in 5 Minutes"
 recipes:
   - chocolate-peanut-smoothie
 tools:
@@ -84,7 +87,7 @@ Once you know the ratio, you can build almost any smoothie without a recipe. For
 
 ## 2 vegan smoothie recipes from our channel
 
-Both of these come straight from our Shorts, and the videos above show every step.
+The first video above is a roundup of 10 smoothie recipes. The chocolate peanut smoothie and the pineapple cilantro smoothie each have their own Short above, and those Shorts show every step.
 
 ### 1. Post-workout chocolate peanut smoothie
 

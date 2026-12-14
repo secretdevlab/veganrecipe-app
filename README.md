@@ -91,24 +91,25 @@ Protein object, only for a calculated USDA total:
       "fdcId": "2705405",
       "name": "Soy milk, unsweetened",
       "amount": "1 cup (244 g)",
-      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2705405/nutrients"
+      "url": "https://fdc.nal.usda.gov/"
     }
   ]
 }
 ```
 
-`proteinLabel` must start with "about". `proteinContent` is the rounded gram value schema.org prints. The URL must be the FoodData Central record for that FDC id.
+`proteinLabel` must start with "about". `proteinContent` is the rounded gram value schema.org prints. The URL is the FoodData Central home page, `https://fdc.nal.usda.gov/`. The FDC id stays in `fdcId` and in the visible “FDC” label.
 
 ### Collection file
 
-`collections/<slug>.json` is the page for a video that contains several recipes.
+`collections/<slug>.json` is the page for a group of recipes. When those recipes come from one video, that video is the page embed. Otherwise the embed can be a related video from the channel.
 
 | Field | Required | Notes |
 | --- | --- | --- |
 | `slug` | yes | Matches the file name. |
 | `title`, `description`, `datePublished` | yes | Same roles as on a recipe. |
-| `video` | yes | The shared video. `type` must be `long`. Every member recipe's video id, title, URL, date, duration, and type must match. |
-| `image`, `imageAlt` | yes | `/images/<videoId>.jpg` and a description of that picture. |
+| `video` | yes | The video embedded on the collection page. For a video that actually contains the member recipes, `type` must be `long` and every member recipe's video id, title, URL, date, duration, and type must match. |
+| `videoRole` | no | Set to `related` when the embed is another public video, not the source of these recipes. The page labels it “More from the channel.” Member recipes may then have their own `video`, or a `relatedVideo` with the same id. |
+| `image`, `imageAlt` | yes | For a source video, `/images/<videoId>.jpg`. For a related video, any recipe photo, with alt text that describes that photo. |
 | `photoCredit` | no | Credit for the thumbnail. |
 | `recipes` | yes | Member slugs in video order. `seriesOrder` must be 1 for the first slug, 2 for the second, and so on. |
 | `proteinNote` | yes | The combined protein wording, if the video states one. |

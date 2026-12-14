@@ -70,37 +70,37 @@
         "fdcId": "173904",
         "name": "Cereals, oats, regular and quick, not fortified, dry",
         "amount": "1/2 cup (40 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173904/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "175215",
         "name": "Soymilk, unsweetened, with added calcium, vitamins A and D",
         "amount": "1 cup",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175215/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "173944",
         "name": "Bananas, raw",
         "amount": "1/2 large",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "171711",
         "name": "Blueberries, raw",
         "amount": "1/4 cup",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "170182",
         "name": "Nuts, pecans",
         "amount": "2 Tbsp chopped",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170182/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "170554",
         "name": "Seeds, chia seeds, dried",
         "amount": "1/2 oz (14 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170554/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       }
     ]
   },
@@ -110,13 +110,13 @@
   "imageAlt": "Bowl of oatmeal topped with banana slices, blueberries, pecans, and chia.",
   "photoCredit": "Photo: eat kubba, Pexels.",
   "collection": "high-protein-vegan-meals",
-  "video": {
-    "id": "CsOiL4mkOsQ",
-    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
-    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
-    "uploadDate": "2026-12-02",
-    "duration": "PT8M16S",
-    "type": "long",
-    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  "relatedVideo": {
+    "id": "R_NtvBqkHJE",
+    "title": "4 Surprising Vegan Protein Sources | One Is 75% Protein",
+    "url": "https://www.youtube.com/watch?v=R_NtvBqkHJE",
+    "uploadDate": "2026-12-04",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "A short look at four plant foods that are higher in protein than they look."
   }
 }

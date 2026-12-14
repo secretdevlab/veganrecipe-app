@@ -10,10 +10,6 @@ tags:
   - beginners
 hero: /blog/images/vegan-breakfast-ideas.jpg
 heroAlt: A vegan breakfast table with a stack of pancakes topped with berries and maple syrup, a bowl of banana blueberry oatmeal, and avocado toast with cherry tomatoes.
-youtube:
-  - CsOiL4mkOsQ
-  - 8dWkvO5lGmo
-  - uJjlghiMYxI
 recipes:
   - banana-blueberry-oatmeal
   - turmeric-tofu-breakfast-skillet
@@ -79,7 +75,7 @@ Most breakfast staples are already vegan or one swap away:
 
 ### 1. Fluffy vegan pancakes
 
-Soy milk soured with apple cider vinegar gives these pancakes a tender, fluffy crumb. The recipe is at the bottom of this post. Do not stir the batter after it rests, or you will knock out the bubbles.
+Soy milk soured with apple cider vinegar gives these pancakes a tender, fluffy crumb. The full recipe is at the end of this page, with the pancake video beside it. Do not stir the batter after it rests, or you will knock out the bubbles.
 
 ### 2. Banana blueberry oatmeal
 
@@ -121,6 +117,8 @@ Cold rice, frozen peas and carrots, and soy sauce in a hot skillet make a fast, 
 
 Soy milk, silken tofu, peanut butter, hemp seeds, cocoa, banana, and dates in the blender. It comes to about 33 grams of protein per glass, with no protein powder.
 
+::youtube 8i5qFtJ3_nU | This Vegan Smoothie Has 33g of Protein | No Powder
+
 ### 11. Overnight oats
 
 Stir rolled oats with soy milk, a spoon of chia, and fruit in a jar the night before. In the morning it is ready to eat cold.
@@ -161,3 +159,5 @@ The turmeric tofu skillet and the chocolate peanut smoothie are the highest on t
 Yes. Burritos (without avocado) and pancakes freeze well, granola keeps in an airtight jar, and overnight oats are made the night before.
 
 Find more ideas on the [Just Vegan Recipes blog](/blog/).
+
+::youtube HsRyPje9pb4 | Fluffy Vegan Pancakes in 20 Minutes (No Eggs, No Dairy)

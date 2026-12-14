@@ -200,6 +200,9 @@ const bannedScan = htmlFiles.map((file) => decode(read(file))).join("\n");
 for (const phrase of globalBanned) {
   if (bannedScan.toLowerCase().includes(phrase.toLowerCase())) fail(`published HTML contains "${phrase}"`);
 }
+for (const id of ["CsOiL4mkOsQ", "wihQ4T2TrYw", "SsaDru6xo3Q", "uJjlghiMYxI", "8dWkvO5lGmo"]) {
+  if (bannedScan.includes(id)) fail(`published HTML still references deleted video ${id}`);
+}
 
 for (const recipe of recipes) {
   const relative = `recipes/${recipe.slug}/index.html`;
@@ -213,8 +216,18 @@ for (const recipe of recipes) {
       fail(`${recipe.slug} is missing ${key}`);
     }
   }
-  if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
-  if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  if (recipe.video) {
+    if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
+    if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  } else if (recipe.relatedVideo) {
+    if (!html.includes(`youtube-nocookie.com/embed/${recipe.relatedVideo.id}`)) {
+      fail(`${recipe.slug} does not embed its related video`);
+    }
+    if (!html.includes(recipe.relatedVideo.url)) fail(`${recipe.slug} does not link to its related video`);
+    if (!text.includes("More from the channel")) fail(`${recipe.slug} related video is not labeled`);
+  } else {
+    fail(`${recipe.slug} has no video`);
+  }
   if (!html.includes('onclick="window.print()"')) fail(`${recipe.slug} is missing a print button`);
   if (!html.includes(">Ingredients<") || !html.includes(">Steps<")) fail(`${recipe.slug} is missing ingredients or steps`);
   for (const line of recipe.ingredients.map(ingredientLine)) {
@@ -275,16 +288,20 @@ for (const recipe of recipes) {
   }
   const imageUrl = node.image?.[0]?.url;
   if (imageUrl !== `${site.url}${recipe.image}`) fail(`${recipe.slug} JSON-LD image URL is wrong`);
-  if (node.video?.["@type"] !== "VideoObject") fail(`${recipe.slug} JSON-LD is missing VideoObject`);
-  if (node.video?.embedUrl !== `https://www.youtube.com/embed/${recipe.video.id}`) {
-    fail(`${recipe.slug} JSON-LD embedUrl is wrong`);
+  if (recipe.video) {
+    if (node.video?.["@type"] !== "VideoObject") fail(`${recipe.slug} JSON-LD is missing VideoObject`);
+    if (node.video?.embedUrl !== `https://www.youtube.com/embed/${recipe.video.id}`) {
+      fail(`${recipe.slug} JSON-LD embedUrl is wrong`);
+    }
+    for (const key of ["name", "description", "thumbnailUrl", "uploadDate", "duration"]) {
+      if (!node.video?.[key]) fail(`${recipe.slug} JSON-LD video is missing ${key}`);
+    }
+    if (node.video?.name !== recipe.video.title) fail(`${recipe.slug} JSON-LD video name mismatch`);
+    if (node.video?.uploadDate !== recipe.video.uploadDate) fail(`${recipe.slug} JSON-LD uploadDate mismatch`);
+    if (node.video?.duration !== recipe.video.duration) fail(`${recipe.slug} JSON-LD video duration mismatch`);
+  } else if (node.video) {
+    fail(`${recipe.slug} JSON-LD presents a related video as the recipe video`);
   }
-  for (const key of ["name", "description", "thumbnailUrl", "uploadDate", "duration"]) {
-    if (!node.video?.[key]) fail(`${recipe.slug} JSON-LD video is missing ${key}`);
-  }
-  if (node.video?.name !== recipe.video.title) fail(`${recipe.slug} JSON-LD video name mismatch`);
-  if (node.video?.uploadDate !== recipe.video.uploadDate) fail(`${recipe.slug} JSON-LD uploadDate mismatch`);
-  if (node.video?.duration !== recipe.video.duration) fail(`${recipe.slug} JSON-LD video duration mismatch`);
   if (node.author?.name !== site.name) fail(`${recipe.slug} JSON-LD author mismatch`);
   if (node.suitableForDiet !== "https://schema.org/VeganDiet") fail(`${recipe.slug} JSON-LD diet mismatch`);
   if (recipe.nutrition) {
@@ -307,7 +324,11 @@ for (const collection of collections) {
   const html = read(relative);
   const text = decode(html);
   if (!html.includes(`youtube-nocookie.com/embed/${collection.video.id}`)) {
-    fail("collection page does not embed the long video");
+    fail("collection page does not embed its video");
+  }
+  if (collection.videoRole === "related") {
+    if (!text.includes("More from the channel")) fail("collection page does not label the related video");
+    if (text.includes("Recipes in this video")) fail("collection page presents the related video as the source of the recipes");
   }
   for (const phrase of collectionMustInclude) {
     if (!text.includes(phrase)) fail(`collection page is missing locked text: ${phrase}`);

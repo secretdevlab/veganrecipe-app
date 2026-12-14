@@ -57,7 +57,11 @@ recipe:
 
 `date` is `YYYY-MM-DD`. Posts are listed newest first.
 
-`youtube` is a list of 11-character video ids. Each one becomes a lazy `youtube-nocookie` embed and a "Watch on YouTube" link.
+`youtube` is a list of 11-character video ids. Each one becomes a lazy `youtube-nocookie` embed and a "Watch on YouTube" link at the top of the post. An item can also be `id` plus `title` when the video is not already a recipe on the site.
+
+To place an embed beside a section, put this on its own line in the body:
+
+`::youtube VIDEO_ID | Video title`
 
 `recipes` is a list of slugs already published under `recipes/`. Each one becomes a card linking to that recipe page.
 

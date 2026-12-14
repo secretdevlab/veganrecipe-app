@@ -84,25 +84,25 @@
         "fdcId": "174284",
         "name": "Lentils, pink or red, raw",
         "amount": "72 g (a quarter of 1 1/2 cups)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174284/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "170000",
         "name": "Onions, raw",
         "amount": "27.5 g (a quarter of 1 medium onion)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "170393",
         "name": "Carrots, raw",
         "amount": "15.25 g (a quarter of 1 medium carrot)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170393/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       },
       {
         "fdcId": "170459",
         "name": "Tomato products, canned, paste, without salt added",
         "amount": "8 g (a quarter of 2 Tbsp)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170459/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       }
     ]
   },
@@ -113,12 +113,12 @@
   "photoCredit": "Photo: Alex Bayev, Pexels.",
   "collection": "high-protein-vegan-meals",
   "video": {
-    "id": "CsOiL4mkOsQ",
-    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
-    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
-    "uploadDate": "2026-12-02",
-    "duration": "PT8M16S",
-    "type": "long",
-    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+    "id": "Od0x7UUONP8",
+    "title": "Creamy Red Lentil Soup in 25 Minutes | No Cream, No Blender",
+    "url": "https://www.youtube.com/watch?v=Od0x7UUONP8",
+    "uploadDate": "2026-12-07",
+    "duration": "PT52S",
+    "type": "short",
+    "description": "Red lentil soup cooked in about 25 minutes, with no cream and no blender."
   }
 }

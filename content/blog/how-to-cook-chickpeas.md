@@ -121,6 +121,12 @@ Chickpeas, cauliflower, and red onion roasted with curry powder at 425°F (220°
 
 A 30-minute one-pot chili made with two cans of chickpeas instead of beans. It is in our roundup of [one-pot vegan meals](/blog/one-pot-vegan-meals/).
 
+### Crispy vegan socca
+
+Socca is a chickpea-flour flatbread from Nice. The video shows a crisp one, cooked in a pan.
+
+::youtube fng0v4N0FB8 | Crispy Vegan Socca: French Chickpea Flatbread From Nice
+
 ### Falafel with cashew cucumber sauce
 
 Canned chickpeas pulsed with garlic, dill, and cumin, shaped into small patties, and pan-fried. It is a weeknight-friendly take that skips deep frying. The short video on this page shows the falafel and the cashew cucumber sauce step by step, all in about 30 minutes.

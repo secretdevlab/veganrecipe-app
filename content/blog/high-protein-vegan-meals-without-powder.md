@@ -11,9 +11,10 @@ tags:
 hero: /blog/images/high-protein-vegan-meals-without-powder.jpg
 heroAlt: A rice bowl with golden tofu cubes, broccoli, and peanut sauce next to a small bowl of garlicky edamame and a chocolate peanut smoothie.
 youtube:
-  - CsOiL4mkOsQ
+  - id: R_NtvBqkHJE
+    title: 4 Surprising Vegan Protein Sources | One Is 75% Protein
   - Mk5SHoSgYQo
-  - 8dWkvO5lGmo
+  - 8i5qFtJ3_nU
 recipes:
   - peanut-tofu-bowl
   - chocolate-peanut-smoothie
@@ -104,7 +105,7 @@ Protein needs depend on your age, body size, and activity. For a personal number
 
 ## Watch the high-protein meals
 
-The long video above walks through five of these meals in one session, and the Shorts show the peanut tofu bowl and the smoothie step by step.
+The first video above looks at four plant foods that are higher in protein than they look. It is not a walkthrough of the meals on this page. The Shorts after it show the peanut tofu bowl and the chocolate peanut smoothie step by step.
 
 ## FAQ
 

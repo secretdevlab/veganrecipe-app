@@ -13,7 +13,6 @@ heroAlt: Dried spaghetti, penne, rotini, and elbow pasta spilling from paper bag
 youtube:
   - vq3gxCTePxQ
   - QZsGuoYMer0
-  - wihQ4T2TrYw
 recipes:
   - vegan-pesto-pasta
 tools:
@@ -123,6 +122,12 @@ Egg-free spaghetti tossed with garlic, green onions, soy sauce, rice vinegar, br
 ### Vegan pesto pasta
 
 Spaghetti in a bright basil sauce made with cashews and lemon. About 20 minutes from start to finish.
+
+### Aglio e olio
+
+Spaghetti with garlic and olive oil. Dried spaghetti is usually vegan when the label lists wheat and water, which is the check this guide is about.
+
+::youtube Sn66KfDGu90 | Garlic and Olive Oil Spaghetti in 15 Minutes | Aglio e Olio
 
 ### One-pot tomato basil pasta
 

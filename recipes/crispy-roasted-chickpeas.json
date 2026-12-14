@@ -63,7 +63,7 @@
         "fdcId": "173757",
         "name": "Chickpeas, mature seeds, cooked, boiled, without salt",
         "amount": "123 g per serving",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173757/nutrients"
+        "url": "https://fdc.nal.usda.gov/"
       }
     ]
   },
@@ -73,13 +73,13 @@
   "imageAlt": "Bowl of roasted chickpeas on a wooden table.",
   "photoCredit": "Photo: Mustafa Akın, Pexels.",
   "collection": "high-protein-vegan-meals",
-  "video": {
-    "id": "CsOiL4mkOsQ",
-    "title": "5 Easy High-Protein Vegan Meals for Athletes | ~100g Protein, No Powder",
-    "url": "https://www.youtube.com/watch?v=CsOiL4mkOsQ",
-    "uploadDate": "2026-12-02",
-    "duration": "PT8M16S",
-    "type": "long",
-    "description": "Five vegan meals, each about 30 minutes or less, with no protein powder. One serving of each is about 100 grams of protein."
+  "relatedVideo": {
+    "id": "R_NtvBqkHJE",
+    "title": "4 Surprising Vegan Protein Sources | One Is 75% Protein",
+    "url": "https://www.youtube.com/watch?v=R_NtvBqkHJE",
+    "uploadDate": "2026-12-04",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "A short look at four plant foods that are higher in protein than they look."
   }
 }

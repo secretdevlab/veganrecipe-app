@@ -164,6 +164,34 @@ Arborio rice gives the pudding its creamy texture, so it is worth picking up a b
 
 Many store-bought treats are also vegan by default. See our roundup of [accidentally vegan foods](/blog/accidentally-vegan-foods/) for ideas.
 
+## More dessert videos from the channel
+
+These are separate from the four recipes above. Each video matches the dessert named in its title.
+
+### Chocolate mug cake
+
+A warm single-serving chocolate cake, mixed and cooked in the mug.
+
+::youtube VAB56BejM14 | Warm Vegan Chocolate Cake for One, Made Right in the Mug
+
+### Vegan baklava
+
+Crisp layered baklava sweetened with maple syrup instead of honey.
+
+::youtube qlTGcXxm-to | Vegan Baklava With Maple Syrup: Crisp Layers, No Honey
+
+### Black sesame panna cotta
+
+A black sesame panna cotta set with seaweed instead of gelatin.
+
+::youtube vkLFNImYy9s | Black Sesame Panna Cotta Set With Seaweed, Not Gelatin
+
+### Palitaw
+
+Filipino rice cakes that float when they are done.
+
+::youtube un1eKoqblqo | These Filipino Rice Cakes Float When They're Done | Palitaw
+
 ## FAQ
 
 ### What is the easiest vegan dessert to make?

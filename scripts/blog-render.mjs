@@ -1,5 +1,5 @@
 import { escapeHtml, formatDate, ingredientLine, pageUrl } from "./content.mjs";
-import { tagSlug } from "./blog.mjs";
+import { tagSlug, youtubeEmbedHtml } from "./blog.mjs";
 import { documentHtml } from "./render.mjs";
 
 const AFFILIATE_NOTE = "This post contains affiliate links. As an Amazon Associate I earn from qualifying purchases.";
@@ -128,15 +128,12 @@ export function renderBlogIndex(site, { posts, page, pages, heading, lede, path,
   });
 }
 
-function youtubeBlock(id, recipes) {
-  const match = recipes.find((recipe) => recipe.video.id === id);
-  const title = match ? match.video.title : "Just Vegan Recipes on YouTube";
-  return `<div class="video-block no-print">
-    <div class="video-frame">
-      <iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(id)}" title="${escapeHtml(`YouTube video: ${title}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    </div>
-    <p class="video-caption"><a href="https://www.youtube.com/watch?v=${escapeHtml(id)}" target="_blank" rel="noopener noreferrer">Watch “${escapeHtml(title)}” on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
-  </div>`;
+function youtubeBlock(entry, recipes) {
+  const id = typeof entry === "string" ? entry : entry.id;
+  const given = typeof entry === "string" ? "" : entry.title;
+  const match = recipes.find((recipe) => recipe.video?.id === id);
+  const title = given || (match ? match.video.title : "Just Vegan Recipes on YouTube");
+  return youtubeEmbedHtml(id, title);
 }
 
 function linkedRecipeCard(recipe) {
@@ -255,8 +252,8 @@ export function renderPost(site, post, recipes, related) {
     </figure>
     ${post.youtube.map((id) => youtubeBlock(id, recipes)).join("")}
     <div class="post-body">${post.html}</div>
-    ${linked.length ? `<section class="related-recipes"><h2>Recipes from the channel</h2><div class="recipe-link-list">${linked.map(linkedRecipeCard).join("")}</div></section>` : ""}
     ${post.recipe ? embeddedRecipeHtml(post.recipe) : ""}
+    ${linked.length ? `<section class="related-recipes"><h2>Recipes from the channel</h2><div class="recipe-link-list">${linked.map(linkedRecipeCard).join("")}</div></section>` : ""}
     ${linkList("Kitchen tools", post.tools)}
     ${linkList("Shop this post", post.products)}
     ${relatedHtml}
