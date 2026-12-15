@@ -13,7 +13,7 @@ heroAlt: Golden pan-fried potato cubes tossed with garlic and chopped cilantro i
 youtube:
   - Od0x7UUONP8
   - KmUXzu69UYM
-  - 5UHP-OCUKqw
+  - Y3VdOcH5L80
   - veI1vwUYIeM
 recipes:
   - tomato-basil-bruschetta
@@ -153,7 +153,7 @@ Keep the heat low for the garlic. It should turn only slightly beige, not golden
 
 End the meal with a dessert that fills the kitchen with the smell of cinnamon. These stovetop cinnamon apples cook in one skillet in about 15 minutes, with no oven needed. Diced tart apples simmer in a little vegan butter, lemon juice, and water until tender, then maple syrup, cinnamon, vanilla, and a pinch of salt turn into a glossy syrup. They taste like warm apple pie filling.
 
-The full recipe card is below this article, and the third video shows each step. Serve the apples warm on their own, spooned over vegan ice cream, or alongside a slice of cake. Dice the apples into even pieces so they cook at the same rate. For more sweet ideas, browse our [easy vegan desserts](/blog/easy-vegan-desserts/).
+The full recipe card is below this article, and the third video shows each step, plus an easy variation: toast 1/2 cup old-fashioned rolled oats in the dry skillet for 2 to 3 minutes first, then stir them into the finished apples off the heat. Serve the apples warm on their own, spooned over vegan ice cream, or alongside a slice of cake. Dice the apples into even pieces so they cook at the same rate. For more sweet ideas, browse our [easy vegan desserts](/blog/easy-vegan-desserts/).
 
 ## Bonus: Christmas morning cinnamon rolls
 

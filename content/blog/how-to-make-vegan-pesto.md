@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/how-to-make-vegan-pesto.jpg
 heroAlt: A blender jar of bright green basil pesto next to a bowl of raw cashews, fresh basil leaves, garlic cloves, half a lemon, and nutritional yeast, with a plate of pesto spaghetti behind.
 youtube:
-  - QZsGuoYMer0
+  - vz7bqBNqJ6o
 recipes:
   - vegan-pesto-pasta
   - tomato-basil-bruschetta

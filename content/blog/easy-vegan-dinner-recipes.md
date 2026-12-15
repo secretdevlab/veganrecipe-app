@@ -13,7 +13,7 @@ heroAlt: Three vegan dinners on a wooden table, a chickpea curry with cilantro, 
 youtube:
   - 2s23_wuJlMc
   - Mk5SHoSgYQo
-  - QZsGuoYMer0
+  - vz7bqBNqJ6o
 recipes:
   - chana-masala
   - peanut-tofu-bowl
