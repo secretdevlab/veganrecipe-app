@@ -12,7 +12,7 @@ tags:
 hero: /blog/images/is-guacamole-vegan.jpg
 heroAlt: A rustic wooden bowl of chunky homemade guacamole with diced tomato and red onion, with whole tomatoes and limes in the background.
 youtube:
-  - -R89_LQBjbE
+  - vBZnLE44egY
   - LwudvBP4wqo
 recipes:
   - black-bean-corn-tacos
@@ -122,7 +122,7 @@ A few tips for the best bowl:
 - **Seed the jalapeño for milder heat.** Leave a few seeds in if you like it spicier.
 - **Taste at the end.** Add another squeeze of lime or a pinch of salt if it tastes flat.
 
-Watch the whole thing come together in the Classic Guacamole video on this page.
+Watch the whole thing come together in the Classic Guacamole video on this page. The video version leaves out the cumin, so skip it if you like a simpler flavor.
 
 ## How to keep guacamole green
 

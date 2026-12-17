@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/accidentally-vegan-foods.jpg
 heroAlt: A spread of everyday vegan snacks on a wooden table, guacamole, tomato salsa, tortilla chips, hummus, pretzels, dark chocolate squares, peanut butter, and popcorn.
 youtube:
-  - -R89_LQBjbE
+  - vBZnLE44egY
   - LwudvBP4wqo
   - ci7d3YXPUF4
 recipes:
@@ -86,7 +86,7 @@ A food is accidentally vegan when its standard recipe uses only plant ingredient
 ## Accidentally vegan dips and spreads
 
 15. **Hummus.** Chickpeas, tahini, lemon, garlic, and oil. Some flavored hummus adds yogurt or cheese, so a quick check helps. Our 10-minute recipe is in [how to cook chickpeas](/blog/how-to-cook-chickpeas/).
-16. **Guacamole.** Avocado, lime, onion, cilantro, and tomato. The full recipe is at the bottom of this page.
+16. **Guacamole.** Avocado, lime, onion, cilantro, and tomato. The full recipe is at the bottom of this page, and the video on this page shows the same guacamole made without the cumin.
 17. **Bruschetta topping.** Tomatoes, garlic, basil, olive oil, and salt. Check the baguette label for milk or butter.
 18. **Tabbouleh.** Parsley, mint, bulgur, tomatoes, lemon, and olive oil.
 

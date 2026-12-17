@@ -11,10 +11,10 @@ tags:
 hero: /blog/images/easy-vegan-desserts.jpg
 heroAlt: Overhead view of four vegan desserts on a rustic wooden table, with a glass of chocolate avocado mousse topped with raspberries, a bowl of coconut rice pudding dusted with cinnamon, a scoop of mango sorbet, and a plate of peanut butter oat bites beside a linen napkin and spoon.
 youtube:
-  - yIK-D8ZF-vk
+  - WI6wtzqMGx4
   - _S8n3r5HR3I
-  - T8ViQJhd6d4
-  - pV-BJr90AJM
+  - m4j-mbEryzk
+  - 9whDrXnudx4
 recipes:
   - chocolate-peanut-smoothie
   - vegan-cinnamon-rolls
@@ -106,7 +106,7 @@ If you have a food processor and a couple of bags of frozen mango, you are minut
 3. Blend, stopping to scrape down the sides as needed, until smooth, about 2 to 3 minutes. Then let it run 1 more full minute for the creamiest texture.
 4. Scoop and serve right away while soft.
 
-It makes about 4 servings (about 3 cups). Use the mango straight from the freezer. A blender also works, but expect more scraping. Store leftovers in a sealed container in the freezer for up to 2 weeks, and let them sit 10 to 15 minutes before scooping.
+It makes about 4 servings (about 3 cups). Use the mango straight from the freezer. A blender also works, but expect more scraping. Store leftovers in a sealed container in the freezer for up to 2 weeks, and let them sit 10 to 15 minutes before scooping. The sorbet video on this page uses 1/4 cup agave syrup in place of the maple syrup, and everything else is the same.
 
 ## 3. No-bake peanut butter oat bites (10 minutes)
 

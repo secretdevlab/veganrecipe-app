@@ -14,7 +14,7 @@ heroAlt: A spread of vegan appetizers on a wooden table, with tomato basil brusc
 youtube:
   - 061FGnGnGd4
   - ci7d3YXPUF4
-  - bscWU6clWy8
+  - 1i6gTkBCPzc
 recipes:
   - tomato-basil-bruschetta
   - buffalo-cauliflower-wings

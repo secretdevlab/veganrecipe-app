@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/vegan-sheet-pan-dinners.jpg
 heroAlt: A parchment-lined sheet pan of curry-roasted cauliflower, chickpeas, and red onion wedges topped with cilantro and lemon wedges, on a stovetop next to an oven mitt.
 youtube:
-  - bscWU6clWy8
+  - 1i6gTkBCPzc
 recipes:
   - buffalo-cauliflower-wings
   - crispy-roasted-chickpeas

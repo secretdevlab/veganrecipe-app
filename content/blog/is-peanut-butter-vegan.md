@@ -12,7 +12,7 @@ tags:
 hero: /blog/images/is-peanut-butter-vegan.jpg
 heroAlt: A speckled gray ceramic plate filled with round no-bake peanut butter oat bites on a warm wooden countertop.
 youtube:
-  - T8ViQJhd6d4
+  - m4j-mbEryzk
   - 8i5qFtJ3_nU
   - Mk5SHoSgYQo
 recipes:
