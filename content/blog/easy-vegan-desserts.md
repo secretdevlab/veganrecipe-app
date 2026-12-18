@@ -12,7 +12,7 @@ hero: /blog/images/easy-vegan-desserts.jpg
 heroAlt: Overhead view of four vegan desserts on a rustic wooden table, with a glass of chocolate avocado mousse topped with raspberries, a bowl of coconut rice pudding dusted with cinnamon, a scoop of mango sorbet, and a plate of peanut butter oat bites beside a linen napkin and spoon.
 youtube:
   - WI6wtzqMGx4
-  - _S8n3r5HR3I
+  - S1yyblK7JYc
   - m4j-mbEryzk
   - 9whDrXnudx4
 recipes:
