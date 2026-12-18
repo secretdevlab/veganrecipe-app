@@ -16,7 +16,6 @@ recipes:
   - chana-masala
   - red-lentil-soup
   - mujaddara
-  - banana-blueberry-oatmeal
 ---
 
 A vegan pantry is a shelf of foods you can turn into dinner without a special trip. Most of it is already in a regular U.S. grocery store: the rice aisle, the canned-bean aisle, and the spice rack.

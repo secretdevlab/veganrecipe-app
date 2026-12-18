@@ -14,7 +14,6 @@ youtube:
   - 1i6gTkBCPzc
 recipes:
   - buffalo-cauliflower-wings
-  - crispy-roasted-chickpeas
 tools:
   - name: Nordic Ware baker's half sheet
     url: https://link.amazon/B066fCxKd

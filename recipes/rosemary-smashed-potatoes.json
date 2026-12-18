@@ -1,0 +1,71 @@
+{
+  "slug": "rosemary-smashed-potatoes",
+  "title": "Crispy Rosemary Smashed Potatoes",
+  "description": "Crispy rosemary smashed potatoes: baby potatoes boiled until tender, smashed flat with a glass, then roasted with olive oil, rosemary, salt and pepper until the edges turn golden and crispy, with soft centers. 5 minutes of prep, 40 minutes of cooking at 450°F (230°C), and it serves 4. An easy vegan holiday side.",
+  "datePublished": "2026-12-17",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT45M",
+  "totalLabel": "45 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 40 minutes.",
+  "tags": [
+    "Appetizers & snacks"
+  ],
+  "category": "Side dish",
+  "keywords": [
+    "vegan",
+    "potatoes",
+    "rosemary"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 lb baby potatoes"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp olive oil"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp black pepper"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp fresh rosemary, chopped"
+    },
+    {
+      "amount": "",
+      "item": "Flaky sea salt, to finish"
+    }
+  ],
+  "steps": [
+    "Boil the potatoes: preheat the oven to 450°F (230°C) and line a sheet pan with parchment paper. Bring a large pot of water to a boil, add the potatoes, and boil 20 to 25 minutes until fork-tender.",
+    "Smash them: drain the potatoes and let them steam-dry in the colander for 5 minutes. Spread them out on the parchment-lined pan with space between them, then press each one flat with the bottom of a glass until the edges crack.",
+    "Season: drizzle with the olive oil, then sprinkle with the salt, pepper and chopped rosemary.",
+    "Roast until crispy: roast 20 minutes, then broil 2 to 3 minutes until golden and crispy at the edges. Finish with a pinch of flaky sea salt and serve hot."
+  ],
+  "notes": [
+    "the 5-minute steam-dry matters. Drier potatoes roast up crispier."
+  ],
+  "video": {
+    "id": "Ktnhwf_oDz0",
+    "title": "Crispy Rosemary Smashed Potatoes | Easy Vegan Holiday Side",
+    "url": "https://www.youtube.com/watch?v=Ktnhwf_oDz0",
+    "uploadDate": "2026-12-17",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "Crispy rosemary smashed potatoes: baby potatoes boiled until tender, smashed flat with a glass, then roasted with olive oil, rosemary, salt and pepper until the edges turn golden and crispy, with soft centers. 5 minutes of prep, 40 minutes of cooking at 450°F (230°C), and it serv"
+  },
+  "image": "/images/Ktnhwf_oDz0.jpg",
+  "imageAlt": "Video thumbnail of crispy rosemary smashed potatoes.",
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT40M",
+  "cookLabel": "40 min"
+}

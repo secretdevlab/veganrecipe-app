@@ -1,0 +1,96 @@
+{
+  "slug": "vegan-belgian-waffles",
+  "title": "Vegan Belgian-Style Waffles",
+  "description": "Thick, deep-pocketed waffles with a crisp golden crust and a soft, custardy middle, made with no eggs, dairy or buttermilk. A little cornstarch keeps the inside tender, and a slightly longer cook in the iron sets the crust. These are classic American-style Belgian waffles (a baking-powder batter, not the yeasted Brussels or Liège kind), topped with fresh berries and powdered sugar. Prep takes 10 minutes, cooking about 24, and it makes four 7-inch waffles.",
+  "datePublished": "2026-12-17",
+  "yield": "4 waffles",
+  "yieldLabel": "4 waffles",
+  "yieldCount": 4,
+  "totalTime": "PT34M",
+  "totalLabel": "34 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes about 24 minutes.",
+  "tags": [
+    "Breakfast"
+  ],
+  "category": "Breakfast",
+  "keywords": [
+    "vegan",
+    "waffles",
+    "brunch"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 cups all-purpose flour"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp cornstarch"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp organic cane sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp baking powder"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp baking soda"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "2 cups plant milk, room temperature"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup vegan butter, melted and cooled"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp lemon juice"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp vanilla extract"
+    },
+    {
+      "amount": "",
+      "item": "Fresh strawberries and blueberries, to top"
+    },
+    {
+      "amount": "",
+      "item": "Powdered sugar, for dusting"
+    }
+  ],
+  "steps": [
+    "Heat the iron: heat the waffle iron according to its instructions. Heat the oven to 200°F (93°C) and set a wire rack in a rimmed baking sheet on the middle rack to keep the waffles warm.",
+    "Whisk the dry mix: whisk 2 cups flour, 3 tbsp cornstarch, 2 tbsp organic cane sugar, 1 tbsp baking powder, 1/4 tsp baking soda and 1/2 tsp salt together in a large bowl.",
+    "Mix the batter: in a second bowl, whisk 2 cups room-temperature plant milk, 1/4 cup melted and cooled vegan butter, 1 tbsp lemon juice and 1 tsp vanilla. Make a well in the dry mix, pour in the milk mixture and gently whisk until just combined. A few lumps are fine; don't overmix.",
+    "Cook: lightly grease the hot iron, add a scant 1 cup of batter and cook 5 to 6 minutes, until crisp, firm and golden. Move each waffle to the rack in the oven and repeat with the remaining batter (makes 4).",
+    "Top and serve: top with fresh strawberries and blueberries and a dusting of powdered sugar, and serve right away."
+  ],
+  "notes": [
+    "melted coconut oil works 1:1 in place of the vegan butter."
+  ],
+  "video": {
+    "id": "pBJ7gtjG7s8",
+    "title": "Crisp Outside, Custardy Inside: Vegan Belgian-Style Waffles",
+    "url": "https://www.youtube.com/watch?v=pBJ7gtjG7s8",
+    "uploadDate": "2026-12-17",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Thick, deep-pocketed waffles with a crisp golden crust and a soft, custardy middle, made with no eggs, dairy or buttermilk. A little cornstarch keeps the inside tender, and a slightly longer cook in the iron sets the crust. These are classic American-style Belgian waffles (a baki"
+  },
+  "image": "/images/pBJ7gtjG7s8.jpg",
+  "imageAlt": "Video thumbnail of vegan belgian-style waffles.",
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT24M",
+  "cookLabel": "24 min"
+}

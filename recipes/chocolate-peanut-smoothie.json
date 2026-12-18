@@ -87,55 +87,55 @@
         "fdcId": "2705405",
         "name": "Soy milk, unsweetened",
         "amount": "1 cup (244 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2705405/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/2705405/nutrients"
       },
       {
         "fdcId": "174292",
         "name": "Tofu, silken, soft",
         "amount": "150 g",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174292/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/174292/nutrients"
       },
       {
         "fdcId": "172470",
         "name": "Peanut butter, smooth style, without salt",
         "amount": "2 Tbsp (32 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172470/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/172470/nutrients"
       },
       {
         "fdcId": "170148",
         "name": "Seeds, hemp seed, hulled",
         "amount": "2 Tbsp (20 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170148/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/170148/nutrients"
       },
       {
         "fdcId": "169593",
         "name": "Cocoa, dry powder, unsweetened",
         "amount": "1 Tbsp (5.4 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169593/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/169593/nutrients"
       },
       {
         "fdcId": "173944",
         "name": "Bananas, raw",
         "amount": "1 large (136 g), frozen",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
       },
       {
         "fdcId": "168191",
         "name": "Dates, medjool",
         "amount": "2 pitted (48 g)",
-        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168191/nutrients"
+        "url": "https://fdc.nal.usda.gov/food-details/168191/nutrients"
       }
     ]
   },
   "video": {
-    "id": "8dWkvO5lGmo",
+    "id": "8i5qFtJ3_nU",
     "title": "This Vegan Smoothie Has 33g of Protein | No Powder",
-    "url": "https://www.youtube.com/watch?v=8dWkvO5lGmo",
-    "uploadDate": "2026-12-01",
+    "url": "https://www.youtube.com/watch?v=8i5qFtJ3_nU",
+    "uploadDate": "2026-12-14",
     "duration": "PT49S",
     "type": "short",
     "description": "Chocolate peanut smoothie with unsweetened soy milk, silken tofu, and hemp seeds. One large glass, about 5 minutes, about 33 grams of protein, and no protein powder."
   },
-  "image": "/images/8dWkvO5lGmo.jpg",
-  "imageAlt": "Video thumbnail of a chocolate peanut smoothie in a clear glass topped with a peanut butter swirl."
+  "image": "/images/8i5qFtJ3_nU.jpg",
+  "imageAlt": "Video thumbnail of post-workout chocolate peanut smoothie."
 }

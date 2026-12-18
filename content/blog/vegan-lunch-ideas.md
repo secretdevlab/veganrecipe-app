@@ -14,7 +14,6 @@ heroAlt: A white bowl of chickpea salad with roasted sweet potato cubes, dried c
 recipes:
   - peanut-tofu-bowl
   - red-lentil-soup
-  - black-bean-corn-tacos
   - mujaddara
 tools:
   - name: OXO 3-piece mixing bowl set
@@ -82,7 +81,7 @@ Sandwiches and wraps are the classic packed lunch, and they are easy to make veg
 1. **Smashed chickpea salad sandwich.** Mashed chickpeas, vegan mayo, mustard, lemon, celery, and red onion. It tastes like a deli-style salad sandwich and takes about 10 minutes. The full recipe is at the end of this post.
 2. **Hummus veggie wrap.** Spread a large tortilla with hummus, then add shredded carrots, cucumber, spinach, and a pinch of salt. Roll it tight and wrap it in foil.
 3. **Peanut butter banana sandwich.** Peanut butter and sliced banana on whole wheat bread is quick, cheap, and kid-friendly. A drizzle of maple syrup makes it a treat.
-4. **Black bean and corn tacos.** Warm the filling in the morning and pack the tortillas and toppings separately. Our [black bean and corn tacos](/recipes/black-bean-corn-tacos/) take about 15 minutes.
+4. **Black bean and corn tacos.** Warm the filling in the morning and pack the tortillas and toppings separately. Our black bean and corn tacos take about 15 minutes.
 
 **Tip:** Check bread and tortilla labels. Most basic loaves are vegan, but some contain milk, eggs, butter, or honey.
 

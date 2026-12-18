@@ -91,7 +91,7 @@ Protein object, only for a calculated USDA total:
       "fdcId": "2705405",
       "name": "Soy milk, unsweetened",
       "amount": "1 cup (244 g)",
-      "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2705405/nutrients"
+      "url": "https://fdc.nal.usda.gov/food-details/2705405/nutrients"
     }
   ]
 }

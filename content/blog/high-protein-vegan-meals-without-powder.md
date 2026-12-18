@@ -16,10 +16,7 @@ youtube:
 recipes:
   - peanut-tofu-bowl
   - chocolate-peanut-smoothie
-  - turmeric-tofu-breakfast-skillet
-  - black-bean-corn-tacos
   - red-lentil-soup
-  - crispy-roasted-chickpeas
 tools:
   - name: Ninja Professional Plus blender
     url: https://link.amazon/B09GjWGk5
@@ -123,4 +120,4 @@ Per 100 grams, USDA lists extra-firm tofu at 9.98 g and cooked lentils at 9.02 g
 
 Every figure is calculated from USDA FoodData Central entries for the listed amounts, rounded to the nearest gram. Brands differ, so your package label may vary a little.
 
-See every recipe on the [Just Vegan Recipes blog](/blog/) and the [high-protein recipe collection](/collections/high-protein-vegan-meals/).
+See every recipe on the [Just Vegan Recipes blog](/blog/).

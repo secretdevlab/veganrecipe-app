@@ -1,0 +1,79 @@
+{
+  "slug": "vegan-eggnog",
+  "title": "Creamy Vegan Eggnog",
+  "description": "Creamy vegan eggnog for Christmas: a classic holiday drink made in a blender with soaked cashews and almond milk, no eggs and no cooking. Prep takes 15 minutes (plus a 4-hour cashew soak and at least 1 hour of chilling), and it makes about 4 cups.",
+  "datePublished": "2026-12-16",
+  "yield": "about 4 cups",
+  "yieldLabel": "about 4 cups",
+  "yieldCount": 4,
+  "totalTime": "PT5H15M",
+  "totalLabel": "5 hr 15 min",
+  "timeSummary": "Prep takes 15 minutes, plus a 4-hour cashew soak and at least 1 hour of chilling.",
+  "tags": [
+    "Drinks"
+  ],
+  "category": "Drink",
+  "keywords": [
+    "vegan",
+    "eggnog",
+    "cashew",
+    "christmas"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 cup raw cashews"
+    },
+    {
+      "amount": "",
+      "item": "3 cups almond milk"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp vanilla extract"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp ground cinnamon"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp ground nutmeg"
+    },
+    {
+      "amount": "",
+      "item": "1 pinch salt"
+    },
+    {
+      "amount": "",
+      "item": "1 cinnamon stick, for serving"
+    },
+    {
+      "amount": "",
+      "item": "1 whole nutmeg, for grating"
+    }
+  ],
+  "steps": [
+    "Add the cashews, soaked in water for 4 hours and drained, to a blender with the almond milk, maple syrup, vanilla, cinnamon, nutmeg and salt.",
+    "Blend on high until the eggnog is completely smooth and creamy.",
+    "Taste and adjust the sweetness, then chill in the fridge for at least 1 hour, until it thickens.",
+    "Pour the chilled eggnog into a glass.",
+    "Grate a little fresh nutmeg over the top and add a cinnamon stick."
+  ],
+  "notes": [],
+  "video": {
+    "id": "fpgA1BGor5I",
+    "title": "Creamy Vegan Eggnog for Christmas | Cashew Blender Recipe, No Eggs",
+    "url": "https://www.youtube.com/watch?v=fpgA1BGor5I",
+    "uploadDate": "2026-12-16",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Creamy vegan eggnog for Christmas: a classic holiday drink made in a blender with soaked cashews and almond milk, no eggs and no cooking. Prep takes 15 minutes (plus a 4-hour cashew soak and at least 1 hour of chilling), and it makes about 4 cups."
+  },
+  "image": "/images/fpgA1BGor5I.jpg",
+  "imageAlt": "Video thumbnail of creamy vegan eggnog."
+}

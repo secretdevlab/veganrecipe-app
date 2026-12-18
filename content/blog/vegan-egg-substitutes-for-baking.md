@@ -14,7 +14,6 @@ youtube:
   - TlweXeNQ3nk
 recipes:
   - vegan-cinnamon-rolls
-  - banana-blueberry-oatmeal
 tools:
   - name: OXO 11-inch balloon whisk
     url: https://link.amazon/B0fa56tZs

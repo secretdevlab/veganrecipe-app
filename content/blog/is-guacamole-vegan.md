@@ -15,7 +15,6 @@ youtube:
   - vBZnLE44egY
   - LwudvBP4wqo
 recipes:
-  - black-bean-corn-tacos
   - tomato-basil-bruschetta
 tools:
   - name: Victorinox Fibrox 8-inch chef's knife
@@ -141,7 +140,7 @@ According to USDA FoodData Central, 100 grams of raw avocado (all commercial var
 
 Guacamole is more than a party dip. Try it:
 
-- On [black bean and corn tacos](/recipes/black-bean-corn-tacos/)
+- On black bean and corn tacos
 - Spread on toast with a squeeze of lime and chili flakes
 - On top of a rice and bean bowl
 - Inside a wrap with lettuce, beans, and salsa

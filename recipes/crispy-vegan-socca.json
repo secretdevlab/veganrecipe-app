@@ -1,0 +1,70 @@
+{
+  "slug": "crispy-vegan-socca",
+  "title": "Crispy Vegan Socca",
+  "description": "Socca is crispy-edged French street food from Nice, and this vegan version is made with just chickpea flour, water, olive oil, and salt, then baked in a hot cast-iron skillet and broiled until it browns in patches. It is naturally gluten-free, with no eggs and no dairy. The batter rests for 1 hour, and the oven part takes about 8 minutes of baking plus 1 to 4 minutes under the broiler, so watch it closely at the end. Every ingredient is vegan.",
+  "datePublished": "2026-12-13",
+  "yield": "6 servings",
+  "yieldLabel": "6 servings",
+  "yieldCount": 6,
+  "totalTime": "PT1H12M",
+  "totalLabel": "1 hr 12 min",
+  "timeSummary": "The batter rests for 1 hour, then the skillet bakes for about 8 minutes and broils for 1 to 4 minutes.",
+  "tags": [
+    "World dishes",
+    "Appetizers & snacks"
+  ],
+  "category": "Side dish",
+  "keywords": [
+    "vegan",
+    "chickpea flour",
+    "socca"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 cup finely milled chickpea flour"
+    },
+    {
+      "amount": "",
+      "item": "1 cup water"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 tbsp extra-virgin olive oil, plus more for the pan and brushing"
+    },
+    {
+      "amount": "",
+      "item": "3/4 tsp kosher salt"
+    },
+    {
+      "amount": "",
+      "item": "Flaky sea salt, for serving"
+    },
+    {
+      "amount": "",
+      "item": "Freshly ground black pepper, for serving"
+    }
+  ],
+  "steps": [
+    "Whisk the chickpea flour, kosher salt, water, and olive oil until smooth.",
+    "Cover the bowl and let the batter rest for 1 hour at room temperature.",
+    "Set a 10-inch cast-iron skillet on the top-third oven rack and preheat the oven to 450°F (230°C).",
+    "Brush the hot skillet with olive oil, pour in the batter, tilt to spread it evenly, and bake about 8 minutes, until almost set.",
+    "Brush the top with olive oil and broil 1 to 4 minutes until browned in patches, then slide it onto a board, cut into wedges, and finish with flaky sea salt and black pepper."
+  ],
+  "notes": [
+    "watch the broiler closely, because the top can brown in patches fast, anywhere from 1 to 4 minutes depending on your broiler."
+  ],
+  "video": {
+    "id": "fng0v4N0FB8",
+    "title": "Crispy Vegan Socca: French Chickpea Flatbread From Nice",
+    "url": "https://www.youtube.com/watch?v=fng0v4N0FB8",
+    "uploadDate": "2026-12-13",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "Socca is crispy-edged French street food from Nice, and this vegan version is made with just chickpea flour, water, olive oil, and salt, then baked in a hot cast-iron skillet and broiled until it browns in patches. It is naturally gluten-free, with no eggs and no dairy. The batte"
+  },
+  "image": "/images/fng0v4N0FB8.jpg",
+  "imageAlt": "Video thumbnail of crispy vegan socca.",
+  "cuisine": "French"
+}

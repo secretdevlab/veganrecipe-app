@@ -15,7 +15,6 @@ youtube:
   - 2s23_wuJlMc
   - o8axqyh97H8
 recipes:
-  - crispy-roasted-chickpeas
   - chana-masala
 tools:
   - name: OXO 5-quart stainless colander

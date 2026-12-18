@@ -1,0 +1,88 @@
+{
+  "slug": "cranberry-orange-loaf-cake",
+  "title": "Cranberry Orange Loaf Cake",
+  "description": "Cranberry Orange Loaf Cake from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "1 loaf",
+  "yieldLabel": "1 loaf",
+  "yieldCount": 1,
+  "totalTime": "PT55M",
+  "totalLabel": "55 min",
+  "timeSummary": "Bake for 45 to 55 minutes.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "cranberry"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 1/2 c flour"
+    },
+    {
+      "amount": "",
+      "item": "1 c sugar"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "2 tsp baking powder"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp baking soda"
+    },
+    {
+      "amount": "",
+      "item": "1/2 c neutral oil"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c oat milk"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 c fresh cranberries"
+    },
+    {
+      "amount": "",
+      "item": "zest of 2 oranges"
+    },
+    {
+      "amount": "",
+      "item": "1/2 c orange juice; glaze: 3/4 c powdered sugar"
+    },
+    {
+      "amount": "",
+      "item": "1-2 tbsp OJ"
+    }
+  ],
+  "steps": [
+    "350°F (180°C), line 9x5 pan.",
+    "Toss berries w/ 1 tbsp flour.",
+    "Mix dry; add oat milk, oil, zest, OJ, stir smooth, fold in berries (reserve a few for top).",
+    "Bake 45-55m.",
+    "Cool 20m in pan; glaze & set."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing cranberry orange loaf cake.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 5
+}

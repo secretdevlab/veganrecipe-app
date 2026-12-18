@@ -1,0 +1,79 @@
+{
+  "slug": "fluffy-vegan-pancakes",
+  "title": "Fluffy Vegan Pancakes",
+  "description": "Fluffy vegan pancakes, thick and golden, on the table in about 20 minutes with no eggs and no dairy. Unsweetened soy milk and a splash of apple cider vinegar make a quick vegan buttermilk, baking powder gives the lift, and a 5-minute rest keeps the batter light. Serve with maple syrup. Every ingredient is vegan.",
+  "datePublished": "2026-12-13",
+  "yield": "4 servings (about 10 pancakes)",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "About 20 minutes, including a 5-minute batter rest.",
+  "tags": [
+    "Breakfast"
+  ],
+  "category": "Breakfast",
+  "keywords": [
+    "vegan",
+    "pancakes"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 1/2 cups all-purpose flour"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp baking powder"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 cups unsweetened soy milk"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp apple cider vinegar"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp vanilla extract"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup maple syrup, to serve"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp neutral oil, plus a little for the pan"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp salt"
+    }
+  ],
+  "steps": [
+    "Stir the soy milk and vinegar together and let it sit 2 minutes.",
+    "Whisk the flour, sugar, baking powder, and salt in a bowl.",
+    "Add the soy milk mixture, oil, and vanilla, and stir just until combined (lumps are fine). Rest 5 minutes.",
+    "Cook 1/3 cup at a time in a lightly oiled nonstick pan over medium heat, about 2 minutes, until bubbles form.",
+    "Flip, cook 1 to 2 minutes more, and serve with maple syrup."
+  ],
+  "notes": [
+    "don't stir the batter after it rests, or you'll knock out the bubbles."
+  ],
+  "video": {
+    "id": "HsRyPje9pb4",
+    "title": "Fluffy Vegan Pancakes in 20 Minutes (No Eggs, No Dairy)",
+    "url": "https://www.youtube.com/watch?v=HsRyPje9pb4",
+    "uploadDate": "2026-12-13",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "Fluffy vegan pancakes, thick and golden, on the table in about 20 minutes with no eggs and no dairy. Unsweetened soy milk and a splash of apple cider vinegar make a quick vegan buttermilk, baking powder gives the lift, and a 5-minute rest keeps the batter light. Serve with maple "
+  },
+  "image": "/images/HsRyPje9pb4.jpg",
+  "imageAlt": "Video thumbnail of fluffy vegan pancakes."
+}

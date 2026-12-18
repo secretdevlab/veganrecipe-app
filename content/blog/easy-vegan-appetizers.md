@@ -18,7 +18,6 @@ youtube:
 recipes:
   - tomato-basil-bruschetta
   - buffalo-cauliflower-wings
-  - crispy-roasted-chickpeas
 tools:
   - name: Victorinox Fibrox 8-inch chef's knife
     url: https://link.amazon/B059aX7az

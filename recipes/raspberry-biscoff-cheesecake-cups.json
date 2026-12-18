@@ -1,0 +1,87 @@
+{
+  "slug": "raspberry-biscoff-cheesecake-cups",
+  "title": "Raspberry Biscoff Cheesecake Cups",
+  "description": "Raspberry Biscoff Cheesecake Cups from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "3 servings",
+  "yieldLabel": "3 servings",
+  "yieldCount": 3,
+  "totalTime": "PT2H30M",
+  "totalLabel": "2 hr 30 min",
+  "timeSummary": "Prep takes 15 minutes, the raspberry sauce cooks for about 15 minutes, and the cups chill for at least 2 hours.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "raspberry"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "30 Biscoff cookies"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp melted coconut oil"
+    },
+    {
+      "amount": "",
+      "item": "1 1/4 c vegan cream cheese"
+    },
+    {
+      "amount": "",
+      "item": "2/3 c Biscoff spread"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c vegan whipping cream"
+    },
+    {
+      "amount": "",
+      "item": "1/4 c organic powdered sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp vanilla"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 c frozen raspberries"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp organic sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp lemon juice"
+    }
+  ],
+  "steps": [
+    "Mix crushed cookies & coconut oil.",
+    "Simmer raspberries, sugar, lemon juice on low till juicy, boil briefly, cool.",
+    "Beat cream cheese, Biscoff spread, cream, powdered sugar, vanilla.",
+    "Layer crumbs, filling, raspberries in 3 glasses; chill 2h+."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing raspberry biscoff cheesecake cups.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 2,
+  "prepTime": "PT15M",
+  "prepLabel": "15 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min"
+}

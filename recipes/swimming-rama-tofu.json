@@ -1,0 +1,85 @@
+{
+  "slug": "swimming-rama-tofu",
+  "title": "Crispy Tofu with Peanut Sauce",
+  "description": "Crispy golden tofu with creamy peanut sauce, poured over a bed of spinach. This vegan dinner is inspired by the Thai-American swimming rama style, made without fish sauce. Prep takes 10 minutes, cooking takes 15, and it serves 3.",
+  "datePublished": "2026-12-15",
+  "yield": "Serves 3",
+  "yieldLabel": "Serves 3",
+  "yieldCount": 3,
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 15 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "tofu",
+    "peanut sauce"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 (16 oz) package extra-firm tofu, drained and cubed"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp vegetable oil"
+    },
+    {
+      "amount": "",
+      "item": "6 oz fresh spinach"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup creamy peanut butter"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup brown sugar"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp soy sauce"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp lime juice"
+    },
+    {
+      "amount": "",
+      "item": "3/4 cup full-fat coconut milk"
+    },
+    {
+      "amount": "",
+      "item": "A few tablespoons water, for steaming the spinach"
+    }
+  ],
+  "steps": [
+    "Whisk the peanut butter, brown sugar, soy sauce and lime juice together, then whisk in the coconut milk until the sauce is smooth, thick but pourable.",
+    "Steam the spinach in a large skillet with a few tablespoons of water until it is bright green and barely wilted, then spread it on plates as a bed.",
+    "Pat the tofu dry and cut it into cubes, then cook it in the oil in a skillet over medium heat for about 10 minutes, flipping, until golden and crispy.",
+    "Arrange the crispy tofu on the bed of spinach and pour the peanut sauce generously over the top."
+  ],
+  "notes": [
+    "Serve the tofu and sauce over a bed of spinach instead of stirring the spinach into the sauce. It is the more traditional way to serve this style of dish."
+  ],
+  "video": {
+    "id": "KwSJ64RC0DY",
+    "title": "Swimming Rama-Style Vegan Crispy Tofu with Peanut Sauce",
+    "url": "https://www.youtube.com/watch?v=KwSJ64RC0DY",
+    "uploadDate": "2026-12-15",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Crispy golden tofu with creamy peanut sauce, poured over a bed of spinach. This vegan dinner is inspired by the Thai-American swimming rama style, made without fish sauce. Prep takes 10 minutes, cooking takes 15, and it serves 3."
+  },
+  "image": "/images/KwSJ64RC0DY.jpg",
+  "imageAlt": "Video thumbnail of crispy tofu with peanut sauce.",
+  "cuisine": "Thai",
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min"
+}

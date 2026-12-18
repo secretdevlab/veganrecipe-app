@@ -1,0 +1,91 @@
+{
+  "slug": "chocolate-yule-log",
+  "title": "Chocolate Yule Log",
+  "description": "Chocolate Yule Log from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "10 servings",
+  "yieldLabel": "10 servings",
+  "yieldCount": 10,
+  "totalTime": "PT45M",
+  "totalLabel": "45 min",
+  "timeSummary": "About 45 min, including any chill time listed in the video.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "chocolate"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 c flour"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c sugar"
+    },
+    {
+      "amount": "",
+      "item": "1/4 c cocoa"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp baking powder"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp baking soda"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp kosher salt"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c soy milk"
+    },
+    {
+      "amount": "",
+      "item": "1/4 c oil"
+    },
+    {
+      "amount": "",
+      "item": "2 tsp vanilla (div)"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp apple cider vinegar; 1 1/2 c cold plant whipping cream"
+    },
+    {
+      "amount": "",
+      "item": "1/4 c powdered sugar (+ dusting); 1 c vegan chocolate chips"
+    },
+    {
+      "amount": "",
+      "item": "1/2 c coconut cream"
+    }
+  ],
+  "steps": [
+    "Bake in parchment-lined 10x15 pan at 350°F (180°C) 12-15m.",
+    "Roll warm in cocoa towel; cool.",
+    "Whip cream, sugar, 1 tsp vanilla; unroll, spread, reroll seam-down, chill.",
+    "Pour hot coconut cream over chips, stir smooth, cool thick, coat log, fork bark lines, chill 30-60m, dust powdered sugar."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing chocolate yule log.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 6
+}

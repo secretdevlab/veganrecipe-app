@@ -1,0 +1,75 @@
+{
+  "slug": "filipino-palitaw",
+  "title": "Filipino Palitaw",
+  "description": "Chewy Filipino rice cakes coated in unsweetened shredded coconut and sprinkled with toasted sesame seeds and sugar. Palitaw is made from glutinous rice flour and water, shaped into flat ovals and boiled until the cakes float to the surface, so they tell you when they're done. There are only four main ingredients, no oven is needed, prep takes 10 minutes, cooking takes 10 minutes, and it makes 12 rice cakes, about 4 servings.",
+  "datePublished": "2026-12-18",
+  "yield": "12 rice cakes (about 4 servings)",
+  "yieldLabel": "12 rice cakes",
+  "yieldCount": 4,
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 10 minutes.",
+  "tags": [
+    "World dishes",
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "rice cakes",
+    "coconut",
+    "palitaw"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 cups glutinous rice flour"
+    },
+    {
+      "amount": "",
+      "item": "1 cup water, for the dough"
+    },
+    {
+      "amount": "",
+      "item": "1 cup unsweetened shredded coconut"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup organic cane sugar or vegan cane sugar"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup sesame seeds"
+    },
+    {
+      "amount": "",
+      "item": "Water, for boiling"
+    }
+  ],
+  "steps": [
+    "Toast the 1/4 cup sesame seeds in a dry skillet over medium heat, stirring, for 1 to 2 minutes until fragrant and lightly golden, let them cool, then mix them with the 1/2 cup sugar and set aside.",
+    "In a bowl, mix the 2 cups glutinous rice flour with 1 cup water, then keep mixing and kneading until it comes together into a smooth, soft dough that is moist but not sticky.",
+    "Divide the dough into 12 pieces, roll them into balls, then flatten them into ovals about 1/4 inch thick.",
+    "Bring a pot of water to a rolling boil, drop in the ovals in batches, cook until they float to the surface, about 2 to 3 minutes, then lift them out with a slotted spoon and drain well.",
+    "While still warm, roll each cake in the 1 cup unsweetened shredded coconut until fully coated, then sprinkle with the sesame-sugar mixture just before serving."
+  ],
+  "notes": [
+    "The cakes are done when they float; pull them as soon as they rise so they stay chewy, not mushy. Coat in coconut while warm so it sticks."
+  ],
+  "video": {
+    "id": "UgYncX5Kowk",
+    "title": "Filipino Palitaw | Chewy Coconut Rice Cakes That Float When They're Done",
+    "url": "https://www.youtube.com/watch?v=UgYncX5Kowk",
+    "uploadDate": "2026-12-18",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Chewy Filipino rice cakes coated in unsweetened shredded coconut and sprinkled with toasted sesame seeds and sugar. Palitaw is made from glutinous rice flour and water, shaped into flat ovals and boiled until the cakes float to the surface, so they tell you when they're done. The"
+  },
+  "image": "/images/UgYncX5Kowk.jpg",
+  "imageAlt": "Video thumbnail of filipino palitaw.",
+  "cuisine": "Filipino",
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min"
+}

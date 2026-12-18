@@ -17,8 +17,6 @@ recipes:
   - mujaddara
   - red-lentil-soup
   - chana-masala
-  - black-bean-corn-tacos
-  - banana-blueberry-oatmeal
 tools:
   - name: Lodge 6-quart enameled Dutch oven
     url: https://link.amazon/B056Oaand

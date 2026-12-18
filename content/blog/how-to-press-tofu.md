@@ -14,7 +14,6 @@ youtube:
   - Mk5SHoSgYQo
 recipes:
   - peanut-tofu-bowl
-  - turmeric-tofu-breakfast-skillet
   - chocolate-peanut-smoothie
 tools:
   - name: John Boos 18-by-12-inch maple cutting board

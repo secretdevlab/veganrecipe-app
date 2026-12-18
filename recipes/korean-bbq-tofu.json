@@ -1,0 +1,150 @@
+{
+  "slug": "korean-bbq-tofu",
+  "title": "Korean BBQ Tofu",
+  "description": "Crispy, golden tofu tossed in a sticky Korean BBQ sauce made with gochujang, garlic, ginger, soy sauce and brown sugar. Sweet, savory, slightly spicy and perfect served over fluffy steamed rice.",
+  "datePublished": "2026-12-18",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 15 minutes and cooking takes 15 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "tofu",
+    "gochujang",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "16 oz extra-firm tofu, drained and pressed",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp cornstarch",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp neutral cooking oil",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp garlic powder",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp salt",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp black pepper",
+      "group": "Crispy tofu"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp soy sauce",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp gochujang",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp brown sugar",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp maple syrup",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp rice vinegar",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp toasted sesame oil",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "3 cloves garlic, minced",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp freshly grated ginger",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup water",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp cornstarch",
+      "group": "Korean BBQ sauce"
+    },
+    {
+      "amount": "",
+      "item": "3 cups cooked jasmine rice",
+      "group": "For serving"
+    },
+    {
+      "amount": "",
+      "item": "2 green onions, sliced",
+      "group": "For serving"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp toasted sesame seeds",
+      "group": "For serving"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cucumber, thinly sliced",
+      "group": "For serving"
+    }
+  ],
+  "steps": [
+    "Prepare the tofu: Pat the pressed tofu dry and cut it into bite-sized cubes.",
+    "Coat the tofu: Toss the tofu with cornstarch, garlic powder, salt and black pepper until evenly coated.",
+    "Fry until crispy: Heat the cooking oil in a large skillet over medium-high heat. Add the tofu and cook for 8-10 minutes, turning occasionally, until golden brown and crispy on all sides.",
+    "Make the Korean BBQ sauce: In a bowl, whisk together the soy sauce, gochujang, brown sugar, maple syrup, rice vinegar, sesame oil, garlic, ginger, water and cornstarch.",
+    "Glaze the tofu: Reduce the heat to medium and pour the sauce into the skillet. Gently toss the tofu and cook for 2-3 minutes until the sauce thickens into a sticky, glossy glaze.",
+    "Assemble and serve: Serve the Korean BBQ tofu over steamed jasmine rice with sliced cucumber. Garnish with green onions and toasted sesame seeds. Prep time 15 min | Cook time 15 min | Servings 4"
+  ],
+  "notes": [],
+  "video": {
+    "id": "59hBvtsusN8",
+    "title": "Vegan Korean BBQ Tofu with Sticky Gochujang Glaze",
+    "url": "https://www.youtube.com/watch?v=59hBvtsusN8",
+    "uploadDate": "2026-12-18",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Crispy, golden tofu tossed in a sticky Korean BBQ sauce made with gochujang, garlic, ginger, soy sauce and brown sugar. Sweet, savory, slightly spicy and perfect served over fluffy steamed rice."
+  },
+  "image": "/images/59hBvtsusN8.jpg",
+  "imageAlt": "Video thumbnail of korean bbq tofu.",
+  "cuisine": "Korean",
+  "prepTime": "PT15M",
+  "prepLabel": "15 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min"
+}

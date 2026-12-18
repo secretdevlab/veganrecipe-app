@@ -15,7 +15,6 @@ youtube:
   - KmUXzu69UYM
 recipes:
   - peanut-tofu-bowl
-  - black-bean-corn-tacos
 tools:
   - name: Lodge 12-inch cast iron skillet
     url: https://link.amazon/B0faKbMt4

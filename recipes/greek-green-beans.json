@@ -1,0 +1,89 @@
+{
+  "slug": "greek-green-beans",
+  "title": "Greek Green Beans Simmered in Tomato",
+  "description": "Traditional Greek green beans are simmered slowly in extra virgin olive oil and crushed tomatoes until completely soft and silky, soaking up every bit of the rich red sauce. Prep takes 10 minutes, cooking takes 30 minutes, and it serves 4, naturally vegan with zero dairy or added sweetener.",
+  "datePublished": "2026-12-18",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT40M",
+  "totalLabel": "40 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 30 minutes.",
+  "tags": [
+    "World dishes"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "green beans",
+    "fasolakia",
+    "one pot"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 lb fresh green beans, trimmed"
+    },
+    {
+      "amount": "",
+      "item": "1 cup canned crushed tomatoes"
+    },
+    {
+      "amount": "",
+      "item": "1/2 medium yellow onion, finely chopped"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp extra virgin olive oil"
+    },
+    {
+      "amount": "",
+      "item": "1 large garlic clove, minced"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp tomato paste"
+    },
+    {
+      "amount": "",
+      "item": "1 cup water"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp fresh parsley, chopped"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp sea salt"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp black pepper"
+    }
+  ],
+  "steps": [
+    "Whisk 2 tablespoons tomato paste into 1 cup water until smooth.",
+    "Heat 3 tablespoons extra virgin olive oil over medium-low heat and saute the chopped onion and minced garlic for 2 to 3 minutes.",
+    "Add the trimmed green beans, crushed tomatoes, tomato-paste water, chopped parsley, sea salt, and black pepper, then stir well.",
+    "Bring to a light boil, lower the heat, cover, and simmer 30 minutes until completely soft and silky. Serve warm or at room temperature with crusty bread."
+  ],
+  "notes": [
+    "Whisking the tomato paste into the water before adding it to the pot breaks it down evenly so it blends smoothly into the olive oil tomato sauce without clumping."
+  ],
+  "video": {
+    "id": "8oW3RsADTXY",
+    "title": "Why Greek Green Beans Are Simmered Until Soft",
+    "url": "https://www.youtube.com/watch?v=8oW3RsADTXY",
+    "uploadDate": "2026-12-18",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Traditional Greek green beans are simmered slowly in extra virgin olive oil and crushed tomatoes until completely soft and silky, soaking up every bit of the rich red sauce. Prep takes 10 minutes, cooking takes 30 minutes, and it serves 4, naturally vegan with zero dairy or adde"
+  },
+  "image": "/images/8oW3RsADTXY.jpg",
+  "imageAlt": "Video thumbnail of greek green beans simmered in tomato.",
+  "cuisine": "Greek",
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT30M",
+  "cookLabel": "30 min"
+}

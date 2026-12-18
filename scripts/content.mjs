@@ -225,7 +225,7 @@ function normalizeNutrition(nutrition, where) {
       if (typeof source[key] !== "string" || !source[key].trim()) fail(`${where} source ${key} is required`);
     }
     if (!/^\d+$/.test(source.fdcId)) fail(`${where} FDC id must be numeric`);
-    const expected = `https://fdc.nal.usda.gov/fdc-app.html#/food-details/${source.fdcId}/nutrients`;
+    const expected = `https://fdc.nal.usda.gov/food-details/${source.fdcId}/nutrients`;
     if (source.url !== expected) fail(`${where} USDA URL does not match FDC ${source.fdcId}`);
   }
   return nutrition;

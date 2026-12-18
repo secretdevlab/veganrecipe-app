@@ -1,0 +1,86 @@
+{
+  "slug": "lebanese-tabbouleh",
+  "title": "Lebanese Tabbouleh",
+  "description": "Real Lebanese tabbouleh is mostly parsley, it is naturally vegan, and it takes about 20 minutes. The bulgur just soaks in hot water while you chop, then everything is tossed with lemon juice and olive oil. Serves 4. Every ingredient is plant-based.",
+  "datePublished": "2026-12-13",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "About 20 minutes, with no cooking.",
+  "tags": [
+    "World dishes",
+    "Appetizers & snacks"
+  ],
+  "category": "Side dish",
+  "keywords": [
+    "vegan",
+    "parsley",
+    "bulgur",
+    "tabbouleh"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1/2 cup fine bulgur"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup hot water"
+    },
+    {
+      "amount": "",
+      "item": "2 bunches flat-leaf parsley"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup fresh mint, chopped"
+    },
+    {
+      "amount": "",
+      "item": "3 Roma tomatoes, diced"
+    },
+    {
+      "amount": "",
+      "item": "4 green onions, sliced"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup lemon juice"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup olive oil"
+    },
+    {
+      "amount": "",
+      "item": "3/4 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp black pepper"
+    }
+  ],
+  "steps": [
+    "Pour 1/2 cup hot water over 1/2 cup fine bulgur; cover and soak 15 minutes.",
+    "Meanwhile, finely chop the parsley, mint, tomatoes, and green onions.",
+    "Fluff the bulgur with a fork; toss everything with the lemon juice, olive oil, salt, and pepper.",
+    "Serve right away or chilled."
+  ],
+  "notes": [
+    "bulgur is wheat, so this salad is not gluten-free."
+  ],
+  "video": {
+    "id": "0tRG76AZt0o",
+    "title": "Lebanese Tabbouleh in 20 Minutes | Vegan by Default",
+    "url": "https://www.youtube.com/watch?v=0tRG76AZt0o",
+    "uploadDate": "2026-12-13",
+    "duration": "PT49S",
+    "type": "short",
+    "description": "Real Lebanese tabbouleh is mostly parsley, it is naturally vegan, and it takes about 20 minutes. The bulgur just soaks in hot water while you chop, then everything is tossed with lemon juice and olive oil. Serves 4. Every ingredient is plant-based."
+  },
+  "image": "/images/0tRG76AZt0o.jpg",
+  "imageAlt": "Video thumbnail of lebanese tabbouleh.",
+  "cuisine": "Lebanese"
+}

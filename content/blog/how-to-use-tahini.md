@@ -14,7 +14,6 @@ youtube:
   - LwudvBP4wqo
   - ew7AGXQ-xug
 recipes:
-  - crispy-roasted-chickpeas
   - mujaddara
 tools:
   - name: OXO 11-inch balloon whisk
@@ -102,7 +101,7 @@ Thin the drizzle with a little more water and lemon, then toss it with chopped r
 
 ### 4. Drizzle it over roasted vegetables
 
-Spoon the lemon tahini drizzle over roasted cauliflower, sweet potatoes, carrots, or broccoli right before serving. It also works on a tray of [crispy roasted chickpeas](/recipes/crispy-roasted-chickpeas/) for a snack with a creamy dip on the side.
+Spoon the lemon tahini drizzle over roasted cauliflower, sweet potatoes, carrots, or broccoli right before serving. It also works on a tray of crispy roasted chickpeas for a snack with a creamy dip on the side.
 
 ### 5. Top grain and bean bowls
 

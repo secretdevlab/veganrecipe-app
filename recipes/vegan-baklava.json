@@ -1,0 +1,78 @@
+{
+  "slug": "vegan-baklava",
+  "title": "Vegan Baklava",
+  "description": "Crisp, golden vegan baklava: buttery layers of phyllo, a cinnamon-walnut filling and a maple syrup glaze, with no honey and no dairy butter. Prep 30 min, cook 50 min, plus at least 3 hours to cool. Serves 12 (24 diamond pieces from a 9x13-inch pan).",
+  "datePublished": "2026-12-13",
+  "yield": "Serves 12 (24 diamond pieces from a 9x13-inch pan)",
+  "yieldLabel": "Serves 12 (24 diamond pieces from a 9x13-inch pan)",
+  "yieldCount": 12,
+  "totalTime": "PT4H20M",
+  "totalLabel": "4 hr 20 min",
+  "timeSummary": "Prep takes 30 minutes, baking takes 50 minutes, and the pan needs at least 3 hours to cool.",
+  "tags": [
+    "World dishes",
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "baklava",
+    "maple syrup"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 package (16 oz) phyllo dough, thawed"
+    },
+    {
+      "amount": "",
+      "item": "3 cups walnuts, finely chopped"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup pistachios, crushed"
+    },
+    {
+      "amount": "",
+      "item": "1 cup vegan butter, melted"
+    },
+    {
+      "amount": "",
+      "item": "2 tsp ground cinnamon"
+    },
+    {
+      "amount": "",
+      "item": "1 cup pure maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup water"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp lemon juice"
+    }
+  ],
+  "steps": [
+    "Layer the base: brush a 9x13-inch pan with melted vegan butter, then layer half the phyllo, brushing every sheet.",
+    "Add the filling: mix the walnuts with the cinnamon and spread over the phyllo. Top with the rest of the phyllo, brushing every sheet.",
+    "Cut and bake: cut into diamonds before baking, then bake at 350°F (175°C) for 45 to 50 minutes, until golden.",
+    "Add the syrup: simmer the maple syrup, water and lemon juice for 10 minutes, then cool. Pour over the hot baklava, top with pistachios. Cool the baklava at least 3 hours before serving. Vegan check: pure maple syrup replaces the honey and vegan butter replaces the dairy butter. Check the labels on the phyllo dough (most store-bought phyllo is flour, water, oil and salt, but look for milk, butter or eggs) and choose a vegan butter labeled dairy-free."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qlTGcXxm-to",
+    "title": "Vegan Baklava With Maple Syrup: Crisp Layers, No Honey",
+    "url": "https://www.youtube.com/watch?v=qlTGcXxm-to",
+    "uploadDate": "2026-12-13",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "Crisp, golden vegan baklava: buttery layers of phyllo, a cinnamon-walnut filling and a maple syrup glaze, with no honey and no dairy butter. Prep 30 min, cook 50 min, plus at least 3 hours to cool. Serves 12 (24 diamond pieces from a 9x13-inch pan)."
+  },
+  "image": "/images/qlTGcXxm-to.jpg",
+  "imageAlt": "Video thumbnail of vegan baklava.",
+  "prepTime": "PT30M",
+  "prepLabel": "30 min",
+  "cookTime": "PT50M",
+  "cookLabel": "50 min"
+}

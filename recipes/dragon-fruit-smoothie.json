@@ -1,0 +1,62 @@
+{
+  "slug": "dragon-fruit-smoothie",
+  "title": "Dragon Fruit Smoothie",
+  "description": "Dragon Fruit Smoothie from the ten vegan smoothie recipes video. About 5 minutes, 2 glasses.",
+  "datePublished": "2026-12-13",
+  "yield": "2 glasses",
+  "yieldLabel": "2 glasses",
+  "yieldCount": 2,
+  "totalTime": "PT5M",
+  "totalLabel": "5 min",
+  "timeSummary": "About 5 minutes in a blender.",
+  "tags": [
+    "Drinks"
+  ],
+  "category": "Drink",
+  "keywords": [
+    "vegan",
+    "smoothie",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 packs (3.5 oz each) frozen pink dragon fruit"
+    },
+    {
+      "amount": "",
+      "item": "1 frozen banana"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup frozen raspberries"
+    },
+    {
+      "amount": "",
+      "item": "1 cup unsweetened coconut milk (carton)"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp lime juice"
+    }
+  ],
+  "steps": [
+    "Run the sealed dragon fruit packs under warm water for a few seconds, then break them into the blender.",
+    "Add the banana, raspberries, coconut milk and lime juice.",
+    "Blend until smooth and pour into 2 glasses."
+  ],
+  "notes": [],
+  "video": {
+    "id": "7gEz6_zvEGA",
+    "title": "10 Delicious Vegan Smoothie Recipes",
+    "url": "https://www.youtube.com/watch?v=7gEz6_zvEGA",
+    "uploadDate": "2026-12-13",
+    "duration": "PT9M32S",
+    "type": "long",
+    "description": "Ten vegan smoothies, each blended in about 5 minutes, with no dairy and no honey."
+  },
+  "image": "/images/7gEz6_zvEGA.jpg",
+  "imageAlt": "Video thumbnail for the ten vegan smoothies video, for dragon fruit smoothie.",
+  "collection": "ten-vegan-smoothies",
+  "seriesOrder": 7
+}

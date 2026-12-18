@@ -15,7 +15,6 @@ youtube:
   - 1SGtRVS68Qw
   - 061FGnGnGd4
 recipes:
-  - crispy-roasted-chickpeas
   - chocolate-peanut-smoothie
 tools:
   - name: Nordic Ware baker's half sheet

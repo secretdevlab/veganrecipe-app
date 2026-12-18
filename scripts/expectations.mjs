@@ -25,7 +25,7 @@ export const mustInclude = {
     "FDC 169593",
     "FDC 173944",
     "FDC 168191",
-    "8dWkvO5lGmo",
+    "8i5qFtJ3_nU",
     "No protein powder",
   ],
   "tomato-basil-bruschetta": [
@@ -107,8 +107,7 @@ export const mustInclude = {
     "about 20 minutes",
     "for 5 minutes",
     "about 30 minutes",
-    "Rodrigo Morelos Oseguera",
-    "bscWU6clWy8",
+    "1i6gTkBCPzc",
   ],
   mujaddara: [
     "about 190 g",
@@ -125,7 +124,6 @@ export const mustInclude = {
     "pockmarked",
     "contains wheat",
     "about 30 minutes",
-    "Nour Alhoda",
     "LxHmRRO-Tlg",
   ],
   "vegan-pesto-pasta": [
@@ -144,9 +142,7 @@ export const mustInclude = {
     "about 1 minute",
     "about 20 minutes",
     "4 servings",
-    "nils9three",
-    "Vero Lova",
-    "QZsGuoYMer0",
+    "vz7bqBNqJ6o",
   ],
   "vegan-cinnamon-rolls": [
     "2 cups (250 g)",
@@ -171,49 +167,8 @@ export const mustInclude = {
     "Jess Loiterton",
     "TlweXeNQ3nk",
   ],
-  "banana-blueberry-oatmeal": [
-    "1/2 cup (40 g)",
-    "rolled oats",
-    "unsweetened soy milk",
-    "banana, sliced",
-    "blueberries",
-    "chopped pecans",
-    "1/2 oz (14 g)",
-    "chia seeds",
-    "about 5 minutes",
-    "sit 1 minute",
-    "about 17 grams of protein",
-    "about 10 minutes",
-    "FDC 173904",
-    "FDC 175215",
-    "FDC 171711",
-    "FDC 170182",
-    "FDC 170554",
-    "CsOiL4mkOsQ",
-  ],
-  "turmeric-tofu-breakfast-skillet": [
-    "14 oz / 396 g",
-    "8 oz (227 g)",
-    "3 cups (90 g)",
-    "cherry tomatoes, halved",
-    "soy sauce",
-    "ground turmeric",
-    "garlic powder",
-    "whole-wheat bread, toasted",
-    "3/4-inch cubes",
-    "8–10 minutes",
-    "about 5 minutes",
-    "for 2 minutes",
-    "about 1 minute",
-    "about 30 grams of protein",
-    "about 20 minutes",
-    "FDC 169251",
-    "FDC 168462",
-    "FDC 170457",
-    "FDC 172688",
-    "113.5 g",
-    "CsOiL4mkOsQ",
-  ],
+
+
   "red-lentil-soup": [
     "1 1/2 cups (288 g)",
     "red lentils, rinsed",
@@ -235,63 +190,164 @@ export const mustInclude = {
     "FDC 170000",
     "FDC 170393",
     "FDC 170459",
-    "CsOiL4mkOsQ",
+    "Od0x7UUONP8",
   ],
-  "black-bean-corn-tacos": [
-    "about 1 1/2 cups",
-    "corn kernels (frozen and thawed, or canned and drained)",
-    "ripe avocado",
-    "radishes, thinly sliced",
-    "6 small (6-inch)",
-    "flour tortillas",
-    "2 Tbsp",
-    "Cook 5 minutes",
-    "30 seconds per side",
-    "about 24 grams of protein",
-    "about 15 minutes",
-    "3 tacos",
-    "lard",
-    "FDC 173735",
-    "FDC 169998",
-    "FDC 171705",
-    "FDC 175037",
-    "129 g per serving",
-    "CsOiL4mkOsQ",
+
+
+  "greek-green-beans": [
+    "1 lb fresh green beans, trimmed",
+    "8oW3RsADTXY",
   ],
-  "crispy-roasted-chickpeas": [
-    "about 1 1/2 cups",
-    "garlic powder",
-    "1/4 tsp",
-    "black pepper",
-    "400°F (200°C)",
-    "20–25 minutes",
-    "about 11 grams of protein",
-    "about 30 minutes",
-    "FDC 173757",
-    "123 g per serving",
-    "CsOiL4mkOsQ",
+  "vegan-pad-see-ew": [
+    "8 ounces wide rice noodles",
+    "D4FQvW1MbQo",
+  ],
+  "korean-bbq-tofu": [
+    "16 oz extra-firm tofu, drained and pressed",
+    "59hBvtsusN8",
+  ],
+  "filipino-palitaw": [
+    "2 cups glutinous rice flour",
+    "UgYncX5Kowk",
+  ],
+  "vegan-belgian-waffles": [
+    "2 cups all-purpose flour",
+    "pBJ7gtjG7s8",
+  ],
+  "rosemary-smashed-potatoes": [
+    "1 lb baby potatoes",
+    "Ktnhwf_oDz0",
+  ],
+  "vegan-mushroom-bourguignon": [
+    "4 tbsp olive oil",
+    "6BDgpSGLECQ",
+  ],
+  "vegan-eggnog": [
+    "1 cup raw cashews",
+    "fpgA1BGor5I",
+  ],
+  "swimming-rama-tofu": [
+    "1 (16 oz) package extra-firm tofu, drained and cubed",
+    "KwSJ64RC0DY",
+  ],
+  "vegan-banana-bread": [
+    "4 very ripe bananas",
+    "G1EU05aFgnM",
+  ],
+  "vegan-chocolate-mug-cake": [
+    "1/4 cup all-purpose flour",
+    "VAB56BejM14",
+  ],
+  "vegan-mushroom-scallops": [
+    "4 large king oyster mushrooms, stems only (save the caps for another use)",
+    "dy6rhVhqzaI",
+  ],
+  "black-sesame-panna-cotta": [
+    "1 can full-fat coconut milk (13.5 oz)",
+    "vkLFNImYy9s",
+  ],
+  "vegan-baklava": [
+    "1 package (16 oz) phyllo dough, thawed",
+    "qlTGcXxm-to",
+  ],
+  "lebanese-tabbouleh": [
+    "1/2 cup fine bulgur",
+    "0tRG76AZt0o",
+  ],
+  "fluffy-vegan-pancakes": [
+    "1 1/2 cups all-purpose flour",
+    "HsRyPje9pb4",
+  ],
+  "crispy-vegan-socca": [
+    "1 cup finely milled chickpea flour",
+    "fng0v4N0FB8",
+  ],
+  "garlic-olive-oil-spaghetti": [
+    "12 oz spaghetti",
+    "Sn66KfDGu90",
+  ],
+  "gingerbread-tiramisu-cups": [
+    "20 vegan gingerbread cookies",
+    "qNsNI92jBio",
+  ],
+  "raspberry-biscoff-cheesecake-cups": [
+    "30 Biscoff cookies",
+    "qNsNI92jBio",
+  ],
+  "chocolate-peppermint-brownies": [
+    "1/2 c vegan butter",
+    "qNsNI92jBio",
+  ],
+  "gingerbread-cookies": [
+    "1 tbsp ground flax + 2.5 tbsp water",
+    "qNsNI92jBio",
+  ],
+  "cranberry-orange-loaf-cake": [
+    "2 1/2 c flour",
+    "qNsNI92jBio",
+  ],
+  "chocolate-yule-log": [
+    "1 c flour",
+    "qNsNI92jBio",
+  ],
+  "cinnamon-roll-christmas-tree": [
+    "2 sheets dairy-free crescent dough",
+    "qNsNI92jBio",
+  ],
+  "strawberry-banana-smoothie": [
+    "2 cups frozen strawberries",
+    "7gEz6_zvEGA",
+  ],
+  "green-apple-spinach-smoothie": [
+    "2 cups baby spinach, packed",
+    "7gEz6_zvEGA",
+  ],
+  "mocha-banana-smoothie": [
+    "2 frozen bananas",
+    "7gEz6_zvEGA",
+  ],
+  "mango-lassi-smoothie": [
+    "2 cups frozen mango chunks",
+    "7gEz6_zvEGA",
+  ],
+  "mixed-berry-chia-smoothie": [
+    "2 cups frozen mixed berries",
+    "7gEz6_zvEGA",
+  ],
+  "pumpkin-pie-smoothie": [
+    "3/4 cup canned pumpkin pur\u00e9e",
+    "7gEz6_zvEGA",
+  ],
+  "dragon-fruit-smoothie": [
+    "2 packs (3.5 oz each) frozen pink dragon fruit",
+    "7gEz6_zvEGA",
+  ],
+  "tahini-date-smoothie": [
+    "4 Medjool dates, pitted",
+    "7gEz6_zvEGA",
+  ],
+  "chocolate-cherry-smoothie": [
+    "2 cups frozen dark sweet cherries, pitted",
+    "7gEz6_zvEGA",
+  ],
+  "watermelon-mint-smoothie": [
+    "3 cups frozen watermelon cubes",
+    "7gEz6_zvEGA",
   ],
 };
 
-export const collectionMustInclude = [
-  "about 100 grams of protein",
-  "about 17, 30, 18, 24, and 11 grams",
-  "no protein powder",
-  "about 30 minutes or less",
-  "CsOiL4mkOsQ",
-  "1.4–2.0",
-  "jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
-  "banana-blueberry-oatmeal",
-  "turmeric-tofu-breakfast-skillet",
-  "red-lentil-soup",
-  "black-bean-corn-tacos",
-  "crispy-roasted-chickpeas",
-  "eat kubba",
-  "Nic Wood",
-  "Alex Bayev",
-  "Polina Tankilevitch",
-  "Mustafa Akın",
-];
+export const collectionMustInclude = {
+  "vegan-christmas-desserts": [
+    "qNsNI92jBio",
+    "Gingerbread Tiramisu Cups",
+    "does not publish a combined protein total",
+  ],
+  "ten-vegan-smoothies": [
+    "7gEz6_zvEGA",
+    "Strawberry Banana Smoothie",
+    "does not publish a combined protein total",
+  ],
+};
 
 export const mustExclude = {
   "chocolate-peanut-smoothie": ["MORI-NU", "exactly 33", "whey"],

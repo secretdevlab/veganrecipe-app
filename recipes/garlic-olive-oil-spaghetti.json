@@ -1,0 +1,73 @@
+{
+  "slug": "garlic-olive-oil-spaghetti",
+  "title": "Garlic and Olive Oil Spaghetti",
+  "description": "Garlic and olive oil spaghetti in about 15 minutes. Five main ingredients and one skillet: thin-sliced garlic warmed gently in olive oil until light golden, tossed with spaghetti, red pepper flakes, parsley, and a splash of starchy pasta water that turns the oil into a silky sauce. Dried spaghetti is usually egg-free, so this classic is vegan by default.",
+  "datePublished": "2026-12-06",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "About 15 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "pasta",
+    "aglio e olio"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "12 oz spaghetti"
+    },
+    {
+      "amount": "",
+      "item": "1/3 cup olive oil"
+    },
+    {
+      "amount": "",
+      "item": "6 garlic cloves, thinly sliced"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp red pepper flakes"
+    },
+    {
+      "amount": "",
+      "item": "1/4 cup fresh parsley, chopped"
+    },
+    {
+      "amount": "",
+      "item": "1 Tbsp salt, for the pasta water"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup pasta water, saved"
+    }
+  ],
+  "steps": [
+    "Boil the spaghetti in a large pot of water with 1 Tbsp salt until just tender, about 9 minutes (check the package). Save 1/2 cup of the pasta water, then drain.",
+    "Meanwhile, slice the 6 garlic cloves thin. Warm them in 1/3 cup olive oil in a large skillet over medium-low heat for 3 to 4 minutes, until light golden (do not let it brown).",
+    "Stir in 1/2 tsp red pepper flakes for 30 seconds.",
+    "Add 1/4 cup of the pasta water (carefully, it will sputter), then the drained spaghetti. Toss over medium heat for about 1 minute, adding more of the saved water a splash at a time if it looks dry. Stir in the 1/4 cup parsley."
+  ],
+  "notes": [
+    "Keep the garlic golden, not brown; brown garlic turns bitter. Check the pasta label to make sure it contains no egg (fresh egg pasta is not vegan)."
+  ],
+  "video": {
+    "id": "Sn66KfDGu90",
+    "title": "Garlic and Olive Oil Spaghetti in 15 Minutes | Aglio e Olio",
+    "url": "https://www.youtube.com/watch?v=Sn66KfDGu90",
+    "uploadDate": "2026-12-06",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Garlic and olive oil spaghetti in about 15 minutes. Five main ingredients and one skillet: thin-sliced garlic warmed gently in olive oil until light golden, tossed with spaghetti, red pepper flakes, parsley, and a splash of starchy pasta water that turns the oil into a silky sauc"
+  },
+  "image": "/images/Sn66KfDGu90.jpg",
+  "imageAlt": "Video thumbnail of garlic and olive oil spaghetti.",
+  "cuisine": "Italian"
+}

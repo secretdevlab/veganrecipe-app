@@ -304,7 +304,7 @@ for (const recipe of recipes) {
   if (JSON.stringify(node).includes("calories")) fail(`${recipe.slug} JSON-LD mentions calories`);
 }
 
-if (collections.length !== 1) fail("expected one collection page");
+if (collections.length < 1) fail("expected at least one collection page");
 for (const collection of collections) {
   const relative = `collections/${collection.slug}/index.html`;
   const html = read(relative);
@@ -312,8 +312,8 @@ for (const collection of collections) {
   if (!html.includes(`youtube-nocookie.com/embed/${collection.video.id}`)) {
     fail("collection page does not embed the long video");
   }
-  for (const phrase of collectionMustInclude) {
-    if (!text.includes(phrase)) fail(`collection page is missing locked text: ${phrase}`);
+  for (const phrase of collectionMustInclude[collection.slug] || []) {
+    if (!text.includes(phrase)) fail(`${collection.slug} is missing locked text: ${phrase}`);
   }
   for (const slug of collection.recipes) {
     if (!html.includes(`/recipes/${slug}/`)) fail(`collection page does not link to ${slug}`);

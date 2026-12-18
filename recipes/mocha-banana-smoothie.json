@@ -1,0 +1,70 @@
+{
+  "slug": "mocha-banana-smoothie",
+  "title": "Mocha Banana Smoothie",
+  "description": "Mocha Banana Smoothie from the ten vegan smoothie recipes video. About 5 minutes, 2 glasses.",
+  "datePublished": "2026-12-13",
+  "yield": "2 glasses",
+  "yieldLabel": "2 glasses",
+  "yieldCount": 2,
+  "totalTime": "PT5M",
+  "totalLabel": "5 min",
+  "timeSummary": "About 5 minutes in a blender.",
+  "tags": [
+    "Drinks"
+  ],
+  "category": "Drink",
+  "keywords": [
+    "vegan",
+    "smoothie",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 frozen bananas"
+    },
+    {
+      "amount": "",
+      "item": "3/4 cup cold brew coffee"
+    },
+    {
+      "amount": "",
+      "item": "3/4 cup unsweetened oat milk"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp unsweetened cocoa powder"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp almond butter"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup ice"
+    }
+  ],
+  "steps": [
+    "Add the cold brew, oat milk, bananas, cocoa, almond butter and maple syrup.",
+    "Add the ice and blend on high for about 1 minute.",
+    "Pour into 2 glasses and dust with a pinch of cocoa."
+  ],
+  "notes": [],
+  "video": {
+    "id": "7gEz6_zvEGA",
+    "title": "10 Delicious Vegan Smoothie Recipes",
+    "url": "https://www.youtube.com/watch?v=7gEz6_zvEGA",
+    "uploadDate": "2026-12-13",
+    "duration": "PT9M32S",
+    "type": "long",
+    "description": "Ten vegan smoothies, each blended in about 5 minutes, with no dairy and no honey."
+  },
+  "image": "/images/7gEz6_zvEGA.jpg",
+  "imageAlt": "Video thumbnail for the ten vegan smoothies video, for mocha banana smoothie.",
+  "collection": "ten-vegan-smoothies",
+  "seriesOrder": 3
+}

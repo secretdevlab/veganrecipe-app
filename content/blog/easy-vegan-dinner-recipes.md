@@ -19,7 +19,6 @@ recipes:
   - peanut-tofu-bowl
   - vegan-pesto-pasta
   - mujaddara
-  - black-bean-corn-tacos
   - red-lentil-soup
 tools:
   - name: Lodge 12-inch cast iron skillet

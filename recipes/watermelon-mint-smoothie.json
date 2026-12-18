@@ -1,0 +1,62 @@
+{
+  "slug": "watermelon-mint-smoothie",
+  "title": "Watermelon Mint Smoothie",
+  "description": "Watermelon Mint Smoothie from the ten vegan smoothie recipes video. About 5 minutes, 2 glasses.",
+  "datePublished": "2026-12-13",
+  "yield": "2 glasses",
+  "yieldLabel": "2 glasses",
+  "yieldCount": 2,
+  "totalTime": "PT5M",
+  "totalLabel": "5 min",
+  "timeSummary": "About 5 minutes in a blender.",
+  "tags": [
+    "Drinks"
+  ],
+  "category": "Drink",
+  "keywords": [
+    "vegan",
+    "smoothie",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "3 cups frozen watermelon cubes"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup coconut water"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp lime juice"
+    },
+    {
+      "amount": "",
+      "item": "6 fresh mint leaves"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp maple syrup (optional)"
+    }
+  ],
+  "steps": [
+    "Pour the coconut water and lime juice into the blender.",
+    "Add the frozen watermelon, mint leaves and maple syrup.",
+    "Blend until slushy and smooth, then pour into 2 glasses."
+  ],
+  "notes": [],
+  "video": {
+    "id": "7gEz6_zvEGA",
+    "title": "10 Delicious Vegan Smoothie Recipes",
+    "url": "https://www.youtube.com/watch?v=7gEz6_zvEGA",
+    "uploadDate": "2026-12-13",
+    "duration": "PT9M32S",
+    "type": "long",
+    "description": "Ten vegan smoothies, each blended in about 5 minutes, with no dairy and no honey."
+  },
+  "image": "/images/7gEz6_zvEGA.jpg",
+  "imageAlt": "Video thumbnail for the ten vegan smoothies video, for watermelon mint smoothie.",
+  "collection": "ten-vegan-smoothies",
+  "seriesOrder": 10
+}

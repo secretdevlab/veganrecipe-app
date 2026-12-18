@@ -1,0 +1,104 @@
+{
+  "slug": "gingerbread-tiramisu-cups",
+  "title": "Gingerbread Tiramisu Cups",
+  "description": "Gingerbread Tiramisu Cups from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "totalTime": "PT4H20M",
+  "totalLabel": "4 hr 20 min",
+  "timeSummary": "About 4 hr 20 min, including any chill time listed in the video.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "gingerbread"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "20 vegan gingerbread cookies"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c cooled strong coffee"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp cinnamon (div)"
+    },
+    {
+      "amount": "",
+      "item": "8 oz vegan cream cheese"
+    },
+    {
+      "amount": "",
+      "item": "1 c vegan whipping cream"
+    },
+    {
+      "amount": "",
+      "item": "1/4 c powdered sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp vanilla"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp molasses"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp ginger"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp nutmeg"
+    },
+    {
+      "amount": "",
+      "item": "1/8 tsp cloves"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp cocoa"
+    },
+    {
+      "amount": "",
+      "item": "2 crushed cookies"
+    },
+    {
+      "amount": "",
+      "item": "4 mini gingerbread men"
+    }
+  ],
+  "steps": [
+    "Mix coffee, maple, 1/2 tsp cinnamon.",
+    "Whip cream to stiff peaks.",
+    "Beat cream cheese, powdered sugar, vanilla, molasses, spices; fold in cream.",
+    "Dip cookies in coffee; layer with cream in 4 glasses.",
+    "Chill 4h+; dust cocoa/cinnamon, top with crumbs & mini cookies."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing gingerbread tiramisu cups.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 1
+}

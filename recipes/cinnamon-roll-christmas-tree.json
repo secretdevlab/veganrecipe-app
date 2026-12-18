@@ -1,0 +1,64 @@
+{
+  "slug": "cinnamon-roll-christmas-tree",
+  "title": "Cinnamon Roll Christmas Tree",
+  "description": "Cinnamon Roll Christmas Tree from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "6 servings",
+  "yieldLabel": "6 servings",
+  "yieldCount": 6,
+  "totalTime": "PT32M",
+  "totalLabel": "32 min",
+  "timeSummary": "About 32 min, including any chill time listed in the video.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "cinnamon"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 sheets dairy-free crescent dough"
+    },
+    {
+      "amount": "",
+      "item": "1 c brown sugar"
+    },
+    {
+      "amount": "",
+      "item": "1/3 c cinnamon"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp melted coconut oil; glaze: 3/4 c organic powdered sugar"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp plant milk"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp vanilla"
+    }
+  ],
+  "steps": [
+    "Roll 2 sheets, brush coconut oil, add cinnamon-sugar, stack, cut tree and branches, twist, bake at 350°F (180°C) for about 17 minutes, and drizzle the warm glaze."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing cinnamon roll christmas tree.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 7
+}

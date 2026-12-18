@@ -1,0 +1,108 @@
+{
+  "slug": "vegan-mushroom-bourguignon",
+  "title": "Vegan Mushroom Bourguignon",
+  "description": "Vegan mushroom bourguignon is a hearty French-style stew: seared cremini mushrooms, carrots and pearl onions simmered in red wine and vegetable broth with thyme and bay leaves, all in one Dutch oven. Prep takes 20 minutes, cooking about an hour, and it serves 4. Great over mashed potatoes, polenta or noodles.",
+  "datePublished": "2026-12-17",
+  "yield": "Serves 4",
+  "yieldLabel": "Serves 4",
+  "yieldCount": 4,
+  "totalTime": "PT1H20M",
+  "totalLabel": "1 hr 20 min",
+  "timeSummary": "Prep takes 20 minutes and cooking takes about 1 hour.",
+  "tags": [
+    "World dishes"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "mushrooms",
+    "stew",
+    "red wine"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "4 tbsp olive oil"
+    },
+    {
+      "amount": "",
+      "item": "2 1/2 lb cremini mushrooms, halved"
+    },
+    {
+      "amount": "",
+      "item": "2 cups pearl onions, peeled"
+    },
+    {
+      "amount": "",
+      "item": "1 large onion, diced"
+    },
+    {
+      "amount": "",
+      "item": "2 large carrots, cut into coins"
+    },
+    {
+      "amount": "",
+      "item": "4 cloves garlic, minced"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp tomato paste"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp all-purpose flour"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 cups vegan dry red wine"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 cups vegetable broth"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 tbsp soy sauce or tamari"
+    },
+    {
+      "amount": "",
+      "item": "4 sprigs fresh thyme"
+    },
+    {
+      "amount": "",
+      "item": "2 bay leaves"
+    },
+    {
+      "amount": "",
+      "item": "Salt and black pepper, to taste"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp chopped fresh parsley"
+    }
+  ],
+  "steps": [
+    "Sear the mushrooms: heat 1 tbsp olive oil in a large Dutch oven over medium-high heat. Brown the mushrooms in batches (about a third at a time) for 6 to 8 minutes, stirring only occasionally, until their liquid evaporates and they are well browned. Season with a pinch of salt and set aside, adding a little oil for each batch.",
+    "Sauté the vegetables: add a splash of oil and the pearl onions and cook 4 to 5 minutes until golden in spots. Lower the heat to medium, add the remaining oil, the diced onion, carrots and a pinch of salt, and cook 6 to 8 minutes until the onion is soft and golden. Add the garlic and cook 1 minute.",
+    "Build the sauce: stir in the tomato paste and cook 1 to 2 minutes until it darkens. Sprinkle in the flour and stir 1 minute. Pour in the wine, scraping up the browned bits, and simmer about 5 minutes until reduced by about half. Add the broth and soy sauce.",
+    "Simmer: add the thyme and bay leaves and return the mushrooms with their juices. Partly cover and simmer gently for 20 to 25 minutes, stirring occasionally, until the carrots are tender and the sauce is thick and glossy. Uncover for the last 5 to 10 minutes if it needs thickening, or add a splash of broth if it gets too thick.",
+    "Serve: remove the bay leaves and thyme stems, season with salt and plenty of black pepper, and sprinkle with parsley."
+  ],
+  "notes": [],
+  "video": {
+    "id": "6BDgpSGLECQ",
+    "title": "Vegan Mushroom Bourguignon | One-Pot Red Wine Stew",
+    "url": "https://www.youtube.com/watch?v=6BDgpSGLECQ",
+    "uploadDate": "2026-12-17",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Vegan mushroom bourguignon is a hearty French-style stew: seared cremini mushrooms, carrots and pearl onions simmered in red wine and vegetable broth with thyme and bay leaves, all in one Dutch oven. Prep takes 20 minutes, cooking about an hour, and it serves 4. Great over mashed"
+  },
+  "image": "/images/6BDgpSGLECQ.jpg",
+  "imageAlt": "Video thumbnail of vegan mushroom bourguignon.",
+  "cuisine": "French",
+  "prepTime": "PT20M",
+  "prepLabel": "20 min",
+  "cookTime": "PT1H",
+  "cookLabel": "1 hr"
+}

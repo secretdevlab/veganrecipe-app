@@ -1,0 +1,36 @@
+{
+  "slug": "ten-vegan-smoothies",
+  "title": "10 Vegan Smoothie Recipes",
+  "description": "Ten vegan smoothies from one video, each blended in about 5 minutes, with no dairy and no honey.",
+  "datePublished": "2026-12-13",
+  "image": "/images/7gEz6_zvEGA.jpg",
+  "imageAlt": "Video thumbnail for 10 vegan smoothie recipes.",
+  "video": {
+    "id": "7gEz6_zvEGA",
+    "title": "10 Delicious Vegan Smoothie Recipes",
+    "url": "https://www.youtube.com/watch?v=7gEz6_zvEGA",
+    "uploadDate": "2026-12-13",
+    "duration": "PT9M32S",
+    "type": "long",
+    "description": "Ten vegan smoothies, each blended in about 5 minutes, with no dairy and no honey."
+  },
+  "recipes": [
+    "strawberry-banana-smoothie",
+    "green-apple-spinach-smoothie",
+    "mocha-banana-smoothie",
+    "mango-lassi-smoothie",
+    "mixed-berry-chia-smoothie",
+    "pumpkin-pie-smoothie",
+    "dragon-fruit-smoothie",
+    "tahini-date-smoothie",
+    "chocolate-cherry-smoothie",
+    "watermelon-mint-smoothie"
+  ],
+  "proteinNote": "This video does not publish a combined protein total.",
+  "generalNote": "The written recipes on this page follow the ingredient lists and steps in the video.",
+  "generalNoteUrl": "https://www.youtube.com/watch?v=7gEz6_zvEGA",
+  "generalNoteLinkLabel": "Watch the full video on YouTube",
+  "photoCredits": [
+    "Video thumbnail."
+  ]
+}

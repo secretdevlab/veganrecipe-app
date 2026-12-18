@@ -1,0 +1,95 @@
+{
+  "slug": "vegan-pad-see-ew",
+  "title": "Vegan Pad See Ew",
+  "description": "Glossy, wide rice noodles stir-fried with regular broccoli florets, golden extra-firm tofu and garlic in a dark soy sauce, with edges left to char in the wok. This vegan version of the Thai noodle dish uses vegan mushroom oyster sauce instead of oyster sauce, and leaves out the egg and fish sauce. Prep takes 15 minutes, cooking takes 25, and it serves 4.",
+  "datePublished": "2026-12-18",
+  "yield": "Serves 4",
+  "yieldLabel": "Serves 4",
+  "yieldCount": 4,
+  "totalTime": "PT40M",
+  "totalLabel": "40 min",
+  "timeSummary": "Prep takes 15 minutes and cooking takes 25 minutes.",
+  "tags": [
+    "World dishes",
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "noodles",
+    "tofu",
+    "pad see ew"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "8 ounces wide rice noodles"
+    },
+    {
+      "amount": "",
+      "item": "2 tablespoons vegan mushroom oyster sauce"
+    },
+    {
+      "amount": "",
+      "item": "2 tablespoons light soy sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tablespoon dark soy sauce"
+    },
+    {
+      "amount": "",
+      "item": "2 teaspoons organic brown sugar"
+    },
+    {
+      "amount": "",
+      "item": "2 teaspoons rice vinegar"
+    },
+    {
+      "amount": "",
+      "item": "Pinch white pepper"
+    },
+    {
+      "amount": "",
+      "item": "2 1/2 tablespoons peanut oil, divided"
+    },
+    {
+      "amount": "",
+      "item": "8 ounces extra-firm tofu, diced into 1/2-inch cubes"
+    },
+    {
+      "amount": "",
+      "item": "2 cups broccoli florets"
+    },
+    {
+      "amount": "",
+      "item": "3 garlic cloves, minced"
+    }
+  ],
+  "steps": [
+    "Cook the wide rice noodles according to the package directions until al dente, then drain and rinse them with cold water.",
+    "Stir the vegan mushroom oyster sauce, light soy sauce, dark soy sauce, brown sugar, rice vinegar and white pepper together in a small bowl.",
+    "Heat half a tablespoon of the peanut oil in a wok over medium heat, then cook the tofu cubes for about 10 minutes, flipping once or twice, until golden brown, and set them aside.",
+    "Add the remaining oil, raise the heat to high, and stir-fry the broccoli florets and garlic for about 3 to 4 minutes, until the broccoli is crisp-tender.",
+    "Add the noodles, pour the sauce over them and stir-fry for 1 to 2 minutes, pausing and letting everything sit for a few seconds now and then so the noodles char and caramelize, then return the tofu for a few seconds and serve right away."
+  ],
+  "notes": [
+    "For the charred edges, pause during the noodle stir-fry and let the noodles sit undisturbed for a few seconds so they char and caramelize on the bottom of the wok."
+  ],
+  "video": {
+    "id": "D4FQvW1MbQo",
+    "title": "Vegan Pad See Ew | Thai Stir-Fried Wide Rice Noodles with Tofu",
+    "url": "https://www.youtube.com/watch?v=D4FQvW1MbQo",
+    "uploadDate": "2026-12-18",
+    "duration": "PT1M",
+    "type": "short",
+    "description": "Glossy, wide rice noodles stir-fried with regular broccoli florets, golden extra-firm tofu and garlic in a dark soy sauce, with edges left to char in the wok. This vegan version of the Thai noodle dish uses vegan mushroom oyster sauce instead of oyster sauce, and leaves out the e"
+  },
+  "image": "/images/D4FQvW1MbQo.jpg",
+  "imageAlt": "Video thumbnail of vegan pad see ew.",
+  "cuisine": "Thai",
+  "prepTime": "PT15M",
+  "prepLabel": "15 min",
+  "cookTime": "PT25M",
+  "cookLabel": "25 min"
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "gingerbread-cookies",
+  "title": "Gingerbread Cookies",
+  "description": "Gingerbread Cookies from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "30 servings",
+  "yieldLabel": "30 servings",
+  "yieldCount": 30,
+  "totalTime": "PT40M",
+  "totalLabel": "40 min",
+  "timeSummary": "About 40 min, including any chill time listed in the video.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "gingerbread"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 tbsp ground flax + 2.5 tbsp water"
+    },
+    {
+      "amount": "",
+      "item": "3 1/4 c flour"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp cinnamon"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp ginger"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp nutmeg"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp cloves"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp baking soda"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c vegan butter"
+    },
+    {
+      "amount": "",
+      "item": "1/2 c brown sugar"
+    },
+    {
+      "amount": "",
+      "item": "2/3 c molasses"
+    },
+    {
+      "amount": "",
+      "item": "2 1/2 tsp vanilla (div)"
+    },
+    {
+      "amount": "",
+      "item": "3 c powdered sugar"
+    },
+    {
+      "amount": "",
+      "item": "3-4 tbsp plant milk"
+    }
+  ],
+  "steps": [
+    "Make flax egg.",
+    "Whisk dry.",
+    "Beat butter & brown sugar 2-3m; add flax egg, molasses, 2 tsp vanilla.",
+    "Mix in dry, chill 2 discs 1h+.",
+    "Roll 1/8 in, cut, bake 350°F (180°C) 8-10m.",
+    "Cool; ice with whisked powdered sugar, milk, 1/2 tsp vanilla."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing gingerbread cookies.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 4
+}

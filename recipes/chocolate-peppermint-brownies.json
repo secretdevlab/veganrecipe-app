@@ -1,0 +1,86 @@
+{
+  "slug": "chocolate-peppermint-brownies",
+  "title": "Chocolate Peppermint Brownies",
+  "description": "Chocolate Peppermint Brownies from the vegan Christmas desserts video.",
+  "datePublished": "2026-12-18",
+  "yield": "16 servings",
+  "yieldLabel": "16 servings",
+  "yieldCount": 16,
+  "totalTime": "PT1H30M",
+  "totalLabel": "1 hr 30 min",
+  "timeSummary": "About 1 hr 30 min, including any chill time listed in the video.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "christmas",
+    "chocolate"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1/2 c vegan butter"
+    },
+    {
+      "amount": "",
+      "item": "1 c full-fat coconut milk (div)"
+    },
+    {
+      "amount": "",
+      "item": "2 1/2 c dark chocolate chips (div)"
+    },
+    {
+      "amount": "",
+      "item": "1 c sugar"
+    },
+    {
+      "amount": "",
+      "item": "2 tsp vanilla"
+    },
+    {
+      "amount": "",
+      "item": "1 1/2 tsp peppermint extract (div)"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c + 2 tbsp flour"
+    },
+    {
+      "amount": "",
+      "item": "3/4 c cocoa"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp salt"
+    },
+    {
+      "amount": "",
+      "item": "1/2 c crushed candy canes"
+    }
+  ],
+  "steps": [
+    "350°F (180°C), line 8x8 pan.",
+    "Whisk flour, cocoa, salt.",
+    "Microwave butter, 1/2 c coconut milk, 1/2 c chips 1m; whisk in sugar, vanilla, 1 tsp peppermint.",
+    "Stir in dry, fold in 1/2 c chips.",
+    "Bake 25-30m; cool.",
+    "Microwave 1 1/2 c chips + 1/2 c coconut milk 1m, add 1/2 tsp peppermint, pour over brownies, top with candy canes.",
+    "Chill 20-30m; cut 16."
+  ],
+  "notes": [],
+  "video": {
+    "id": "qNsNI92jBio",
+    "title": "7 Vegan Christmas Desserts Everyone Will Love",
+    "url": "https://www.youtube.com/watch?v=qNsNI92jBio",
+    "uploadDate": "2026-12-18",
+    "duration": "PT10M55S",
+    "type": "long",
+    "description": "Seven vegan Christmas desserts, from gingerbread tiramisu cups to a chocolate yule log and a cinnamon roll tree."
+  },
+  "image": "/images/qNsNI92jBio.jpg",
+  "imageAlt": "Video thumbnail for the vegan Christmas desserts video, showing chocolate peppermint brownies.",
+  "collection": "vegan-christmas-desserts",
+  "seriesOrder": 3
+}

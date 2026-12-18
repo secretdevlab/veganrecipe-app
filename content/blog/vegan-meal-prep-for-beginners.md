@@ -18,7 +18,6 @@ recipes:
   - mujaddara
   - chana-masala
   - red-lentil-soup
-  - crispy-roasted-chickpeas
 tools:
   - name: Lodge 6-quart enameled Dutch oven
     url: https://link.amazon/B056Oaand

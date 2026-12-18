@@ -13,8 +13,6 @@ heroAlt: Bowls of iron-rich plant foods on a wooden table, cooked lentils, chick
 recipes:
   - red-lentil-soup
   - mujaddara
-  - turmeric-tofu-breakfast-skillet
-  - banana-blueberry-oatmeal
   - chana-masala
 tools:
   - name: Lodge 6-quart enameled Dutch oven
