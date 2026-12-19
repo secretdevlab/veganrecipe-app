@@ -12,7 +12,7 @@ hero: /blog/images/vegan-christmas-dinner-ideas.jpg
 heroAlt: Golden pan-fried potato cubes tossed with garlic and chopped cilantro in a small cast iron skillet, with warm bread and pomegranate seeds on a wooden board.
 youtube:
   - Od0x7UUONP8
-  - KmUXzu69UYM
+  - EpAXy8QHU7Y
   - Y3VdOcH5L80
   - veI1vwUYIeM
 recipes:

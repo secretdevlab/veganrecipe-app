@@ -12,7 +12,7 @@ tags:
 hero: /blog/images/how-to-cook-tempeh.jpg
 heroAlt: Golden strips of seasoned tempeh browning in a dark nonstick skillet, flecked with red pepper and glistening with a little oil.
 youtube:
-  - KmUXzu69UYM
+  - EpAXy8QHU7Y
 recipes:
   - peanut-tofu-bowl
 tools:
