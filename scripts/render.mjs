@@ -28,7 +28,7 @@ function absoluteImage(site, imagePath) {
 }
 
 function logoHtml() {
-  return `<picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="102" height="72" alt="Just Vegan Recipes"></picture>`;
+  return `<picture><source type="image/webp" srcset="/logo.webp 1x, /logo-2x.webp 2x"><img class="brand-logo" src="/logo.png" srcset="/logo.png 1x, /logo-2x.png 2x" width="406" height="297" alt="Just Vegan Recipes"></picture>`;
 }
 
 function pageTitle(escapedText) {
