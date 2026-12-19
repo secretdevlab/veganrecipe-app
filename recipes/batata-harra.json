@@ -1,0 +1,83 @@
+{
+  "slug": "batata-harra",
+  "title": "Batata Harra",
+  "description": "Crispy, garlicky Batata Harra (Lebanese spicy potatoes) made in one skillet on the stovetop in about 30 minutes. Prep takes 10 minutes, cooking takes 20 minutes, and it serves 4.",
+  "datePublished": "2026-12-18",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 20 minutes.",
+  "tags": [
+    "World dishes",
+    "Appetizers & snacks"
+  ],
+  "cuisine": "Lebanese",
+  "category": "Side dish",
+  "keywords": [
+    "vegan",
+    "potatoes",
+    "batata harra",
+    "cilantro"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 lb Yukon Gold potatoes, cut into 3/4-inch (2 cm) cubes"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp olive oil, divided"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp kosher salt"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp black pepper"
+    },
+    {
+      "amount": "",
+      "item": "4 cloves garlic, minced"
+    },
+    {
+      "amount": "",
+      "item": "1 tsp red chili flakes"
+    },
+    {
+      "amount": "",
+      "item": "1 cup fresh cilantro, chopped"
+    },
+    {
+      "amount": "",
+      "item": "1 lemon, juiced (about 3 tbsp), plus extra lemon wedges for serving"
+    }
+  ],
+  "steps": [
+    "Cut 2 lb Yukon Gold potatoes into 3/4-inch (2 cm) cubes. Pat them dry.",
+    "Heat 2 tbsp olive oil in a large skillet over medium-high heat. Add the potatoes, salt, and pepper and pan-fry for about 20 minutes, turning often, until golden brown on the outside and fork-tender.",
+    "Turn the heat to low. Push the potatoes to the side, add 1 tbsp olive oil, the 4 minced garlic cloves, and 1 tsp red chili flakes, and cook for about 1 minute, until the garlic is fragrant but not browned.",
+    "Add 1 cup chopped cilantro and toss everything together for about 1 minute.",
+    "Turn off the heat and squeeze the juice of 1 lemon over the potatoes. Serve warm with extra lemon wedges on the side."
+  ],
+  "notes": [
+    "Patting the Yukon Gold cubes dry keeps them golden and crisp. Adding the garlic on low heat at the very end keeps it pale and fragrant instead of bitter."
+  ],
+  "video": {
+    "id": "VTmcgrVXXhw",
+    "title": "Crispy Batata Harra (Lebanese Spicy Potatoes in 30 Minutes)",
+    "url": "https://www.youtube.com/watch?v=VTmcgrVXXhw",
+    "uploadDate": "2026-12-18",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Crispy, garlicky Batata Harra (Lebanese spicy potatoes) made in one skillet on the stovetop in about 30 minutes. Prep takes 10 minutes, cooking takes 20 minutes, and it serves 4."
+  },
+  "image": "/images/VTmcgrVXXhw.jpg",
+  "imageAlt": "Video thumbnail of crispy batata harra spicy potatoes."
+}

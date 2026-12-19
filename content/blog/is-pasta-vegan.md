@@ -11,9 +11,10 @@ tags:
 hero: /blog/images/is-pasta-vegan.jpg
 heroAlt: Dried spaghetti, penne, rotini, and elbow pasta spilling from paper bags and a glass jar beside a bowl of garlic sesame noodles topped with green onions and sesame seeds.
 youtube:
-  - vq3gxCTePxQ
+  - iNDGcthittk
   - vz7bqBNqJ6o
 recipes:
+  - garlic-sesame-noodles
   - vegan-pesto-pasta
 tools:
   - name: OXO 5-quart stainless colander

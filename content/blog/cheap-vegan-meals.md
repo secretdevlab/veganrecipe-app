@@ -11,10 +11,11 @@ tags:
 hero: /blog/images/cheap-vegan-meals.jpg
 heroAlt: Budget vegan cooking on a kitchen counter, a skillet of lentils and bulgur topped with browned onions, a pot of red lentil soup, bags of dried lentils and rice, cans, onions, and carrots.
 youtube:
-  - LxHmRRO-Tlg
+  - -gr7hyVVnts
   - 2s23_wuJlMc
 recipes:
   - mujaddara
+  - garlic-sesame-noodles
   - red-lentil-soup
   - chana-masala
 tools:
