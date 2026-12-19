@@ -1,0 +1,88 @@
+{
+  "slug": "garlic-sesame-noodles",
+  "title": "Garlic Sesame Noodles",
+  "description": "Glossy, savory garlic sesame noodles in about 15 minutes using plain egg-free spaghetti and a one-bowl sauce. Prep takes 5 minutes, cooking takes 10 minutes, and it makes 2 big bowls or 3 smaller ones.",
+  "datePublished": "2026-12-18",
+  "yield": "2 big bowls (or 3 smaller)",
+  "yieldLabel": "2 big bowls",
+  "yieldCount": 2,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 10 minutes.",
+  "tags": [
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "noodles",
+    "sesame",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "8 oz egg-free spaghetti"
+    },
+    {
+      "amount": "",
+      "item": "4 cloves garlic, minced"
+    },
+    {
+      "amount": "",
+      "item": "3 green onions, sliced"
+    },
+    {
+      "amount": "",
+      "item": "3 tbsp soy sauce"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp rice vinegar"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp brown sugar"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp red pepper flakes"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp sesame seeds"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp toasted sesame oil"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp neutral oil"
+    }
+  ],
+  "steps": [
+    "Boil the spaghetti in salted water about 9 minutes until al dente, then drain.",
+    "Whisk the soy sauce, rice vinegar, brown sugar, and toasted sesame oil in a small bowl.",
+    "In the empty pot or a skillet, sizzle the garlic, green onion whites, and red pepper flakes in neutral oil over medium heat for 1 minute.",
+    "Add the noodles and sauce, toss 30 seconds to coat, and top with green onion tops and sesame seeds."
+  ],
+  "notes": [
+    "Use plain dried spaghetti and check the label for egg. For strict vegan sugar, choose organic or bone-char-free brown sugar."
+  ],
+  "video": {
+    "id": "iNDGcthittk",
+    "title": "15-Minute Glossy Garlic Sesame Noodles (One-Bowl Sauce)",
+    "url": "https://www.youtube.com/watch?v=iNDGcthittk",
+    "uploadDate": "2026-12-18",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Glossy, savory garlic sesame noodles in about 15 minutes using plain egg-free spaghetti and a one-bowl sauce. Prep takes 5 minutes, cooking takes 10 minutes, and it makes 2 big bowls or 3 smaller ones."
+  },
+  "image": "/images/iNDGcthittk.jpg",
+  "imageAlt": "Video thumbnail of garlic sesame noodles with green onions and sesame seeds."
+}

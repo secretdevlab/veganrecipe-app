@@ -124,7 +124,7 @@ export const mustInclude = {
     "pockmarked",
     "contains wheat",
     "about 30 minutes",
-    "LxHmRRO-Tlg",
+    "-gr7hyVVnts",
   ],
   "vegan-pesto-pasta": [
     "12 oz (340 g)",
@@ -201,6 +201,28 @@ export const mustInclude = {
   "vegan-pad-see-ew": [
     "8 ounces wide rice noodles",
     "D4FQvW1MbQo",
+  ],
+  "batata-harra": [
+    "2 lb Yukon Gold potatoes, cut into 3/4-inch (2 cm) cubes",
+    "VTmcgrVXXhw",
+  ],
+  "sticky-maple-tempeh": [
+    "1 block (8 oz / 227 g) plain soy tempeh, cut into 1-inch cubes",
+    "375°F (190°C)",
+    "EpAXy8QHU7Y",
+  ],
+  "garlic-sesame-noodles": [
+    "8 oz egg-free spaghetti",
+    "iNDGcthittk",
+  ],
+  "coconut-rice-pudding": [
+    "2 cups light coconut milk",
+    "S1yyblK7JYc",
+  ],
+  "vegan-puff-pastry-christmas-tree": [
+    "2 sheets vegan puff pastry, thawed",
+    "400°F (200°C)",
+    "UgHR0HaJRoU",
   ],
   "korean-bbq-tofu": [
     "16 oz extra-firm tofu, drained and pressed",
