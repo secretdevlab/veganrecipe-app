@@ -409,6 +409,7 @@ h2.pill-head, h3.pill-head { margin: 0; }
   background: #f3f4f6;
 }
 .photo { display: block; aspect-ratio: 1 / 0.92; position: relative; }
+.photo.is-thumb { aspect-ratio: 16 / 9; }
 .photo img, .vthumb img, .tile img, .ph img {
   width: 100%;
   height: 100%;

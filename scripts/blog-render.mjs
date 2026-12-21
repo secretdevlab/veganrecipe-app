@@ -132,9 +132,14 @@ export function renderBlogIndex(site, { posts, page, pages, heading, lede, path,
   });
 }
 
-function youtubeBlock(id, recipes) {
-  const match = recipes.find((recipe) => recipe.video.id === id);
-  const title = match ? match.video.title : "Just Vegan Recipes on YouTube";
+function youtubeBlock(id, recipes, videos = [], unavailable = []) {
+  if (unavailable.includes(id)) {
+    return `<div class="video-block no-print">
+    <p class="video-caption">This video is no longer available on YouTube.</p>
+  </div>`;
+  }
+  const match = recipes.find((recipe) => recipe.video.id === id) || videos.find((video) => video.id === id);
+  const title = match ? (match.video?.title || match.title) : "Just Vegan Recipes on YouTube";
   return `<div class="video-block no-print">
     <div class="video-frame">
       <iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(id)}" title="${escapeHtml(`YouTube video: ${title}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -216,7 +221,7 @@ function recipeJsonLd(site, post, recipe) {
   };
 }
 
-export function renderPost(site, post, recipes, related) {
+export function renderPost(site, post, recipes, related, videos = [], unavailable = []) {
   const path = `/blog/${post.slug}/`;
   const url = pageUrl(site, path);
   const crumbItems = [
@@ -261,7 +266,7 @@ export function renderPost(site, post, recipes, related) {
       <figure class="hero-photo">
         <img src="${escapeHtml(post.hero)}" width="1280" height="720" alt="${escapeHtml(post.heroAlt)}" fetchpriority="high">
       </figure>
-      ${post.youtube.map((id) => youtubeBlock(id, recipes)).join("")}
+      ${post.youtube.map((id) => youtubeBlock(id, recipes, videos, unavailable)).join("")}
       <div class="post-body">${post.html}</div>
       ${linked.length ? `<section class="related-recipes"><h2>Recipes from the channel</h2><div class="recipe-link-list">${linked.map(linkedRecipeCard).join("")}</div></section>` : ""}
       ${post.recipe ? embeddedRecipeHtml(post.recipe) : ""}
