@@ -64,10 +64,15 @@ for (const category of categories) {
   );
 }
 const blogTags = [...new Set(posts.flatMap((post) => post.tags))];
+const blogTagGroups = new Map();
 for (const tag of blogTags) {
+  const slug = blogTag(tag);
+  if (!blogTagGroups.has(slug)) blogTagGroups.set(slug, tag);
+}
+for (const [slug, tag] of blogTagGroups) {
   writeBlogList(
-    `/blog/tag/${blogTag(tag)}/`,
-    posts.filter((post) => post.tags.includes(tag)),
+    `/blog/tag/${slug}/`,
+    posts.filter((post) => post.tags.some((item) => blogTag(item) === slug)),
     tag,
     `Articles tagged ${tag}.`,
     null,
@@ -109,9 +114,9 @@ for (const category of categories) {
   const members = posts.filter((post) => post.category === category);
   urls.push({ path: `/blog/category/${blogTag(category)}/`, lastmod: members[0]?.date || latest });
 }
-for (const tag of blogTags) {
-  const members = posts.filter((post) => post.tags.includes(tag));
-  urls.push({ path: `/blog/tag/${blogTag(tag)}/`, lastmod: members[0]?.date || latest });
+for (const [slug] of blogTagGroups) {
+  const members = posts.filter((post) => post.tags.some((item) => blogTag(item) === slug));
+  urls.push({ path: `/blog/tag/${slug}/`, lastmod: members[0]?.date || latest });
 }
 for (const recipe of recipes) urls.push({ path: `/recipes/${recipe.slug}/`, lastmod: recipe.datePublished });
 for (const collection of collections) {
