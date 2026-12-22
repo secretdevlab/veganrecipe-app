@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/easy-vegan-dinner-recipes.jpg
 heroAlt: Three vegan dinners on a wooden table, a chickpea curry with cilantro, spaghetti in green basil pesto, and a rice bowl with golden tofu, broccoli, and peanut sauce.
 youtube:
-  - 2s23_wuJlMc
+  - MwxmAEAeliE
   - Mk5SHoSgYQo
   - vz7bqBNqJ6o
 recipes:

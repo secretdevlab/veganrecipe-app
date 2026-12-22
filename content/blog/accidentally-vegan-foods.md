@@ -12,7 +12,7 @@ hero: /blog/images/accidentally-vegan-foods.jpg
 heroAlt: A spread of everyday vegan snacks on a wooden table, guacamole, tomato salsa, tortilla chips, hummus, pretzels, dark chocolate squares, peanut butter, and popcorn.
 youtube:
   - vBZnLE44egY
-  - LwudvBP4wqo
+  - WgFHBn78pXk
   - ci7d3YXPUF4
 recipes:
   - tomato-basil-bruschetta

@@ -11,8 +11,8 @@ tags:
 hero: /blog/images/how-to-cook-chickpeas.jpg
 heroAlt: A colander of rinsed chickpeas by the sink, a bowl of dried chickpeas soaking in water, a sheet pan of crispy roasted chickpeas, and a bowl of hummus topped with olive oil and paprika.
 youtube:
-  - LwudvBP4wqo
-  - 2s23_wuJlMc
+  - WgFHBn78pXk
+  - MwxmAEAeliE
   - o8axqyh97H8
 recipes:
   - chana-masala
