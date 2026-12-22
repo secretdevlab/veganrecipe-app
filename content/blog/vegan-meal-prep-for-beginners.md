@@ -11,9 +11,9 @@ tags:
 hero: /blog/images/vegan-meal-prep-for-beginners.jpg
 heroAlt: Glass meal prep containers on a counter filled with black bean soup with corn, chickpea curry with rice, red lentil soup, and lentils and bulgur topped with browned onions, with a pot of soup behind them.
 youtube:
-  - ebYGXsV4NWg
+  - YRoCF9NZLWM
   - -gr7hyVVnts
-  - 2s23_wuJlMc
+  - MwxmAEAeliE
 recipes:
   - mujaddara
   - chana-masala

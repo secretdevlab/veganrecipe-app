@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/how-to-cook-lentils.jpg
 heroAlt: A white bowl of cooked brown lentils over mixed salad greens with sweet corn and sliced radicchio, set on a white plate.
 youtube:
-  - Od0x7UUONP8
+  - KUvbavg2YaA
   - -gr7hyVVnts
 recipes:
   - red-lentil-soup

@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/how-to-use-tahini.jpg
 heroAlt: Close-up of golden roasted cauliflower florets on a bed of smooth hummus, drizzled with creamy lemon tahini sauce.
 youtube:
-  - LwudvBP4wqo
+  - WgFHBn78pXk
   - ew7AGXQ-xug
 recipes:
   - mujaddara

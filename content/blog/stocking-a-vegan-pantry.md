@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/vegan-pantry.png
 heroAlt: Illustrated jars, grains, and produce on two pantry shelves.
 youtube:
-  - 2s23_wuJlMc
+  - MwxmAEAeliE
 recipes:
   - chana-masala
   - red-lentil-soup
