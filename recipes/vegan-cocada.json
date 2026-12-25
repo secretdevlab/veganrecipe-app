@@ -1,0 +1,48 @@
+{
+  "slug": "vegan-cocada",
+  "title": "Vegan Cocada",
+  "description": "Chewy vegan cocada cooked in one saucepan. Shredded coconut simmers with coconut milk and coconut sugar, then is scooped into 12 mounds and left to firm up. Prep takes 10 minutes and cooking takes 20 minutes, plus about 30 minutes cooling.",
+  "datePublished": "2026-12-23",
+  "yield": "12 cocadas",
+  "yieldLabel": "12 cocadas",
+  "yieldCount": 12,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 20 minutes, plus about 30 minutes cooling at room temperature until firm.",
+  "tags": ["Sweets", "World dishes"],
+  "category": "Dessert",
+  "keywords": ["vegan", "cocada", "coconut candy", "coconut"],
+  "ingredients": [
+    { "amount": "3 cups", "item": "unsweetened shredded coconut" },
+    { "amount": "1 cup", "item": "coconut milk" },
+    { "amount": "1 cup", "item": "coconut sugar" },
+    { "amount": "1 tsp", "item": "vanilla extract" },
+    { "amount": "1/4 tsp", "item": "salt" }
+  ],
+  "steps": [
+    "Line a baking sheet with parchment paper and set it aside.",
+    "In a medium saucepan over medium heat, combine 1 cup coconut milk and 1 cup coconut sugar, stir frequently until the sugar dissolves completely, and bring to a gentle boil.",
+    "Reduce the heat to low, add 3 cups unsweetened shredded coconut, 1 tsp vanilla extract, and 1/4 tsp salt, mix well, and cook, stirring constantly, for 10 to 15 minutes until the mixture thickens and starts to leave the sides of the saucepan, then remove from the heat.",
+    "Using a spoon, scoop small amounts of the mixture onto the prepared baking sheet, shape each into a round mound, keep about an inch of space between each cocada, and let them cool completely at room temperature for about 30 minutes, or until firm to the touch."
+  ],
+  "notes": [
+    "Keep stirring constantly while the coconut thickens, until the mixture starts to leave the sides of the saucepan.",
+    "Serve once cooled and firm. Store in an airtight container for up to a week."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "hM8HGGtPVxs",
+    "title": "Chewy Vegan Cocada: The Coconut Candy Cooked in One Saucepan",
+    "url": "https://www.youtube.com/watch?v=hM8HGGtPVxs",
+    "uploadDate": "2026-12-23",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "Chewy vegan cocada cooked in one saucepan. Shredded coconut simmers with coconut milk and coconut sugar, then is scooped into 12 mounds and left to firm up. Prep takes 10 minutes and cooking takes 20 minutes, plus about 30 minutes cooling."
+  },
+  "image": "/images/hM8HGGtPVxs.jpg",
+  "imageAlt": "Round mounds of chewy shredded coconut cocada cooling on parchment paper."
+}

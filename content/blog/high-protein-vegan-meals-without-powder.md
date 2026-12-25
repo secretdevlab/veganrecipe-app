@@ -11,7 +11,7 @@ tags:
 hero: /blog/images/high-protein-vegan-meals-without-powder.jpg
 heroAlt: A rice bowl with golden tofu cubes, broccoli, and peanut sauce next to a small bowl of garlicky edamame and a chocolate peanut smoothie.
 youtube:
-  - Mk5SHoSgYQo
+  - PpX-Q6_mBFM
   - 8i5qFtJ3_nU
 recipes:
   - peanut-tofu-bowl
