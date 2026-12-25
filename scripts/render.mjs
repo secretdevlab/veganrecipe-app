@@ -276,7 +276,12 @@ function tagPills(tags) {
     .join("")}</ul>`;
 }
 
-function videoFrame(video) {
+function videoFrame(video, unavailable = false) {
+  if (unavailable) {
+    return `<div class="video-block no-print">
+    <p class="video-caption">This video is no longer available on YouTube.</p>
+  </div>`;
+  }
   const short = video.type === "short" ? " is-short" : "";
   const src = `https://www.youtube-nocookie.com/embed/${video.id}`;
   return `<div class="video-block no-print">
@@ -285,6 +290,10 @@ function videoFrame(video) {
     </div>
     <p class="video-caption">${externalLink(video.url, `Watch “${video.title}” on YouTube`)}</p>
   </div>`;
+}
+
+function isUnavailable(unavailable, id) {
+  return Array.isArray(unavailable) ? unavailable.includes(id) : Boolean(unavailable?.has?.(id));
 }
 
 function ingredientList(ingredients) {
@@ -312,7 +321,7 @@ function ingredientList(ingredients) {
     .join("");
 }
 
-function recipeJsonLd(site, recipe, crumbItems) {
+function recipeJsonLd(site, recipe, crumbItems, unavailable = []) {
   const url = pageUrl(site, `/recipes/${recipe.slug}/`);
   const imageUrl = absoluteImage(site, recipe.image);
   const node = {
@@ -369,6 +378,7 @@ function recipeJsonLd(site, recipe, crumbItems) {
       proteinContent: recipe.nutrition.proteinContent,
     };
   }
+  if (isUnavailable(unavailable, recipe.video.id)) delete node.video;
   return {
     "@context": "https://schema.org",
     "@graph": [node, breadcrumbLd(site, crumbItems)],
@@ -398,7 +408,7 @@ function arcs() {
   return `<div class="arc a1" aria-hidden="true"></div><div class="arc a2" aria-hidden="true"></div>`;
 }
 
-export function renderRecipe(site, recipe, collection) {
+export function renderRecipe(site, recipe, collection, unavailable = []) {
   const crumbItems = [
     { label: "Home", href: "/" },
     ...(collection
@@ -460,7 +470,7 @@ export function renderRecipe(site, recipe, collection) {
         <p class="yield-line">Yield: ${escapeHtml(recipe.yield)}</p>
         ${ingredientList(recipe.ingredients)}
       </div>
-      <div class="vid">${videoFrame(recipe.video)}</div>
+      <div class="vid">${videoFrame(recipe.video, isUnavailable(unavailable, recipe.video.id))}</div>
     </section>
     <section class="dirs" id="steps" aria-labelledby="steps-heading">
       <div class="wrap">
@@ -483,7 +493,7 @@ export function renderRecipe(site, recipe, collection) {
     image: recipe.image,
     imageAlt: recipe.imageAlt,
     ogType: "article",
-    jsonLd: recipeJsonLd(site, recipe, crumbItems),
+    jsonLd: recipeJsonLd(site, recipe, crumbItems, unavailable),
     main,
     current: "recipes",
   });
@@ -521,7 +531,7 @@ function watchLabelFor(video) {
   return video.type === "short" ? "Watch the Short" : "Watch the video";
 }
 
-export function renderHome(site, recipes, collections, articlesHtml = "") {
+export function renderHome(site, recipes, collections, articlesHtml = "", videos = [], unavailable = []) {
   const feature = recipes[0];
   const jsonLd = {
     "@context": "https://schema.org",
@@ -575,27 +585,59 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
       </div></div>
     </section>`
     : "";
-  const shorts = recipes.filter((recipe) => recipe.video.type === "short");
+  const catalog = videos.filter((video) => !isUnavailable(unavailable, video.id));
+  const recipeForVideo = (id) => recipes.find((recipe) => recipe.video.id === id && !recipe.collection);
+  const collectionForVideo = (id) => collections.find((collection) => collection.video.id === id);
+  const shorts = catalog.length
+    ? catalog.filter((video) => video.type === "short")
+    : recipes.filter((recipe) => recipe.video.type === "short").map((recipe) => recipe.video);
   const shortsHtml = shorts.length
     ? `<div class="watch-label"><span class="pill-head yellow sm">Shorts</span><span class="bar" aria-hidden="true"></span></div>
       <div class="shorts">${shorts
-        .map((recipe) => `<a class="short" href="/recipes/${escapeHtml(recipe.slug)}/"><span class="v"><img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="" loading="lazy"></span><span class="sr-only">${escapeHtml(recipe.title)}</span></a>`)
+        .map((video) => {
+          const recipe = recipes.find((item) => item.video.id === video.id);
+          const href = recipe ? `/recipes/${recipe.slug}/` : `/videos/${video.id}/`;
+          const image = recipe?.image || `/images/${video.id}.jpg`;
+          const width = recipe?.imageWidth || site.imageWidth;
+          const height = recipe?.imageHeight || site.imageHeight;
+          const title = recipe?.title || video.title;
+          return `<a class="short" href="${escapeHtml(href)}"><span class="v"><img src="${escapeHtml(image)}" width="${width}" height="${height}" alt="" loading="lazy"></span><span class="sr-only">${escapeHtml(title)}</span></a>`;
+        })
         .join("")}</div>`
     : "";
-  const watch = collections
-    .map((collection) => `<div class="watch-feature">
-        <a class="vthumb" href="/collections/${escapeHtml(collection.slug)}/">
-          <img src="${escapeHtml(collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}">
+  const longVideos = catalog.length
+    ? catalog.filter((video) => video.type === "long")
+    : collections.map((collection) => collection.video);
+  const watch = longVideos
+    .map((video) => {
+      const collection = collectionForVideo(video.id);
+      const recipe = recipeForVideo(video.id);
+      const href = collection
+        ? `/collections/${collection.slug}/`
+        : recipe
+          ? `/recipes/${recipe.slug}/`
+          : `/videos/${video.id}/`;
+      const image = collection?.image || recipe?.image || `/images/${video.id}.jpg`;
+      const imageAlt = collection?.imageAlt || recipe?.imageAlt || `Thumbnail for ${video.title}.`;
+      const title = collection?.title || recipe?.title || video.title;
+      const description = collection?.description || recipe?.description || video.description;
+      const pill = collection
+        ? `Long video · ${collection.recipes.length} recipes`
+        : "Long video";
+      return `<div class="watch-feature">
+        <a class="vthumb" href="${escapeHtml(href)}">
+          <img src="${escapeHtml(image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(imageAlt)}">
           <span class="play">${PLAY}</span>
-          <span class="dur">${escapeHtml(clock(collection.video.duration))}</span>
+          <span class="dur">${escapeHtml(clock(video.duration))}</span>
         </a>
         <div class="watch-copy">
-          <span class="pill-head mint sm">Long video · ${collection.recipes.length} recipes</span>
-          <h3><a href="/collections/${escapeHtml(collection.slug)}/">${escapeHtml(collection.title)}</a></h3>
-          <p>${escapeHtml(collection.description)}</p>
-          <a class="btn white sm" href="/collections/${escapeHtml(collection.slug)}/">${PLAY} Watch now</a>
+          <span class="pill-head mint sm">${escapeHtml(pill)}</span>
+          <h3><a href="${escapeHtml(href)}">${escapeHtml(title)}</a></h3>
+          <p>${escapeHtml(description)}</p>
+          <a class="btn white sm" href="${escapeHtml(href)}">${PLAY} Watch now</a>
         </div>
-      </div>`)
+      </div>`;
+    })
     .join("");
   const tiles = site.tags
     .map((tag) => {
@@ -729,7 +771,7 @@ export function renderTag(site, tag, recipes) {
   });
 }
 
-export function renderCollection(site, collection, recipes) {
+export function renderCollection(site, collection, recipes, unavailable = []) {
   const path = `/collections/${collection.slug}/`;
   const crumbItems = [
     { label: "Home", href: "/" },
@@ -753,15 +795,19 @@ export function renderCollection(site, collection, recipes) {
           name: site.name,
           url: `${site.url}/`,
         },
-        video: {
-          "@type": "VideoObject",
-          name: collection.video.title,
-          description: collection.video.description,
-          thumbnailUrl: [imageUrl],
-          uploadDate: collection.video.uploadDate,
-          duration: collection.video.duration,
-          embedUrl: `https://www.youtube.com/embed/${collection.video.id}`,
-        },
+        ...(isUnavailable(unavailable, collection.video.id)
+          ? {}
+          : {
+              video: {
+                "@type": "VideoObject",
+                name: collection.video.title,
+                description: collection.video.description,
+                thumbnailUrl: [imageUrl],
+                uploadDate: collection.video.uploadDate,
+                duration: collection.video.duration,
+                embedUrl: `https://www.youtube.com/embed/${collection.video.id}`,
+              },
+            }),
         mainEntity: { "@id": `${url}#list` },
       },
       {
@@ -824,7 +870,7 @@ export function renderCollection(site, collection, recipes) {
       </div></div>
     </section>
     <div class="wrap">
-      ${videoFrame(collection.video)}
+      ${videoFrame(collection.video, isUnavailable(unavailable, collection.video.id))}
       <section class="protein-block">
         <h2>Protein across the five meals</h2>
         <p>${escapeHtml(collection.proteinNote)}</p>
@@ -852,6 +898,79 @@ export function renderCollection(site, collection, recipes) {
     image: collection.image,
     imageAlt: collection.imageAlt,
     ogType: "article",
+    jsonLd,
+    main,
+    current: "recipes",
+  });
+}
+
+export function renderVideo(site, video, recipes, collections) {
+  const path = `/videos/${video.id}/`;
+  const recipe = recipes.find((item) => item.video.id === video.id && !item.collection) || null;
+  const collection = collections.find((item) => item.video.id === video.id) || null;
+  const related = recipe
+    ? { href: `/recipes/${recipe.slug}/`, label: "See the recipe" }
+    : collection
+      ? { href: `/collections/${collection.slug}/`, label: "See the recipes" }
+      : null;
+  const crumbItems = [
+    { label: "Home", href: "/" },
+    { label: video.title, href: path, path },
+  ];
+  const kind = video.type === "short" ? "Short" : "Long video";
+  const duration = clock(video.duration);
+  const image = `/images/${video.id}.jpg`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "VideoObject",
+        name: video.title,
+        description: video.description,
+        thumbnailUrl: [`${site.url}${image}`],
+        uploadDate: video.uploadDate,
+        duration: video.duration,
+        embedUrl: `https://www.youtube.com/embed/${video.id}`,
+        url: pageUrl(site, path),
+      },
+      breadcrumbLd(site, crumbItems),
+    ],
+  };
+  const main = `<article class="recipe">
+    <div class="wrap">${breadcrumbs(crumbItems)}</div>
+    <section class="rhero">
+      ${arcs()}
+      <div class="wrap"><div class="grid">
+        <div>
+          <p><span class="pill-head yellow sm">${escapeHtml(kind)}${duration ? ` · ${escapeHtml(duration)}` : ""}</span></p>
+          ${pageTitle(escapeHtml(video.title))}
+          <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(video.uploadDate)}">${escapeHtml(formatDate(video.uploadDate))}</time></p>
+          <p class="lead">${escapeHtml(video.description)}</p>
+          <div class="ctas">
+            ${related ? `<a class="btn yellow" href="${escapeHtml(related.href)}">${escapeHtml(related.label)} ${ARROW}</a>` : ""}
+            ${externalLink(video.url, video.type === "short" ? "Watch the Short" : "Watch the video", "btn white", PLAY)}
+          </div>
+          ${related ? "" : "<p>The full written recipe is added by hand after the amounts, times, and steps are locked.</p>"}
+        </div>
+        <figure class="pw">
+          <div class="photo is-thumb">
+            <img src="${escapeHtml(image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(`Thumbnail for ${video.title}.`)}" fetchpriority="high">
+          </div>
+        </figure>
+      </div></div>
+    </section>
+    <div class="wrap">
+      ${videoFrame(video)}
+    </div>
+  </article>`;
+  return documentHtml({
+    site,
+    title: `${video.title} | ${site.name}`,
+    description: video.description,
+    canonicalPath: path,
+    image,
+    imageAlt: `Thumbnail for ${video.title}.`,
+    ogType: "video.other",
     jsonLd,
     main,
     current: "recipes",

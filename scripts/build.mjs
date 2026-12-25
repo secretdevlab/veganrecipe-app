@@ -13,11 +13,12 @@ import {
   renderRobots,
   renderSitemap,
   renderTag,
+  renderVideo,
 } from "./render.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "_site");
-const { site, recipes, collections } = loadAll(root);
+const { site, recipes, collections, videos, unavailable } = loadAll(root);
 const posts = loadPosts(root, new Set(recipes.map((recipe) => recipe.slug)));
 
 rmSync(out, { recursive: true, force: true });
@@ -30,7 +31,7 @@ function write(relativePath, contents) {
   writeFileSync(file, contents);
 }
 
-write("index.html", renderHome(site, recipes, collections, latestArticlesHtml(posts)));
+write("index.html", renderHome(site, recipes, collections, latestArticlesHtml(posts), videos, unavailable));
 write("about/index.html", renderAbout(site));
 write("404.html", renderNotFound(site));
 write("disclosure/index.html", renderDisclosure(site));
@@ -80,18 +81,23 @@ for (const [slug, tag] of blogTagGroups) {
 }
 for (const post of posts) {
   const related = posts.filter((item) => item.slug !== post.slug && item.category === post.category).slice(0, 3);
-  write(`blog/${post.slug}/index.html`, renderPost(site, post, recipes, related));
+  write(`blog/${post.slug}/index.html`, renderPost(site, post, recipes, related, videos, unavailable));
 }
 write("blog/feed.xml", renderFeed(site, posts));
 
 for (const recipe of recipes) {
   const collection = collections.find((item) => item.slug === recipe.collection) ?? null;
-  write(`recipes/${recipe.slug}/index.html`, renderRecipe(site, recipe, collection));
+  write(`recipes/${recipe.slug}/index.html`, renderRecipe(site, recipe, collection, unavailable));
 }
 
 for (const collection of collections) {
   const members = collection.recipes.map((slug) => recipes.find((recipe) => recipe.slug === slug));
-  write(`collections/${collection.slug}/index.html`, renderCollection(site, collection, members));
+  write(`collections/${collection.slug}/index.html`, renderCollection(site, collection, members, unavailable));
+}
+
+for (const video of videos) {
+  if (unavailable.includes(video.id)) continue;
+  write(`videos/${video.id}/index.html`, renderVideo(site, video, recipes, collections));
 }
 
 const usedTags = [];
@@ -121,6 +127,10 @@ for (const [slug] of blogTagGroups) {
 for (const recipe of recipes) urls.push({ path: `/recipes/${recipe.slug}/`, lastmod: recipe.datePublished });
 for (const collection of collections) {
   urls.push({ path: `/collections/${collection.slug}/`, lastmod: collection.datePublished });
+}
+for (const video of videos) {
+  if (unavailable.includes(video.id)) continue;
+  urls.push({ path: `/videos/${video.id}/`, lastmod: video.uploadDate });
 }
 for (const { tag, members } of usedTags) {
   const lastmod = members.map((recipe) => recipe.datePublished).sort().at(-1);
@@ -152,4 +162,4 @@ for (const icon of ["favicon.ico", "favicon-16.png", "favicon-32.png", "apple-to
   cpSync(join(root, "assets", "icons", icon), join(out, icon));
 }
 
-console.log(`Built ${recipes.length} recipes and ${collections.length} collection page${collections.length === 1 ? "" : "s"} (${urls.length} URLs).`);
+console.log(`Built ${recipes.length} recipes, ${collections.length} collection page${collections.length === 1 ? "" : "s"}, and ${videos.length} video page${videos.length === 1 ? "" : "s"} (${urls.length} URLs).`);

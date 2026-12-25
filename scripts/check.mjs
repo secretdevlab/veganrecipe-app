@@ -100,7 +100,8 @@ function assertTemps(text, where) {
 
 if (!existsSync(out)) fail("_site is missing. Run node scripts/build.mjs first.");
 
-const { site, recipes, collections } = loadAll(root);
+const { site, recipes, collections, videos, unavailable } = loadAll(root);
+const unavailableIds = new Set(unavailable);
 const recipeBySlug = new Map(recipes.map((recipe) => [recipe.slug, recipe]));
 
 for (const slug of Object.keys(mustInclude)) {
@@ -216,8 +217,14 @@ for (const recipe of recipes) {
       fail(`${recipe.slug} is missing ${key}`);
     }
   }
-  if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
-  if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  if (unavailableIds.has(recipe.video.id)) {
+    if (!html.includes("This video is no longer available on YouTube.")) {
+      fail(`${recipe.slug} does not explain that its video is unavailable`);
+    }
+  } else {
+    if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
+    if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  }
   if (!html.includes('onclick="window.print()"')) fail(`${recipe.slug} is missing a print button`);
   if (!html.includes(">Ingredients<") || !html.includes(">Steps<")) fail(`${recipe.slug} is missing ingredients or steps`);
   for (const line of recipe.ingredients.map(ingredientLine)) {
@@ -278,16 +285,20 @@ for (const recipe of recipes) {
   }
   const imageUrl = node.image?.[0]?.url;
   if (imageUrl !== `${site.url}${recipe.image}`) fail(`${recipe.slug} JSON-LD image URL is wrong`);
-  if (node.video?.["@type"] !== "VideoObject") fail(`${recipe.slug} JSON-LD is missing VideoObject`);
-  if (node.video?.embedUrl !== `https://www.youtube.com/embed/${recipe.video.id}`) {
-    fail(`${recipe.slug} JSON-LD embedUrl is wrong`);
+  if (unavailableIds.has(recipe.video.id)) {
+    if (node.video) fail(`${recipe.slug} JSON-LD still describes an unavailable video`);
+  } else {
+    if (node.video?.["@type"] !== "VideoObject") fail(`${recipe.slug} JSON-LD is missing VideoObject`);
+    if (node.video?.embedUrl !== `https://www.youtube.com/embed/${recipe.video.id}`) {
+      fail(`${recipe.slug} JSON-LD embedUrl is wrong`);
+    }
+    for (const key of ["name", "description", "thumbnailUrl", "uploadDate", "duration"]) {
+      if (!node.video?.[key]) fail(`${recipe.slug} JSON-LD video is missing ${key}`);
+    }
+    if (node.video?.name !== recipe.video.title) fail(`${recipe.slug} JSON-LD video name mismatch`);
+    if (node.video?.uploadDate !== recipe.video.uploadDate) fail(`${recipe.slug} JSON-LD uploadDate mismatch`);
+    if (node.video?.duration !== recipe.video.duration) fail(`${recipe.slug} JSON-LD video duration mismatch`);
   }
-  for (const key of ["name", "description", "thumbnailUrl", "uploadDate", "duration"]) {
-    if (!node.video?.[key]) fail(`${recipe.slug} JSON-LD video is missing ${key}`);
-  }
-  if (node.video?.name !== recipe.video.title) fail(`${recipe.slug} JSON-LD video name mismatch`);
-  if (node.video?.uploadDate !== recipe.video.uploadDate) fail(`${recipe.slug} JSON-LD uploadDate mismatch`);
-  if (node.video?.duration !== recipe.video.duration) fail(`${recipe.slug} JSON-LD video duration mismatch`);
   if (node.author?.name !== site.name) fail(`${recipe.slug} JSON-LD author mismatch`);
   if (node.suitableForDiet !== "https://schema.org/VeganDiet") fail(`${recipe.slug} JSON-LD diet mismatch`);
   if (recipe.nutrition) {
@@ -309,7 +320,11 @@ for (const collection of collections) {
   const relative = `collections/${collection.slug}/index.html`;
   const html = read(relative);
   const text = decode(html);
-  if (!html.includes(`youtube-nocookie.com/embed/${collection.video.id}`)) {
+  if (unavailableIds.has(collection.video.id)) {
+    if (!html.includes("This video is no longer available on YouTube.")) {
+      fail("collection page does not explain that its video is unavailable");
+    }
+  } else if (!html.includes(`youtube-nocookie.com/embed/${collection.video.id}`)) {
     fail("collection page does not embed the long video");
   }
   for (const phrase of collectionMustInclude[collection.slug] || []) {
@@ -322,9 +337,13 @@ for (const collection of collections) {
   const page = blocks[0] ? nodesOf(blocks[0], "CollectionPage") : [];
   const list = blocks[0] ? nodesOf(blocks[0], "ItemList") : [];
   if (page.length !== 1 || list.length !== 1) fail("collection JSON-LD needs CollectionPage and ItemList");
-  if (page[0]?.video?.["@type"] !== "VideoObject") fail("collection JSON-LD is missing VideoObject");
-  if (page[0]?.video?.embedUrl !== `https://www.youtube.com/embed/${collection.video.id}`) {
-    fail("collection JSON-LD embedUrl is wrong");
+  if (unavailableIds.has(collection.video.id)) {
+    if (page[0]?.video) fail("collection JSON-LD still describes an unavailable video");
+  } else {
+    if (page[0]?.video?.["@type"] !== "VideoObject") fail("collection JSON-LD is missing VideoObject");
+    if (page[0]?.video?.embedUrl !== `https://www.youtube.com/embed/${collection.video.id}`) {
+      fail("collection JSON-LD embedUrl is wrong");
+    }
   }
   if (list[0]?.itemListElement?.length !== collection.recipes.length) {
     fail("collection ItemList length does not match the recipes");
@@ -354,6 +373,7 @@ const expectedLocs = new Set([
   pageUrl(site, "/about/"),
   ...recipes.map((recipe) => pageUrl(site, `/recipes/${recipe.slug}/`)),
   ...collections.map((collection) => pageUrl(site, `/collections/${collection.slug}/`)),
+  ...videos.filter((video) => !unavailableIds.has(video.id)).map((video) => pageUrl(site, `/videos/${video.id}/`)),
   ...site.tags.map((tag) => pageUrl(site, `/tags/${tagSlug(tag.name)}/`)),
   pageUrl(site, "/blog/"),
   pageUrl(site, "/disclosure/"),
@@ -373,6 +393,16 @@ for (const recipe of recipes) {
   }
 }
 
+for (const video of videos) {
+  if (unavailableIds.has(video.id)) continue;
+  const html = read(`videos/${video.id}/index.html`);
+  if (!html.includes(`youtube-nocookie.com/embed/${video.id}`)) fail(`video page ${video.id} does not embed the video`);
+  if (!html.includes(video.url)) fail(`video page ${video.id} does not link to YouTube`);
+  if (video.type === "short" && !html.includes("is-short")) fail(`video page ${video.id} is not marked as a Short`);
+  if (video.type === "long" && html.includes("is-short")) fail(`video page ${video.id} is marked as a Short`);
+  if (!existsSync(join(out, "images", `${video.id}.jpg`))) fail(`built thumbnail missing for ${video.id}`);
+}
+
 if (htmlFiles.length === 0) fail("no HTML pages were built");
 
 if (errors.length) {
@@ -381,4 +411,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Checked ${recipes.length} recipe pages, ${collections.length} collection, ${site.tags.length} categories, and JSON-LD.`);
+console.log(`Checked ${recipes.length} recipe pages, ${collections.length} collection, ${videos.length} video pages, ${site.tags.length} categories, and JSON-LD.`);
