@@ -194,7 +194,7 @@ export function documentHtml({
       </nav>
       <div class="sp"></div>
       ${searchForm(searchConfig)}
-      ${externalLink(site.channelUrl, "Watch on YouTube", "btn yellow sm watch-btn", PLAY)}
+      ${subscribeButton(site, "btn yellow sm watch-btn")}
       <div class="burger">
         <button class="icon-btn" type="button" data-search-toggle aria-expanded="false" aria-controls="site-search">${SEARCH_SVG}<span class="sr-only">Open search</span></button>
         <button class="icon-btn y" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">${MENU_SVG}<span class="sr-only">Open menu</span></button>
@@ -274,6 +274,14 @@ function tagPills(tags) {
   return `<ul class="tag-pills">${tags
     .map((tag) => `<li><a class="pill-head mint sm" href="/tags/${tagSlug(tag)}/">${escapeHtml(tag)}</a></li>`)
     .join("")}</ul>`;
+}
+
+function subscribeUrl(site) {
+  return site.subscribeUrl || "https://www.youtube.com/@justveganrecipes?sub_confirmation=1";
+}
+
+function subscribeButton(site, className = "btn yellow") {
+  return externalLink(subscribeUrl(site), "Subscribe on YouTube", className, PLAY);
 }
 
 function videoFrame(video) {
@@ -434,7 +442,8 @@ export function renderRecipe(site, recipe, collection) {
           <p class="time-summary">${escapeHtml(recipe.timeSummary)}</p>
           ${statsBar(recipe)}
           <div class="ctas">
-            <a class="btn yellow" href="#steps">Jump to steps ${ARROW}</a>
+            ${subscribeButton(site)}
+            <a class="btn white" href="#steps">Jump to steps ${ARROW}</a>
             ${externalLink(recipe.video.url, watchLabel, "btn white", PLAY)}
             <button class="btn white print-btn no-print" type="button" onclick="window.print()">Print recipe</button>
           </div>
@@ -445,13 +454,18 @@ export function renderRecipe(site, recipe, collection) {
             ${recipe.notes.length ? `<a href="#notes">Notes</a>` : ""}
           </nav>
         </div>
-        <figure class="pw">
-          <div class="photo">
-            <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
-          </div>
-          ${credit}
-        </figure>
+        <div class="pw recipe-watch">
+          ${videoFrame(recipe.video)}
+        </div>
       </div></div>
+    </section>
+    <section class="wrap recipe-hero-photo">
+      <figure class="pw">
+        <div class="photo">
+          <img src="${escapeHtml(recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
+        </div>
+        ${credit}
+      </figure>
     </section>
     <section class="wrap ingwrap">
       <div class="ing" id="ingredients">
@@ -460,7 +474,6 @@ export function renderRecipe(site, recipe, collection) {
         <p class="yield-line">Yield: ${escapeHtml(recipe.yield)}</p>
         ${ingredientList(recipe.ingredients)}
       </div>
-      <div class="vid">${videoFrame(recipe.video)}</div>
     </section>
     <section class="dirs" id="steps" aria-labelledby="steps-heading">
       <div class="wrap">
@@ -562,7 +575,8 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
           <p class="lead">${escapeHtml(feature.description)}</p>
           ${statsBar(feature)}
           <div class="ctas">
-            <a class="btn yellow" href="/recipes/${escapeHtml(feature.slug)}/">See the recipe ${ARROW}</a>
+            ${subscribeButton(site)}
+            <a class="btn white" href="/recipes/${escapeHtml(feature.slug)}/">See the recipe ${ARROW}</a>
             ${externalLink(feature.video.url, watchLabelFor(feature.video), "btn white", PLAY)}
           </div>
         </div>
@@ -608,6 +622,15 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
     })
     .join("");
   const main = `${hero}
+    <section class="sect" id="latest-shorts">
+      <div class="wrap">
+        <div class="sec-head">
+          ${sectionTitle("Latest Shorts")}
+          ${subscribeButton(site, "btn yellow sm")}
+        </div>
+        ${shortsHtml}
+      </div>
+    </section>
     <section class="sect" id="recipes">
       <div class="wrap">
         <div class="sec-head">
@@ -625,10 +648,9 @@ export function renderHome(site, recipes, collections, articlesHtml = "") {
       <div class="wrap">
         <div class="sec-head">
           ${sectionTitle("Watch on YouTube")}
-          ${externalLink(site.channelUrl, "Subscribe", "btn yellow sm", ARROW)}
+          ${subscribeButton(site, "btn yellow sm")}
         </div>
         ${watch}
-        ${shortsHtml}
       </div>
     </section>
     <section class="sect">
@@ -889,6 +911,7 @@ export function renderAbout(site) {
     </header>
     <p>Just Vegan Recipes is a YouTube channel. Each video has a written recipe here, with the same amounts, temperatures, and times, so a video description can link straight to the method.</p>
     <p>Watch the channel: ${externalLink(site.channelUrl, "Just Vegan Recipes on YouTube")}.</p>
+    <p>${subscribeButton(site)}</p>
     <p>Where a recipe gives a protein figure, that number is an approximate total from <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener noreferrer">USDA FoodData Central<span class="sr-only"> (opens in a new tab)</span></a> for the amounts on the page. It is rounded to the nearest gram and described as “about” that many grams. Brands vary. These pages do not list calories or other nutrition numbers, and they are not medical advice.</p>
     <p>New recipes are added as videos go up. The recipe file format is documented in the project README for the script that publishes each one.</p>
   </article></div>`;

@@ -1,0 +1,50 @@
+{
+  "slug": "vegan-bananas-foster",
+  "title": "Vegan Bananas Foster",
+  "description": "Six-ingredient vegan bananas foster with no rum. Sliced bananas simmer with vegan butter, organic dark brown sugar, orange juice, vanilla, and cinnamon until glossy. Ready in 10 minutes. Serves 4.",
+  "datePublished": "2026-12-24",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT5M",
+  "cookLabel": "5 min",
+  "totalTime": "PT10M",
+  "totalLabel": "10 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 5 minutes.",
+  "tags": ["Sweets"],
+  "category": "Dessert",
+  "keywords": ["vegan", "bananas foster", "caramelized bananas", "brown sugar"],
+  "ingredients": [
+    { "amount": "2", "item": "large ripe bananas" },
+    { "amount": "3 Tbsp", "item": "vegan butter" },
+    { "amount": "1/2 cup", "item": "organic dark brown sugar" },
+    { "amount": "2 Tbsp", "item": "orange juice" },
+    { "amount": "1 tsp", "item": "vanilla extract" },
+    { "amount": "1/2 tsp", "item": "ground cinnamon" },
+    { "amount": "1/4 tsp", "item": "salt" }
+  ],
+  "steps": [
+    "Peel 2 large ripe, slightly firm bananas and slice them into thick 1/4-inch rounds.",
+    "Melt 3 Tbsp vegan butter in a medium skillet over medium-high heat, then stir in 1/2 cup organic dark brown sugar, 2 Tbsp orange juice, 1 tsp vanilla extract, 1/2 tsp ground cinnamon, and 1/4 tsp salt.",
+    "Cook over medium heat for 2 to 3 minutes, stirring until the sauce bubbles throughout and thickens into a glossy caramel.",
+    "Reduce the heat to low, add the sliced bananas, and gently toss until every slice is coated and just beginning to soften around the edges."
+  ],
+  "notes": [
+    "Choose ripe bananas that are still slightly firm and slice them at least 1/4 inch thick so they hold their shape in the hot pan.",
+    "Serve warm immediately on its own or over dairy-free vanilla ice cream. Best served fresh and warm right from the skillet."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "Cj_vrJbzROI",
+    "title": "6-Ingredient Vegan Bananas Foster (No Rum Needed)",
+    "url": "https://www.youtube.com/watch?v=Cj_vrJbzROI",
+    "uploadDate": "2026-12-24",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "Six-ingredient vegan bananas foster with no rum. Sliced bananas simmer with vegan butter, organic dark brown sugar, orange juice, vanilla, and cinnamon until glossy. Ready in 10 minutes. Serves 4."
+  },
+  "image": "/images/Cj_vrJbzROI.jpg",
+  "imageAlt": "Bowl of caramelized banana slices in a glossy cinnamon brown-sugar sauce."
+}
