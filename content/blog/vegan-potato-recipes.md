@@ -16,6 +16,7 @@ youtube:
   - Ktnhwf_oDz0
   - kKabIiffOk8
 recipes:
+  - batata-harra
   - rosemary-smashed-potatoes
   - mujaddara
   - greek-green-beans

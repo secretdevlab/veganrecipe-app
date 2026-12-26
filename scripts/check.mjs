@@ -177,7 +177,7 @@ const fixtureHtml = renderPost(site, {
   products: [{ name: "Example oats", url: "https://www.amazon.com/dp/EXAMPLE", note: "A note" }],
   tools: [{ name: "Example pot", url: "https://www.amazon.com/dp/EXAMPLE2", note: "" }],
   recipe: template.data.recipe,
-  youtube: ["2s23_wuJlMc"],
+  youtube: ["MwxmAEAeliE"],
 }, recipes, []);
 if (!isAffiliateUrl("https://link.amazon/abc") || !isAffiliateUrl("https://www.link.amazon/item") || !isAffiliateUrl("https://amzn.to/abc") || !isAffiliateUrl("https://www.amazon.com/dp/EXAMPLE")) {
   fail("affiliate detection missed an Amazon host");

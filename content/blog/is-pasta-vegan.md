@@ -14,6 +14,7 @@ youtube:
   - iNDGcthittk
   - vz7bqBNqJ6o
 recipes:
+  - garlic-sesame-noodles
   - vegan-pesto-pasta
 tools:
   - name: OXO 5-quart stainless colander

@@ -14,6 +14,7 @@ heroAlt: Golden strips of seasoned tempeh browning in a dark nonstick skillet, f
 youtube:
   - EpAXy8QHU7Y
 recipes:
+  - sticky-maple-tempeh
   - peanut-tofu-bowl
 tools:
   - name: Lodge 12-inch cast iron skillet
