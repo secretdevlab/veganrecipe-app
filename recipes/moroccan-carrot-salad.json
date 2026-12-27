@@ -1,0 +1,59 @@
+{
+  "slug": "moroccan-carrot-salad",
+  "title": "Moroccan Carrot Salad",
+  "description": "Glossy carrot coins tossed while warm with garlic, cumin, paprika, harissa, lemon juice, and fresh cilantro and parsley. This Moroccan carrot salad, known as shlada khizou, is a cooked salad that is served cool. Prep takes 10 minutes and cooking takes 15 minutes, plus a 30 minute rest. Serves 6.",
+  "datePublished": "2026-12-25",
+  "yield": "6 servings",
+  "yieldLabel": "6 servings",
+  "yieldCount": 6,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 15 minutes, plus 30 minutes to cool to room temperature or chill before serving.",
+  "tags": ["World dishes", "Appetizers & snacks"],
+  "cuisine": "Moroccan",
+  "category": "Side dish",
+  "keywords": ["vegan", "carrot salad", "shlada khizou", "harissa"],
+  "ingredients": [
+    { "amount": "2 lb", "item": "carrots" },
+    { "amount": "1 tsp", "item": "salt" },
+    { "amount": "3 Tbsp", "item": "olive oil" },
+    { "amount": "2", "item": "garlic cloves, minced" },
+    { "amount": "1 tsp", "item": "ground cumin" },
+    { "amount": "1 tsp", "item": "paprika" },
+    { "amount": "1 Tbsp", "item": "harissa paste" },
+    { "amount": "2 Tbsp", "item": "lemon juice" },
+    { "amount": "1/2 tsp", "item": "black pepper" },
+    { "amount": "1/4 cup", "item": "fresh cilantro, chopped" },
+    { "amount": "1/4 cup", "item": "fresh parsley, chopped" }
+  ],
+  "steps": [
+    "Peel 2 lb carrots and slice them into coins, simmer in salted water for 6 to 8 minutes until just tender with a little bite, then drain well.",
+    "Warm 3 Tbsp olive oil in a large pan over low heat, add 2 garlic cloves, minced, 1 tsp ground cumin, and 1 tsp paprika, and stir for 1 minute until fragrant.",
+    "Stir in 1 Tbsp harissa paste, then add the drained carrots and toss for 2 minutes to coat while they are still warm.",
+    "Turn off the heat, add 2 Tbsp lemon juice, 1 tsp salt, and 1/2 tsp black pepper and toss again, then fold in 1/4 cup chopped fresh cilantro and 1/4 cup chopped fresh parsley.",
+    "Cool to room temperature, or chill for 30 minutes, then serve cold or at room temperature."
+  ],
+  "notes": [
+    "Cook the carrots until just tender with a little bite, because mushy carrots fall apart in the dressing, and dress them while they are still warm so they soak up the flavors.",
+    "Adjust the harissa to taste or leave it out for a milder salad; carrots may be sliced into coins or sticks.",
+    "Serve cold or at room temperature, on its own or as part of a Moroccan-style spread of small salads with bread. It is also good warm.",
+    "Keep in an airtight container in the fridge for up to 4 days; the flavor improves by day two. Serve cold or at room temperature.",
+    "Use a harissa whose label lists only plant ingredients."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "6y8ibv3G11c",
+    "title": "Glossy, Lemony Moroccan Carrot Salad Dressed While Warm (Shlada Khizou)",
+    "url": "https://www.youtube.com/watch?v=6y8ibv3G11c",
+    "uploadDate": "2026-12-25",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Glossy carrot coins tossed while warm with garlic, cumin, paprika, harissa, lemon juice, and fresh cilantro and parsley. This Moroccan carrot salad, known as shlada khizou, is a cooked salad that is served cool. Prep takes 10 minutes and cooking takes 15 minutes, plus a 30 minute rest. Serves 6."
+  },
+  "image": "/images/6y8ibv3G11c.jpg",
+  "imageAlt": "Bowl of glossy carrot coins tossed with chopped herbs and spices."
+}

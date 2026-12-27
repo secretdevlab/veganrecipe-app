@@ -1,0 +1,59 @@
+{
+  "slug": "spanish-spinach-chickpeas",
+  "title": "Spanish Spinach and Chickpeas",
+  "description": "Seville's Espinacas con Garbanzos turns canned chickpeas and fresh spinach into a thick, smoky dish with no cream. A fried-bread, garlic, and sherry vinegar paste coats every chickpea. Prep takes 10 minutes and cooking takes 20 minutes. Serves 4.",
+  "datePublished": "2026-12-26",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 20 minutes.",
+  "tags": ["World dishes", "Quick dinners"],
+  "cuisine": "Spanish",
+  "category": "Main course",
+  "keywords": ["vegan", "espinacas con garbanzos", "chickpeas", "spinach"],
+  "ingredients": [
+    { "amount": "18 oz", "item": "canned chickpeas, drained and rinsed" },
+    { "amount": "10 oz", "item": "fresh spinach" },
+    { "amount": "2 slices", "item": "day-old crusty bread, cubed" },
+    { "amount": "3", "item": "garlic cloves, chopped" },
+    { "amount": "1/4 cup", "item": "tomato sauce" },
+    { "amount": "2 Tbsp", "item": "sherry vinegar" },
+    { "amount": "1 tsp", "item": "ground cumin" },
+    { "amount": "1 tsp", "item": "smoked paprika" },
+    { "amount": "3 Tbsp", "item": "olive oil" },
+    { "amount": "1 tsp", "item": "salt" },
+    { "amount": "1/2 tsp", "item": "black pepper" }
+  ],
+  "steps": [
+    "Heat 2 Tbsp olive oil in a large skillet over medium-high heat, wilt 10 oz fresh spinach, then drain in a colander.",
+    "Add 1 Tbsp olive oil over medium heat, fry 2 slices cubed day-old bread until crisp, then add 3 garlic cloves, chopped, and cook 1 to 2 minutes.",
+    "Take the pan off the heat, stir in 1 tsp ground cumin, 1 tsp smoked paprika, and 1/2 tsp black pepper, then blend with 2 Tbsp sherry vinegar and 2 Tbsp water into a thick paste.",
+    "Return the paste to the skillet with 18 oz drained chickpeas and 1/4 cup tomato sauce, adding a splash of water as needed until coated and creamy.",
+    "Stir in the drained spinach and 1 tsp salt until heated through, then serve warm with a drizzle of olive oil."
+  ],
+  "notes": [
+    "Take the pan off the heat before stirring in the smoked paprika and cumin so the paprika blooms in the warm oil without scorching, and add only a couple tablespoons of water when blending the bread paste so the sauce stays thick and clings to every chickpea.",
+    "Use sweet Spanish smoked paprika for a mellow flavor or hot paprika for heat; red wine vinegar can stand in for sherry vinegar.",
+    "Serve warm or at room temperature in small bowls with a drizzle of extra-virgin olive oil and crusty bread.",
+    "Refrigerate in an airtight container for up to 4 days, or freeze for up to 2 months; the flavor gets even better the next day.",
+    "Use a plain rustic loaf made with flour, water, yeast, and salt."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "FHR495VW6tw",
+    "title": "How Fried Bread Makes Spanish Spinach and Chickpeas Creamy (No Cream)",
+    "url": "https://www.youtube.com/watch?v=FHR495VW6tw",
+    "uploadDate": "2026-12-26",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Seville's Espinacas con Garbanzos turns canned chickpeas and fresh spinach into a thick, smoky dish with no cream. A fried-bread, garlic, and sherry vinegar paste coats every chickpea. Prep takes 10 minutes and cooking takes 20 minutes. Serves 4."
+  },
+  "image": "/images/FHR495VW6tw.jpg",
+  "imageAlt": "Terracotta bowl of chickpeas and wilted spinach in a paprika sauce with olive oil."
+}
