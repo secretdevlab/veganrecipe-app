@@ -1,0 +1,54 @@
+{
+  "slug": "thai-crispy-basil-eggplant",
+  "title": "Thai Crispy Basil Eggplant",
+  "description": "Thai crispy basil eggplant, Pad Makhuea Yao, in 20 minutes. Chinese eggplant is seared until golden, then tossed with garlic, red chili, Thai basil, soy sauce, and vegan mushroom sauce. Serves 4.",
+  "datePublished": "2026-12-24",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 10 minutes.",
+  "tags": ["Quick dinners", "World dishes"],
+  "cuisine": "Thai",
+  "category": "Main course",
+  "keywords": ["vegan", "eggplant", "thai basil", "pad makhuea yao"],
+  "ingredients": [
+    { "amount": "1 lb", "item": "Chinese eggplant" },
+    { "amount": "2 Tbsp", "item": "cornstarch" },
+    { "amount": "3 Tbsp", "item": "avocado oil" },
+    { "amount": "4 cloves", "item": "garlic, minced" },
+    { "amount": "1", "item": "red chili, sliced" },
+    { "amount": "2 Tbsp", "item": "soy sauce" },
+    { "amount": "2 Tbsp", "item": "vegan mushroom sauce" },
+    { "amount": "1 cup", "item": "fresh Thai basil" }
+  ],
+  "steps": [
+    "Cut 1 lb Chinese eggplant into 2-inch wedges, then toss with 2 Tbsp cornstarch until lightly dusted.",
+    "Heat 3 Tbsp avocado oil in a large 12-inch skillet over medium-high heat and sear the eggplant in a single layer for 5 minutes until golden.",
+    "Toss in 4 cloves minced garlic and 1 sliced red chili, stirring for 30 seconds until fragrant.",
+    "Pour in 2 Tbsp soy sauce and 2 Tbsp vegan mushroom sauce, toss for 1 minute to glaze, then fold in 1 cup fresh Thai basil until just wilted."
+  ],
+  "notes": [
+    "Lightly dusting the cut eggplant with cornstarch and searing it in a single layer keeps the edges crisp and golden.",
+    "Serve hot over steamed jasmine rice or as a savory side dish.",
+    "Store leftovers in an airtight container in the refrigerator for up to 3 days; reheat in a skillet over medium heat with a splash of water to loosen the glaze.",
+    "Use vegan mushroom sauce with no oyster extract, fish sauce, or shrimp paste."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "vzNcIe3_yOk",
+    "title": "Thai Crispy Basil Eggplant (Pad Makhuea Yao) | 100% Vegan",
+    "url": "https://www.youtube.com/watch?v=vzNcIe3_yOk",
+    "uploadDate": "2026-12-24",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Thai crispy basil eggplant, Pad Makhuea Yao, in 20 minutes. Chinese eggplant is seared until golden, then tossed with garlic, red chili, Thai basil, soy sauce, and vegan mushroom sauce. Serves 4."
+  },
+  "image": "/images/vzNcIe3_yOk.jpg",
+  "imageAlt": "Bowl of glossy Chinese eggplant wedges with Thai basil and sliced red chili."
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "jeera-aloo",
+  "title": "Jeera Aloo",
+  "description": "North Indian jeera aloo in 25 minutes. Whole cumin seeds bloom in hot oil, then Yukon gold potato cubes are tossed with turmeric, cayenne, lemon juice, and cilantro. Serves 4.",
+  "datePublished": "2026-12-25",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 20 minutes.",
+  "tags": ["World dishes", "Appetizers & snacks"],
+  "cuisine": "Indian",
+  "category": "Side dish",
+  "keywords": ["vegan", "jeera aloo", "cumin potatoes", "potatoes"],
+  "ingredients": [
+    { "amount": "1 lb", "item": "Yukon gold potatoes" },
+    { "amount": "2 Tbsp", "item": "neutral oil" },
+    { "amount": "2 tsp", "item": "whole cumin seeds" },
+    { "amount": "1", "item": "green chili, finely chopped" },
+    { "amount": "1/2 tsp", "item": "ground turmeric" },
+    { "amount": "1/2 tsp", "item": "cayenne pepper" },
+    { "amount": "3/4 tsp", "item": "salt" },
+    { "amount": "2 tsp", "item": "fresh lemon juice" },
+    { "amount": "1/4 cup", "item": "fresh cilantro, chopped" }
+  ],
+  "steps": [
+    "Peel and dice 1 lb Yukon gold potatoes into 3/4-inch cubes, simmer in salted water about 12 minutes until barely fork-tender, then drain well.",
+    "Heat 2 Tbsp neutral oil in a skillet, lower the heat, and stir 2 tsp whole cumin seeds until they crackle and turn aromatic without burning.",
+    "Stir in 1 finely chopped green chili, then toss the drained potatoes with 1/2 tsp turmeric, 1/2 tsp cayenne, and 3/4 tsp salt over medium heat for 3 minutes until golden at the edges.",
+    "Turn off the heat and toss with 2 tsp fresh lemon juice and 1/4 cup chopped fresh cilantro."
+  ],
+  "notes": [
+    "Lower the heat before adding whole cumin seeds to hot oil and keep them moving so they crackle without burning. Simmer the potatoes only until barely fork-tender so they stay firm in the skillet.",
+    "Swap cayenne pepper for mild paprika if you prefer gentle heat.",
+    "Serve warm on its own or alongside roti, flatbread, or dal and rice."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "g5eXqyiMSfY",
+    "title": "Why Blooming Whole Cumin Seeds Transforms Simple Potatoes (Jeera Aloo)",
+    "url": "https://www.youtube.com/watch?v=g5eXqyiMSfY",
+    "uploadDate": "2026-12-25",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "North Indian jeera aloo in 25 minutes. Whole cumin seeds bloom in hot oil, then Yukon gold potato cubes are tossed with turmeric, cayenne, lemon juice, and cilantro. Serves 4."
+  },
+  "image": "/images/g5eXqyiMSfY.jpg",
+  "imageAlt": "Bowls of cumin-flecked potato cubes with cilantro, next to diced potatoes and spices."
+}

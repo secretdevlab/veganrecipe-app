@@ -11,9 +11,9 @@ tags:
 hero: /blog/images/easy-vegan-soup-recipes.jpg
 heroAlt: A gray bowl of black bean, corn, and tomato soup with a spoon on a wooden table, beside cherry tomatoes on the vine and glasses of water.
 youtube:
-  - ebYGXsV4NWg
-  - ScNhZRfW9s8
-  - Od0x7UUONP8
+  - YRoCF9NZLWM
+  - TOhTGCrBs6U
+  - KUvbavg2YaA
 recipes:
   - red-lentil-soup
 tools:

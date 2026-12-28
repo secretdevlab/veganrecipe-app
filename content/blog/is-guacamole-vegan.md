@@ -13,7 +13,7 @@ hero: /blog/images/is-guacamole-vegan.jpg
 heroAlt: A rustic wooden bowl of chunky homemade guacamole with diced tomato and red onion, with whole tomatoes and limes in the background.
 youtube:
   - vBZnLE44egY
-  - LwudvBP4wqo
+  - WgFHBn78pXk
 recipes:
   - tomato-basil-bruschetta
 tools:

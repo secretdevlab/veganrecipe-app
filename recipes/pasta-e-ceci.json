@@ -1,0 +1,53 @@
+{
+  "slug": "pasta-e-ceci",
+  "title": "Pasta e Ceci",
+  "description": "Thick, cozy chickpea pasta in one pot. Two cans of chickpeas and ditalini simmer in vegetable broth, and mashing a third of the chickpeas makes a creamy sauce with no dairy. Ready in 25 minutes. Serves 4.",
+  "datePublished": "2026-12-21",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 20 minutes.",
+  "temperatures": ["300°F (150°C)", "212°F (100°C)"],
+  "tags": ["Quick dinners", "World dishes", "Soups"],
+  "cuisine": "Italian",
+  "category": "Main course",
+  "keywords": ["vegan", "chickpeas", "ditalini", "one pot"],
+  "ingredients": [
+    { "amount": "3 tbsp", "item": "olive oil, divided" },
+    { "amount": "4 cloves", "item": "garlic, sliced" },
+    { "amount": "2 tbsp", "item": "tomato paste" },
+    { "amount": "1 sprig", "item": "fresh rosemary" },
+    { "amount": "2 cans (15 oz)", "item": "chickpeas, drained and rinsed" },
+    { "amount": "4 cups", "item": "vegetable broth (check label: vegan)" },
+    { "amount": "1 1/2 cups", "item": "dry ditalini pasta (check label: egg-free)" },
+    { "amount": "1/2 tsp", "item": "fine sea salt" },
+    { "amount": "1/2 tsp", "item": "black pepper" }
+  ],
+  "steps": [
+    "Warm 2 tbsp olive oil in a Dutch oven over medium heat, 300°F (150°C). Cook sliced garlic and rosemary 1 minute, then stir in tomato paste 1 minute.",
+    "Add drained, rinsed chickpeas and vegetable broth. Bring to a simmer, 212°F (100°C), for 5 minutes, then mash a third of the chickpeas right in the pot.",
+    "Stir in dry ditalini pasta and simmer 10 minutes, stirring often, until tender and thick.",
+    "Remove the rosemary sprig, season with salt and black pepper, and drizzle the remaining 1 tbsp olive oil over each bowl."
+  ],
+  "notes": [
+    "Check the vegetable broth label to make sure it is vegan, and check the ditalini label for egg-free pasta."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "TOhTGCrBs6U",
+    "title": "Thick, Cozy Chickpea Pasta in One Pot | Pasta e Ceci | 25 Minutes",
+    "url": "https://www.youtube.com/watch?v=TOhTGCrBs6U",
+    "uploadDate": "2026-12-21",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Thick, cozy chickpea pasta in one pot. Two cans of chickpeas and ditalini simmer in vegetable broth, and mashing a third of the chickpeas makes a creamy sauce with no dairy. Ready in 25 minutes. Serves 4."
+  },
+  "image": "/images/TOhTGCrBs6U.jpg",
+  "imageAlt": "Bowl of thick chickpea pasta with ditalini in a tomato broth."
+}

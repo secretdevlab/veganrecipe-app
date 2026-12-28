@@ -1,81 +1,42 @@
 {
   "slug": "peanut-tofu-bowl",
-  "title": "Peanut Tofu and Broccoli Rice Bowl",
-  "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two large bowls in about 25 minutes, about 37 grams of protein per bowl.",
-  "datePublished": "2026-12-01",
-  "yield": "2 large bowls",
+  "title": "Peanut Tofu Bowl",
+  "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two bowls in 25 minutes, about 37 grams of protein per bowl.",
+  "datePublished": "2026-12-22",
+  "yield": "2 bowls",
   "yieldLabel": "2 bowls",
   "yieldCount": 2,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min",
   "totalTime": "PT25M",
   "totalLabel": "25 min",
-  "timeSummary": "About 25 minutes. The tofu takes about 8–10 minutes on the stove, or about 15–20 minutes baked at 400°F (200°C). The broccoli takes about 5 minutes.",
-  "temperatures": [
-    "400°F (200°C)"
-  ],
-  "tags": [
-    "High-protein",
-    "Quick dinners"
-  ],
+  "timeSummary": "Prep takes 10 minutes and cooking takes 15 minutes. The tofu sears 8–10 minutes, or it can be baked at 400°F (200°C) for 15–20 minutes. The broccoli takes about 5 minutes.",
+  "temperatures": ["400°F (200°C)"],
+  "tags": ["High-protein", "Quick dinners", "World dishes"],
   "category": "Main course",
-  "keywords": [
-    "vegan",
-    "tofu",
-    "peanut sauce",
-    "rice bowl"
-  ],
+  "keywords": ["vegan", "tofu", "peanut sauce", "rice bowl"],
   "ingredients": [
-    {
-      "amount": "1 block, 14 oz (396 g)",
-      "item": "extra-firm tofu, drained and cubed"
-    },
-    {
-      "amount": "4 cups (about 360 g)",
-      "item": "broccoli florets"
-    },
-    {
-      "amount": "2 cups (316 g)",
-      "item": "cooked long-grain white rice"
-    },
-    {
-      "amount": "4 Tbsp (64 g)",
-      "item": "smooth peanut butter"
-    },
-    {
-      "amount": "2 Tbsp (32 g)",
-      "item": "soy sauce"
-    },
-    {
-      "amount": "2",
-      "item": "garlic cloves, minced"
-    },
-    {
-      "amount": "1/2 tsp",
-      "item": "red pepper flakes"
-    },
-    {
-      "amount": "2 Tbsp",
-      "item": "neutral oil, for the tofu"
-    },
-    {
-      "amount": "1/4 cup",
-      "item": "hot water, to loosen the sauce, plus more as needed"
-    },
-    {
-      "amount": "As needed",
-      "item": "salt, only if the soy sauce needs it"
-    }
+    { "amount": "14 oz", "item": "extra-firm tofu, cubed" },
+    { "amount": "4 cups", "item": "broccoli florets" },
+    { "amount": "2 cups", "item": "cooked white rice" },
+    { "amount": "4 Tbsp", "item": "smooth peanut butter" },
+    { "amount": "2 Tbsp", "item": "soy sauce" },
+    { "amount": "2", "item": "garlic cloves, minced" },
+    { "amount": "1/2 tsp", "item": "red pepper flakes" },
+    { "amount": "2 Tbsp", "item": "neutral oil" },
+    { "amount": "1/4 cup", "item": "hot water" },
+    { "amount": "", "item": "Salt, to taste" }
   ],
   "steps": [
-    "Start the rice if it is not already cooked. Pat the tofu dry and cube it. Cook the cubes in the oil over medium-high heat until golden on most sides, about 8–10 minutes. They can also be baked at 400°F (200°C) for about 15–20 minutes, turned once.",
-    "Steam or sauté the broccoli until tender-crisp, about 5 minutes.",
-    "Whisk the peanut butter, soy sauce, garlic, red pepper flakes, and hot water until smooth and pourable.",
-    "Toss the tofu and broccoli with the sauce. Divide the rice into two bowls and spoon the tofu and broccoli on top. Serve right away."
+    "Pat 14 oz cubed tofu dry and sear in 2 Tbsp oil over medium-high heat 8–10 minutes until golden.",
+    "Steam or sauté 4 cups broccoli florets until tender-crisp, about 5 minutes.",
+    "Whisk 4 Tbsp peanut butter, 2 Tbsp soy sauce, 2 minced garlic cloves, 1/2 tsp red pepper flakes, and 1/4 cup hot water until smooth.",
+    "Toss the crispy tofu and broccoli in the peanut sauce, serve over 2 cups cooked white rice, and salt to taste."
   ],
   "notes": [
-    "If you cook the rice from scratch, start with about 2/3 cup (125 g) dry long-grain white rice.",
-    "Unsweetened or no-salt-added peanut butter is fine, and regular smooth peanut butter may be used. A powdered peanut product would change the protein figure.",
-    "Tamari can stand in for soy sauce at the stove. The protein figure uses soy sauce (shoyu).",
-    "Use plain extra-firm tofu. The protein figure is for plain extra-firm tofu prepared with nigari.",
+    "Patting extra-firm tofu dry before pan-searing lets the cubes brown in 8–10 minutes, or bake at 400°F (200°C) for 15–20 minutes, turning once.",
     "This bowl does not use fish sauce, egg, dairy, or protein powder."
   ],
   "nutrition": {
@@ -117,15 +78,14 @@
     ]
   },
   "video": {
-    "id": "Mk5SHoSgYQo",
+    "id": "PpX-Q6_mBFM",
     "title": "This Peanut Tofu Bowl Has 37g of Protein",
-    "url": "https://www.youtube.com/watch?v=Mk5SHoSgYQo",
-    "uploadDate": "2026-12-01",
-    "duration": "PT48S",
+    "url": "https://www.youtube.com/watch?v=PpX-Q6_mBFM",
+    "uploadDate": "2026-12-22",
+    "duration": "PT56S",
     "type": "short",
-    "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two large bowls in about 25 minutes, about 37 grams of protein per bowl."
+    "description": "Crispy extra-firm tofu and broccoli over rice with a peanut-soy sauce. Two bowls in 25 minutes, about 37 grams of protein per bowl."
   },
-  "image": "/images/Mk5SHoSgYQo.jpg",
-  "imageAlt": "Video thumbnail of tofu and broccoli in a peanut sauce.",
-  "photoCredit": "Photo: Alesia Kozik, Pexels."
+  "image": "/images/PpX-Q6_mBFM.jpg",
+  "imageAlt": "Bowl of peanut tofu, white rice, and broccoli with red pepper flakes."
 }

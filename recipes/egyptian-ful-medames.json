@@ -1,0 +1,57 @@
+{
+  "slug": "egyptian-ful-medames",
+  "title": "Egyptian Ful Medames",
+  "description": "Egyptian ful medames simmers canned fava beans in their liquid with cumin and salt, then mashes about half the beans so the dish turns creamy while the rest stay whole. Garlic, lemon juice, and extra virgin olive oil go in off the heat, and the bowls are topped with diced tomato and chopped parsley. Prep takes 10 minutes and cooking takes 15 minutes. Serves 4.",
+  "datePublished": "2026-12-27",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 15 minutes, at a medium simmer on the stovetop.",
+  "tags": ["World dishes", "Breakfast"],
+  "cuisine": "Egyptian",
+  "category": "Breakfast",
+  "keywords": ["vegan", "ful medames", "fava beans", "egyptian breakfast"],
+  "ingredients": [
+    { "amount": "2 14 oz cans", "item": "fava beans, with their liquid" },
+    { "amount": "1 tsp", "item": "ground cumin" },
+    { "amount": "1/2 tsp", "item": "salt" },
+    { "amount": "4 cloves", "item": "garlic, crushed" },
+    { "amount": "2 Tbsp", "item": "lemon juice" },
+    { "amount": "3 Tbsp", "item": "extra virgin olive oil" },
+    { "amount": "1 medium", "item": "tomato, diced" },
+    { "amount": "1/4 cup", "item": "parsley, chopped" }
+  ],
+  "steps": [
+    "Tip 2 14 oz cans fava beans and their liquid into a saucepan, add 1 tsp ground cumin and 1/2 tsp salt, and simmer over medium heat for 10 minutes, stirring now and then.",
+    "Take the pan off the heat and mash about half the beans with a potato masher or fork, leaving the rest whole.",
+    "Stir in 4 cloves crushed garlic, 2 Tbsp lemon juice, and 3 Tbsp extra virgin olive oil, and add a splash of water if it looks too thick.",
+    "Spoon the ful into shallow bowls, top with 1 medium tomato, diced, and 1/4 cup parsley, chopped, and finish with a generous drizzle of extra virgin olive oil."
+  ],
+  "notes": [
+    "Mash only about half the beans, so the ful turns creamy but still keeps texture from the whole beans. Add the lemon juice and garlic off the heat at the end so they stay bright.",
+    "Scoop it up with warm pita or baladi flatbread.",
+    "Keep in an airtight container in the fridge for up to 4 days. Reheat on the stove with a splash of water, then add fresh lemon, oil and toppings just before serving.",
+    "For a richer, nutty version, stir 2 Tbsp tahini into the beans.",
+    "Check the canned fava bean label for plain beans with no animal-based seasoning or broth. Canned fava beans, ground cumin, salt, garlic, lemon juice, extra virgin olive oil, tomato, and parsley are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "Nbu01mDF4YY",
+    "title": "Creamy Egyptian Ful Medames, with Half the Fava Beans Left Whole",
+    "url": "https://www.youtube.com/watch?v=Nbu01mDF4YY",
+    "uploadDate": "2026-12-27",
+    "duration": "PT49S",
+    "type": "short",
+    "description": "Egyptian ful medames simmers canned fava beans in their liquid with cumin and salt, then mashes about half the beans so the dish turns creamy while the rest stay whole. Garlic, lemon juice, and extra virgin olive oil go in off the heat, and the bowls are topped with diced tomato and chopped parsley. Prep takes 10 minutes and cooking takes 15 minutes. Serves 4."
+  },
+  "image": "/images/Nbu01mDF4YY.jpg",
+  "imageAlt": "Bowl of creamy mashed fava beans topped with diced tomato, chopped parsley, and olive oil.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
