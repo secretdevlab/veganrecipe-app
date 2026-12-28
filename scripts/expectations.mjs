@@ -516,6 +516,28 @@ export const mustInclude = {
     "2 servings",
     "yapnzxfNPik",
   ],
+  "egyptian-ful-medames": [
+    "2 14 oz cans",
+    "fava beans, with their liquid",
+    "1 tsp",
+    "ground cumin",
+    "1/2 tsp",
+    "salt",
+    "4 cloves",
+    "garlic, crushed",
+    "2 Tbsp",
+    "lemon juice",
+    "3 Tbsp",
+    "extra virgin olive oil",
+    "1 medium",
+    "tomato, diced",
+    "1/4 cup",
+    "parsley, chopped",
+    "4 servings",
+    "10 min",
+    "15 min",
+    "Nbu01mDF4YY",
+  ],
 };
 
 export const collectionMustInclude = {
@@ -539,6 +561,14 @@ export const mustExclude = {
   mujaddara: ["yogurt", "labneh", "gluten-free", "wikipedia"],
   "chana-masala": ["raita"],
   "buffalo-cauliflower-wings": ["blue cheese"],
+  "egyptian-ful-medames": [
+    "chilli flakes",
+    "chili flakes",
+    "black pepper",
+    "cucumber",
+    "onion",
+    "boiled eggs",
+  ],
 };
 
 export const globalBanned = [
