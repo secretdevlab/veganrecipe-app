@@ -1,0 +1,62 @@
+{
+  "slug": "maharashtrian-kanda-poha",
+  "title": "Maharashtrian Kanda Poha",
+  "description": "Maharashtrian kanda poha turns thick flattened rice into a fluffy breakfast with soft onion, golden peanuts, mustard seeds, curry leaves, and lime. Rinse the poha in a colander under running water so the flakes soften without turning into paste. Prep takes 5 minutes and cooking takes 10 minutes. Serves 4.",
+  "datePublished": "2026-12-28",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 10 minutes, on the stovetop over medium heat, then low heat covered.",
+  "tags": ["World dishes", "Breakfast"],
+  "cuisine": "Maharashtrian",
+  "category": "Breakfast",
+  "keywords": ["vegan", "kanda poha", "flattened rice", "peanuts"],
+  "ingredients": [
+    { "amount": "3 cups", "item": "thick poha (flattened rice)" },
+    { "amount": "1 tsp", "item": "fine salt" },
+    { "amount": "1 1/2 tsp", "item": "organic cane sugar" },
+    { "amount": "1/2 tsp", "item": "ground turmeric" },
+    { "amount": "3 Tbsp", "item": "neutral oil" },
+    { "amount": "1/3 cup", "item": "raw peanuts" },
+    { "amount": "1 tsp", "item": "mustard seeds" },
+    { "amount": "1/2 tsp", "item": "cumin seeds" },
+    { "amount": "15", "item": "fresh curry leaves" },
+    { "amount": "1 medium", "item": "jalapeño, finely chopped" },
+    { "amount": "1 large", "item": "yellow onion, finely chopped" },
+    { "amount": "1 1/2 Tbsp", "item": "fresh lime juice" },
+    { "amount": "1/4 cup", "item": "fresh cilantro, chopped" }
+  ],
+  "steps": [
+    "Put 3 cups thick poha in a colander and rinse under cold running water for 20 to 30 seconds, until a flake squashes easily between two fingers; drain, then toss gently with 1 tsp fine salt, 1 1/2 tsp organic cane sugar, and 1/2 tsp ground turmeric.",
+    "Heat 3 Tbsp neutral oil in a large skillet over medium heat, fry 1/3 cup raw peanuts until golden and blistered, 3 to 4 minutes, and lift them out, leaving the oil in the pan.",
+    "Add 1 tsp mustard seeds to the hot oil; when they start popping, add 1/2 tsp cumin seeds, 15 fresh curry leaves, and 1 medium jalapeño, finely chopped, then add 1 large yellow onion, finely chopped, and cook until soft and translucent, 4 to 5 minutes.",
+    "Fluff the poha, add it to the pan, and fold gently until evenly yellow; cover and steam on low heat for 2 minutes, then take the pan off the heat and fold in the fried peanuts, 1 1/2 Tbsp fresh lime juice, and most of the 1/4 cup fresh cilantro, chopped."
+  ],
+  "notes": [
+    "Rinse the poha in a colander under running water, not in a bowl of water: soaking makes the flakes absorb too much water and turn into paste. Use thick poha, because thin poha turns mushy in seconds.",
+    "Serve hot, topped with the remaining cilantro and lime wedges on the side.",
+    "Add 1 small potato, diced small, with the onion for kanda batata poha, or use toasted cashews instead of peanuts. This recipe is the plain kanda poha with peanuts.",
+    "Maharashtrian kanda poha is flattened rice cooked with onion, peanuts, mustard seeds, curry leaves, turmeric, and lime, served warm as a quick breakfast.",
+    "Poha, salt, organic cane sugar, turmeric, neutral oil, peanuts, mustard seeds, cumin seeds, curry leaves, jalapeño, onion, lime juice, and cilantro are all plant-based. Cook in oil, with no ghee or dairy. Use organic cane sugar processed without bone char."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "mnQl4kcXobM",
+    "title": "Maharashtra's 15-Minute Breakfast: Kanda Poha with Peanuts and Curry Leaves",
+    "url": "https://www.youtube.com/watch?v=mnQl4kcXobM",
+    "uploadDate": "2026-12-28",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Maharashtrian kanda poha turns thick flattened rice into a fluffy breakfast with soft onion, golden peanuts, mustard seeds, curry leaves, and lime. Rinse the poha in a colander under running water so the flakes soften without turning into paste. Prep takes 5 minutes and cooking takes 10 minutes. Serves 4."
+  },
+  "image": "/images/mnQl4kcXobM.jpg",
+  "imageAlt": "Bowl of yellow flattened rice with peanuts, curry leaves, onion, and chopped cilantro.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
