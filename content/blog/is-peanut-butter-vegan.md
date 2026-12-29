@@ -14,7 +14,7 @@ heroAlt: A speckled gray ceramic plate filled with round no-bake peanut butter o
 youtube:
   - m4j-mbEryzk
   - 8i5qFtJ3_nU
-  - Mk5SHoSgYQo
+  - PpX-Q6_mBFM
 recipes:
   - chocolate-peanut-smoothie
   - peanut-tofu-bowl

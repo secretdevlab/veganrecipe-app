@@ -118,6 +118,11 @@ const cname = read("CNAME");
 const css = read("css/site.css");
 
 if (!home.includes(site.channelUrl)) fail("home page is missing the YouTube channel link");
+if (!site.subscribeUrl) fail("site.json is missing subscribeUrl");
+if (!home.includes(site.subscribeUrl) || !home.includes("Subscribe on YouTube")) {
+  fail("home page is missing the Subscribe on YouTube button");
+}
+if (!home.includes("Latest Shorts")) fail("home page is missing the latest Shorts section");
 if (/faceless|AI-generated|AI generated|stock images|stock photos|Pexels|Pixabay/i.test(about)) {
   fail("about page still mentions a faceless channel, AI, or where the photos come from");
 }
@@ -218,6 +223,14 @@ for (const recipe of recipes) {
   }
   if (!html.includes(`youtube-nocookie.com/embed/${recipe.video.id}`)) fail(`${recipe.slug} does not embed its video`);
   if (!html.includes(recipe.video.url)) fail(`${recipe.slug} does not link to its YouTube video`);
+  if (!html.includes(site.subscribeUrl) || !html.includes("Subscribe on YouTube")) {
+    fail(`${recipe.slug} is missing the Subscribe on YouTube button`);
+  }
+  const videoAt = html.indexOf(`youtube-nocookie.com/embed/${recipe.video.id}`);
+  const ingredientsAt = html.indexOf('id="ingredients"');
+  if (videoAt === -1 || ingredientsAt === -1 || videoAt > ingredientsAt) {
+    fail(`${recipe.slug} does not place the video near the top, before the ingredients`);
+  }
   if (!html.includes('onclick="window.print()"')) fail(`${recipe.slug} is missing a print button`);
   if (!html.includes(">Ingredients<") || !html.includes(">Steps<")) fail(`${recipe.slug} is missing ingredients or steps`);
   for (const line of recipe.ingredients.map(ingredientLine)) {

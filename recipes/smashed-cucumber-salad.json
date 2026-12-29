@@ -1,0 +1,53 @@
+{
+  "slug": "smashed-cucumber-salad",
+  "title": "Chinese Smashed Cucumber Salad",
+  "description": "Chinese smashed cucumber salad in 15 minutes, with no cooking. English cucumbers are smashed, salted, and tossed in a garlic, rice vinegar, soy, and sesame dressing. Serves 4.",
+  "datePublished": "2026-12-22",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT15M",
+  "prepLabel": "15 min",
+  "cookTime": "PT0M",
+  "cookLabel": "No cook",
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "About 15 minutes, including a 10 minute salt rest, with no cooking.",
+  "tags": ["Quick dinners", "World dishes", "Appetizers & snacks"],
+  "cuisine": "Chinese",
+  "category": "Side dish",
+  "keywords": ["vegan", "cucumber", "smashed cucumber", "sesame"],
+  "ingredients": [
+    { "amount": "2", "item": "English cucumbers" },
+    { "amount": "3", "item": "garlic cloves, minced" },
+    { "amount": "2 tbsp", "item": "rice vinegar" },
+    { "amount": "1 tbsp", "item": "soy sauce" },
+    { "amount": "1 tsp", "item": "organic sugar" },
+    { "amount": "1 tbsp", "item": "toasted sesame oil" },
+    { "amount": "1/2 tsp", "item": "red pepper flakes" },
+    { "amount": "1 tsp", "item": "sesame seeds" },
+    { "amount": "1/2 tsp", "item": "salt" }
+  ],
+  "steps": [
+    "Lay 2 English cucumbers on a board, smash with the flat side of a knife until cracked open, and cut into bite-size pieces.",
+    "Toss with 1/2 tsp salt, let sit 10 minutes, then drain off the liquid.",
+    "Stir together 3 minced garlic cloves, 2 tbsp rice vinegar, 1 tbsp soy sauce, 1 tsp organic sugar, 1 tbsp toasted sesame oil, and 1/2 tsp red pepper flakes.",
+    "Toss the drained cucumbers in the dressing, top with 1 tsp sesame seeds, and serve right away."
+  ],
+  "notes": [
+    "Smashing English cucumbers with the flat side of a chef's knife cracks them into jagged edges that hold the dressing. Best eaten the same day.",
+    "Use organic sugar processed without bone char."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "FEh3Vy4VQ5s",
+    "title": "Chinese Smashed Cucumber Salad in 15 Minutes",
+    "url": "https://www.youtube.com/watch?v=FEh3Vy4VQ5s",
+    "uploadDate": "2026-12-22",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Chinese smashed cucumber salad in 15 minutes, with no cooking. English cucumbers are smashed, salted, and tossed in a garlic, rice vinegar, soy, and sesame dressing. Serves 4."
+  },
+  "image": "/images/FEh3Vy4VQ5s.jpg",
+  "imageAlt": "Bowl of smashed cucumber salad topped with sesame seeds, garlic, and red pepper flakes."
+}

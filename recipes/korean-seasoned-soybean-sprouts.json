@@ -1,0 +1,57 @@
+{
+  "slug": "korean-seasoned-soybean-sprouts",
+  "title": "Korean Seasoned Soybean Sprouts (Kongnamul Muchim)",
+  "description": "Korean kongnamul muchim cooks soybean sprouts briefly in a covered pot, then cools them and tosses them with scallion, garlic, sesame oil, sesame seeds, and salt. Keep the lid closed while they cook, or a raw bean smell can linger, and do not overcook them so they stay crunchy. Prep takes 10 minutes and cooking takes 10 minutes. Serves 4.",
+  "datePublished": "2026-12-28",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 10 minutes, in a covered pot of boiling water at 212°F (100°C).",
+  "temperatures": ["212°F (100°C)"],
+  "tags": ["World dishes", "Appetizers & snacks"],
+  "cuisine": "Korean",
+  "category": "Side dish",
+  "keywords": ["vegan", "kongnamul muchim", "soybean sprouts", "korean side dish"],
+  "ingredients": [
+    { "amount": "1 lb", "item": "soybean sprouts" },
+    { "amount": "1 cup", "item": "water" },
+    { "amount": "1", "item": "scallion, finely chopped" },
+    { "amount": "1 tsp", "item": "minced garlic" },
+    { "amount": "1 Tbsp", "item": "sesame oil" },
+    { "amount": "1 tsp", "item": "sesame seeds" },
+    { "amount": "1 tsp", "item": "salt" }
+  ],
+  "steps": [
+    "Rinse 1 lb soybean sprouts twice in cold water, discarding any loose skins.",
+    "Put 1 cup water and the soybean sprouts in a medium pot, cover, bring to a boil at 212°F (100°C), and cook for 3 to 4 minutes without opening the lid.",
+    "Drain the sprouts quickly and let them cool.",
+    "Toss the cooled sprouts with 1 scallion, finely chopped, 1 tsp minced garlic, 1 Tbsp sesame oil, 1 tsp sesame seeds, and 1 tsp salt."
+  ],
+  "notes": [
+    "Do not open the lid while the soybean sprouts are cooking, or the raw bean smell will linger even after they are cooked. Do not overcook them, so they stay crunchy.",
+    "Serve as a side dish with rice.",
+    "A spicy version is seasoned with 1 to 2 tsp gochugaru and 1 Tbsp soy sauce. This recipe is the mild version.",
+    "Korean kongnamul muchim is soybean sprouts cooked briefly in a covered pot, cooled, and tossed with scallion, garlic, sesame oil, sesame seeds, and salt. It is one of the most common side dishes in Korean homes. The mild version here uses salt.",
+    "Soybean sprouts, water, scallion, garlic, sesame oil, sesame seeds, and salt are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "-Uxgc_rNE1s",
+    "title": "Why Korean Seasoned Soybean Sprouts Cook With the Lid Closed",
+    "url": "https://www.youtube.com/watch?v=-Uxgc_rNE1s",
+    "uploadDate": "2026-12-28",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "Korean kongnamul muchim cooks soybean sprouts briefly in a covered pot, then cools them and tosses them with scallion, garlic, sesame oil, sesame seeds, and salt. Keep the lid closed while they cook, or a raw bean smell can linger, and do not overcook them so they stay crunchy. Prep takes 10 minutes and cooking takes 10 minutes. Serves 4."
+  },
+  "image": "/images/-Uxgc_rNE1s.jpg",
+  "imageAlt": "Bowl of seasoned soybean sprouts flecked with chopped scallion and sesame seeds.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}

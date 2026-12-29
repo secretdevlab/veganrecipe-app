@@ -13,7 +13,7 @@ hero: /blog/images/vegan-sources-of-calcium.jpg
 heroAlt: Overhead view of steamed edamame pods sprinkled with flaky salt in a speckled ceramic bowl on a warm wooden table, with a woven placemat to one side.
 youtube:
   - 1SGtRVS68Qw
-  - Mk5SHoSgYQo
+  - PpX-Q6_mBFM
 recipes:
   - peanut-tofu-bowl
   - chocolate-peanut-smoothie

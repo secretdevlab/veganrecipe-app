@@ -1,0 +1,53 @@
+{
+  "slug": "vegan-mexican-wedding-cookies",
+  "title": "Vegan Mexican Wedding Cookies",
+  "description": "Buttery, tender, pecan-packed vegan Mexican wedding cookies with a thick coat of powdered sugar. Made in one bowl and ready in 30 minutes. Yield: 26 cookies.",
+  "datePublished": "2026-12-22",
+  "yield": "26 cookies",
+  "yieldLabel": "26 cookies",
+  "yieldCount": 26,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 10 minutes, baking takes 15 minutes, and the total time of 30 minutes includes 5 minutes of cooling before the first powdered sugar roll.",
+  "temperatures": ["350°F (175°C)"],
+  "tags": ["Sweets"],
+  "category": "Dessert",
+  "keywords": ["vegan", "wedding cookies", "pecans", "snowball cookies"],
+  "ingredients": [
+    { "amount": "1 cup", "item": "softened vegan butter" },
+    { "amount": "1/2 cup", "item": "organic powdered sugar" },
+    { "amount": "2 teaspoons", "item": "pure vanilla extract" },
+    { "amount": "2 cups", "item": "all-purpose flour" },
+    { "amount": "3/4 cup", "item": "finely chopped pecans" },
+    { "amount": "1/4 teaspoon", "item": "fine sea salt" },
+    { "amount": "1 1/2 cups", "item": "organic powdered sugar for rolling" }
+  ],
+  "steps": [
+    "Beat 1 cup softened vegan butter, 1/2 cup organic powdered sugar, and 2 teaspoons vanilla until smooth.",
+    "Stir in 2 cups all-purpose flour, 3/4 cup finely chopped pecans, and 1/4 teaspoon salt until a soft dough forms.",
+    "Scoop tablespoon-sized balls onto a parchment-lined baking sheet.",
+    "Bake at 350°F (175°C) for 15 minutes until set and lightly golden on the bottom.",
+    "Cool 5 minutes, roll in 1 1/2 cups powdered sugar while warm so it sticks, then roll again once fully cool."
+  ],
+  "notes": [
+    "Roll the cookies in powdered sugar twice: first while slightly warm after 5 to 10 minutes of cooling so the sugar melts slightly and adheres, then a second time once completely cool.",
+    "Store in an airtight container at room temperature for up to 5 days.",
+    "Use plant-based stick butter and organic powdered sugar processed without bone char."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "OKHtUtmireI",
+    "title": "Melt-in-Your-Mouth Vegan Mexican Wedding Cookies",
+    "url": "https://www.youtube.com/watch?v=OKHtUtmireI",
+    "uploadDate": "2026-12-22",
+    "duration": "PT55S",
+    "type": "short",
+    "description": "Buttery, tender, pecan-packed vegan Mexican wedding cookies with a thick coat of powdered sugar. Made in one bowl and ready in 30 minutes. Yield: 26 cookies."
+  },
+  "image": "/images/OKHtUtmireI.jpg",
+  "imageAlt": "Plate of powdered-sugar Mexican wedding cookies, one broken open to show chopped pecans."
+}

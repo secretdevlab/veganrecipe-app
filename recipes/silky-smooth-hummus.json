@@ -1,0 +1,53 @@
+{
+  "slug": "silky-smooth-hummus",
+  "title": "Silky Smooth Hummus",
+  "description": "Silky smooth hummus in about 10 minutes, with no cooking. Whip the tahini and lemon juice first, then stream in ice water until the dip is light and creamy. Makes about 1 1/2 cups, 6 servings.",
+  "datePublished": "2026-12-20",
+  "yield": "about 1 1/2 cups (6 servings)",
+  "yieldLabel": "6 servings",
+  "yieldCount": 6,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT0M",
+  "cookLabel": "No cook",
+  "totalTime": "PT10M",
+  "totalLabel": "10 min",
+  "timeSummary": "About 10 minutes, with no cooking.",
+  "tags": ["World dishes", "Appetizers & snacks"],
+  "cuisine": "Middle Eastern",
+  "category": "Dip",
+  "keywords": ["vegan", "hummus", "tahini", "chickpeas"],
+  "ingredients": [
+    { "amount": "1 can (15 oz)", "item": "chickpeas, drained and rinsed" },
+    { "amount": "1/3 cup", "item": "tahini" },
+    { "amount": "3 tbsp", "item": "lemon juice" },
+    { "amount": "1", "item": "garlic clove" },
+    { "amount": "1/2 tsp", "item": "ground cumin" },
+    { "amount": "1/2 tsp", "item": "salt" },
+    { "amount": "3 tbsp", "item": "ice water" },
+    { "amount": "2 tbsp", "item": "olive oil, to top" },
+    { "amount": "1/4 tsp", "item": "paprika, to top" }
+  ],
+  "steps": [
+    "Blend the tahini and lemon juice for 1 minute until thick and fluffy.",
+    "Add the garlic, cumin, and salt; blend a few seconds.",
+    "Add the drained chickpeas; blend 2 minutes, scraping down once.",
+    "With the motor running, stream in the ice water, 1 tbsp at a time, until silky.",
+    "Spread in a bowl; top with 2 tbsp olive oil and 1/4 tsp paprika."
+  ],
+  "notes": [
+    "Store covered in the fridge up to 5 days."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "WgFHBn78pXk",
+    "title": "Silky Smooth Hummus in 10 Minutes | Always Vegan",
+    "url": "https://www.youtube.com/watch?v=WgFHBn78pXk",
+    "uploadDate": "2026-12-20",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Silky smooth hummus in about 10 minutes, with no cooking. Whip the tahini and lemon juice first, then stream in ice water until the dip is light and creamy. Makes about 1 1/2 cups, 6 servings."
+  },
+  "image": "/images/WgFHBn78pXk.jpg",
+  "imageAlt": "Bowl of silky hummus swirled with olive oil and paprika."
+}

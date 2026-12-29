@@ -1,0 +1,62 @@
+{
+  "slug": "spicy-garlic-edamame",
+  "title": "Spicy Garlic Edamame",
+  "description": "Spicy garlic edamame in 10 minutes, with about 16 grams of protein per serving from the edamame. Frozen shelled edamame is boiled, then tossed with garlic, soy sauce, maple syrup, and chili flakes. Serves 2.",
+  "datePublished": "2026-12-22",
+  "yield": "2 servings (about 1 cup each)",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "prepTime": "PT3M",
+  "prepLabel": "3 min",
+  "cookTime": "PT7M",
+  "cookLabel": "7 min",
+  "totalTime": "PT10M",
+  "totalLabel": "10 min",
+  "timeSummary": "Prep takes 3 minutes and cooking takes 7 minutes.",
+  "tags": ["High-protein", "Quick dinners", "World dishes", "Appetizers & snacks"],
+  "category": "Side dish",
+  "keywords": ["vegan", "edamame", "garlic", "sesame"],
+  "ingredients": [
+    { "amount": "10 oz", "item": "frozen shelled edamame" },
+    { "amount": "4", "item": "garlic cloves, minced" },
+    { "amount": "1 1/2 tbsp", "item": "soy sauce" },
+    { "amount": "1 tsp", "item": "maple syrup" },
+    { "amount": "1/2 tsp", "item": "red pepper flakes" },
+    { "amount": "1 tsp", "item": "sesame seeds" },
+    { "amount": "1 tbsp", "item": "toasted sesame oil" }
+  ],
+  "steps": [
+    "Boil 10 oz frozen shelled edamame 4 minutes, then drain well.",
+    "Warm 1 tbsp toasted sesame oil in a skillet over medium heat and cook 4 minced garlic cloves 1 minute until fragrant, without browning.",
+    "Add the drained edamame, 1 1/2 tbsp soy sauce, 1 tsp maple syrup, and 1/2 tsp red pepper flakes, and toss 2 minutes until glossy.",
+    "Remove from heat, top with 1 tsp sesame seeds, and serve hot."
+  ],
+  "notes": [
+    "Cook the minced garlic gently for 1 minute so it turns fragrant without browning, then toss the hot edamame in the glaze for 2 minutes."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 16 grams of protein",
+    "proteinContent": "16 g",
+    "scope": "per serving",
+    "caveat": "USDA FoodData Central reference for the edamame alone, rounded to the nearest gram. FDC 168410 lists frozen, unprepared edamame at 11.22 g protein per 100 g. This batch uses 10 oz (283 g) for 2 servings. Brands vary.",
+    "sources": [
+      {
+        "fdcId": "168410",
+        "name": "Edamame, frozen, unprepared",
+        "amount": "283 g per batch (10 oz), 2 servings",
+        "url": "https://fdc.nal.usda.gov/food-details/168410/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "eJIVgcNVAlQ",
+    "title": "Spicy Garlic Edamame | 16g Protein in 10 Minutes",
+    "url": "https://www.youtube.com/watch?v=eJIVgcNVAlQ",
+    "uploadDate": "2026-12-22",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "Spicy garlic edamame in 10 minutes, with about 16 grams of protein per serving from the edamame. Frozen shelled edamame is boiled, then tossed with garlic, soy sauce, maple syrup, and chili flakes. Serves 2."
+  },
+  "image": "/images/eJIVgcNVAlQ.jpg",
+  "imageAlt": "Bowl of glossy spicy garlic edamame topped with sesame seeds and red pepper flakes."
+}
