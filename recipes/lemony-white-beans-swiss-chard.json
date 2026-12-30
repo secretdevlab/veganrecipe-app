@@ -1,0 +1,60 @@
+{
+  "slug": "lemony-white-beans-swiss-chard",
+  "title": "Lemony White Beans and Swiss Chard",
+  "description": "Lemony white beans and Swiss chard simmer in one pan with shallot, garlic, and red pepper flakes, then finish with water and lemon juice. Prep takes 10 minutes and cooking takes 20 minutes. Ready in 30 min. Serves 3.",
+  "datePublished": "2026-12-29",
+  "yield": "3 servings",
+  "yieldLabel": "3 servings",
+  "yieldCount": 3,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 20 minutes, on the stovetop over medium heat, then medium-low heat, then medium heat.",
+  "tags": ["Quick dinners"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["vegan", "white beans", "swiss chard", "one pan"],
+  "ingredients": [
+    { "amount": "2 Tbsp", "item": "olive oil" },
+    { "amount": "1 large", "item": "shallot, finely diced" },
+    { "amount": "4 large", "item": "garlic cloves, minced" },
+    { "amount": "1/2 tsp", "item": "red pepper flakes" },
+    { "amount": "1 bunch", "item": "Swiss chard, chopped" },
+    { "amount": "1 15 oz can", "item": "white beans, drained and rinsed" },
+    { "amount": "1/2 tsp", "item": "sea salt" },
+    { "amount": "3/4 cup", "item": "water" },
+    { "amount": "1 Tbsp", "item": "lemon juice" }
+  ],
+  "steps": [
+    "Heat 2 Tbsp olive oil in a Dutch oven over medium heat and sauté 1 large shallot, finely diced, for 1 minute.",
+    "Lower to medium-low heat and sauté 4 large garlic cloves, minced, and 1/2 tsp red pepper flakes for 1 minute.",
+    "Return to medium heat and toss in 1 bunch Swiss chard, chopped; once it begins to wilt, stir in 1 15 oz can white beans, drained and rinsed, and 1/2 tsp sea salt.",
+    "Add 3/4 cup water and 1 Tbsp lemon juice, cover, and simmer for 15 minutes or until the greens are tender and most of the water has evaporated, leaving a little sauce."
+  ],
+  "notes": [
+    "Lower the heat to medium-low before adding the garlic and red pepper flakes, cook for 1 minute, then return to medium heat to wilt the Swiss chard.",
+    "Water and lemon juice go in together before covering the pan, so the flavors meld while the beans and greens lightly simmer and soften. Stop when the mixture is a bit saucy but most of the water has evaporated.",
+    "Serve on its own or with grains such as quinoa or rice, or with vegan toast.",
+    "Keeps for 3 to 4 days in the refrigerator or up to 1 month in the freezer.",
+    "Kale, mustard greens, or collard greens can replace Swiss chard. Use canned butter beans or cannellini beans for the white beans. Red pepper flakes may be reduced or omitted for less spice. Avocado oil can replace olive oil. This recipe uses olive oil, 1/2 tsp red pepper flakes, Swiss chard, and white beans.",
+    "White beans have a buttery, soft texture and neutral flavor. One bunch of chard yields about 5 cups of chopped greens.",
+    "Olive oil, shallot, garlic, red pepper flakes, Swiss chard, canned white beans, sea salt, water, and lemon juice are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "7Akrty3WWww",
+    "title": "Lemony White Beans and Swiss Chard, a Cozy One-Pan Winter Dinner",
+    "url": "https://www.youtube.com/watch?v=7Akrty3WWww",
+    "uploadDate": "2026-12-29",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "Lemony white beans and Swiss chard simmer in one pan with shallot, garlic, and red pepper flakes, then finish with water and lemon juice. Prep takes 10 minutes and cooking takes 20 minutes. Ready in 30 min. Serves 3."
+  },
+  "image": "/images/7Akrty3WWww.jpg",
+  "imageAlt": "Sage-green bowl of white beans and chopped Swiss chard with pale and reddish chard stems.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
