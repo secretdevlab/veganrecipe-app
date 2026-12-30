@@ -586,6 +586,32 @@ export const mustInclude = {
     "10 min",
     "mnQl4kcXobM",
   ],
+  "lemony-white-beans-swiss-chard": [
+    "2 Tbsp",
+    "olive oil",
+    "1 large",
+    "shallot, finely diced",
+    "4 large",
+    "garlic cloves, minced",
+    "1/2 tsp",
+    "red pepper flakes",
+    "1 bunch",
+    "Swiss chard, chopped",
+    "1 15 oz can",
+    "white beans, drained and rinsed",
+    "sea salt",
+    "3/4 cup",
+    "water",
+    "1 Tbsp",
+    "lemon juice",
+    "3 servings",
+    "10 min",
+    "20 min",
+    "30 min",
+    "15 minutes",
+    "medium-low heat",
+    "7Akrty3WWww",
+  ],
 };
 
 export const collectionMustInclude = {
@@ -626,6 +652,19 @@ export const mustExclude = {
   "maharashtrian-kanda-poha": [
     "grams & greens",
     "dassana",
+  ],
+  "lemony-white-beans-swiss-chard": [
+    "minimalist baker",
+    "salmon",
+    "eggs",
+    "chicken",
+    "nourishing",
+    "protein",
+    "calories",
+    "faceless",
+    "ai-generated",
+    "ai generated",
+    "photo disclaimer",
   ],
 };
 
