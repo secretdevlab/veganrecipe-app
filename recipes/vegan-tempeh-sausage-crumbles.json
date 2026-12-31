@@ -1,0 +1,62 @@
+{
+  "slug": "vegan-tempeh-sausage-crumbles",
+  "title": "Vegan Tempeh Sausage Crumbles",
+  "description": "Vegan tempeh sausage crumbles pulse tempeh with fennel seeds, thyme, and smoked paprika, then brown in a cast iron skillet and finish with tamari and maple syrup. Prep takes 5 minutes and cooking takes 10 minutes. Ready in 15 min. Serves 3.",
+  "datePublished": "2026-12-30",
+  "yield": "3 servings",
+  "yieldLabel": "3 servings",
+  "yieldCount": 3,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT15M",
+  "totalLabel": "15 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 10 minutes, on the stovetop over medium-high heat.",
+  "tags": ["Quick dinners"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["vegan", "tempeh", "fennel", "smoked paprika"],
+  "ingredients": [
+    { "amount": "1 8 oz package", "item": "tempeh" },
+    { "amount": "1 1/2 tsp", "item": "fennel seeds" },
+    { "amount": "1 tsp", "item": "dried thyme" },
+    { "amount": "1 tsp", "item": "smoked paprika" },
+    { "amount": "1/2 tsp", "item": "garlic powder" },
+    { "amount": "1/2 tsp", "item": "sea salt" },
+    { "amount": "1/4 tsp", "item": "red pepper flakes" },
+    { "amount": "2 Tbsp", "item": "avocado oil" },
+    { "amount": "1 Tbsp", "item": "tamari" },
+    { "amount": "2 tsp", "item": "maple syrup" }
+  ],
+  "steps": [
+    "Cut 1 8 oz package tempeh into 1-inch cubes.",
+    "Pulse the tempeh with 1 1/2 tsp fennel seeds, 1 tsp dried thyme, 1 tsp smoked paprika, 1/2 tsp garlic powder, 1/2 tsp sea salt, and 1/4 tsp red pepper flakes in a food processor with the lid securely locked for about 15 seconds, stopping at chunky crumbles.",
+    "Heat 2 Tbsp avocado oil in a hot large cast iron skillet over medium-high heat, spread out the crumbles, and cook undisturbed for 5 minutes.",
+    "Stir and cook for 2 more minutes, then turn off the heat and mix in 1 Tbsp tamari and 2 tsp maple syrup."
+  ],
+  "notes": [
+    "Do not over-process the tempeh; stop at chunky crumbles because it breaks down further in the skillet. Keep the food processor lid securely locked while it runs.",
+    "Leave the crumbles undisturbed so they brown on the underside, then stir to toast them evenly.",
+    "Serve right away as a pizza topping, in pasta dishes, or in tacos or burritos.",
+    "Keeps for 3 to 4 days in the refrigerator or up to 1 month in the freezer.",
+    "Olive oil can replace avocado oil. Red pepper flakes may be increased to 1/2 tsp for more heat. This recipe uses avocado oil and 1/4 tsp red pepper flakes.",
+    "Italian-inspired only. This is a vegan swap using spices such as fennel and paprika; it is not presented as a traditional Italian dish.",
+    "Tempeh is fermented soybean. Fennel seeds, dried thyme, smoked paprika, and red pepper flakes add smoky, herby flavor and subtle heat. Tamari and maple syrup go in after the heat is turned off; the maple syrup balances the flavor.",
+    "Use plain vegan tempeh and tamari without animal-derived additives. Tempeh, fennel seeds, dried thyme, smoked paprika, garlic powder, sea salt, red pepper flakes, avocado oil, tamari, and maple syrup are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "j4ebAtYhlHM",
+    "title": "Toasty Tempeh Sausage Crumbles with Fennel and Smoked Paprika",
+    "url": "https://www.youtube.com/watch?v=j4ebAtYhlHM",
+    "uploadDate": "2026-12-30",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Vegan tempeh sausage crumbles pulse tempeh with fennel seeds, thyme, and smoked paprika, then brown in a cast iron skillet and finish with tamari and maple syrup. Prep takes 5 minutes and cooking takes 10 minutes. Ready in 15 min. Serves 3."
+  },
+  "image": "/images/j4ebAtYhlHM.jpg",
+  "imageAlt": "Cream-colored bowl of browned tempeh crumbles flecked with fennel seeds and red pepper flakes.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
