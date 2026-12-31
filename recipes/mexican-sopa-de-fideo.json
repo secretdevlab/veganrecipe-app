@@ -1,0 +1,58 @@
+{
+  "slug": "mexican-sopa-de-fideo",
+  "title": "Vegan Mexican Sopa de Fideo",
+  "description": "Vegan Mexican sopa de fideo toasts fideo noodles in oil, then simmers them in a blended tomato, garlic, and onion broth. Prep takes 15 minutes and cooking takes 16 minutes. Ready in 31 min. Serves 4.",
+  "datePublished": "2026-12-30",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT15M",
+  "prepLabel": "15 min",
+  "cookTime": "PT16M",
+  "cookLabel": "16 min",
+  "totalTime": "PT31M",
+  "totalLabel": "31 min",
+  "timeSummary": "Prep takes 15 minutes and cooking takes 16 minutes, on the stovetop over medium-low heat, then brought to a boil, then reduced to medium-low heat.",
+  "tags": ["World dishes", "Soups"],
+  "cuisine": "Mexican",
+  "category": "Soup",
+  "keywords": ["vegan", "sopa de fideo", "fideo", "tomato noodle soup"],
+  "ingredients": [
+    { "amount": "2 Tbsp", "item": "vegetable oil" },
+    { "amount": "8 oz", "item": "fideo noodles" },
+    { "amount": "10 oz", "item": "canned tomatoes" },
+    { "amount": "1 large", "item": "garlic clove" },
+    { "amount": "1/2 cup", "item": "chopped white onion" },
+    { "amount": "6 cups", "item": "vegan vegetable broth" },
+    { "amount": "1/2 Tbsp", "item": "salt" },
+    { "amount": "1/2 tsp", "item": "black pepper" }
+  ],
+  "steps": [
+    "Blend 10 oz canned tomatoes, 1 large garlic clove, and 1/2 cup chopped white onion until smooth with the blender lid locked on, then strain through a colander into a bowl.",
+    "Heat 2 Tbsp vegetable oil in a Dutch oven over medium-low heat and toast 8 oz fideo noodles for 3 to 4 minutes, stirring often, until light golden brown.",
+    "Pour in the strained tomato mixture and cook for 1 minute.",
+    "Stir in 6 cups vegan vegetable broth, bring to a boil, then reduce to medium-low, cover, and simmer for 8 minutes until the noodles are tender; season with 1/2 Tbsp salt and 1/2 tsp black pepper to taste."
+  ],
+  "notes": [
+    "Toast the dry fideo in oil, moving the noodles constantly, until golden brown before adding any liquid; watch closely because the noodles can go from golden to burnt quickly.",
+    "Serve with warm corn tortillas, or top with diced avocado and lime wedges.",
+    "Refrigerate leftovers in an airtight container for up to 4 to 5 days, or freeze for up to 3 weeks.",
+    "If fideo or vermicelli is unavailable, use angel hair pasta cut into 1-inch pieces and reduce the cooking time because it cooks faster. For a brothier soup, add more broth.",
+    "Sopa de fideo is a traditional Mexican soup of thin noodles in a tomato broth. The pasta starts by being toasted in oil rather than boiled directly in water. The preparation is similar to traditional red rice, but sopa de fideo stays brothy.",
+    "Use plain wheat fideo and check the label for egg. Use vegan vegetable broth and check the label to confirm no animal-derived ingredients. Vegetable oil, fideo noodles, canned tomatoes, garlic, white onion, vegan vegetable broth, salt, and black pepper are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "YTV9RLyFevA",
+    "title": "Mexico's Sopa de Fideo Toasts the Noodles Before Adding Broth",
+    "url": "https://www.youtube.com/watch?v=YTV9RLyFevA",
+    "uploadDate": "2026-12-30",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Vegan Mexican sopa de fideo toasts fideo noodles in oil, then simmers them in a blended tomato, garlic, and onion broth. Prep takes 15 minutes and cooking takes 16 minutes. Ready in 31 min. Serves 4."
+  },
+  "image": "/images/YTV9RLyFevA.jpg",
+  "imageAlt": "Blue bowl of tomato noodle soup filled with thin toasted fideo in a red broth.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
