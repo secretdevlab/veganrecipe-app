@@ -1,0 +1,61 @@
+{
+  "slug": "tofu-scramble",
+  "title": "Vegan Tofu Scramble",
+  "description": "Vegan tofu scramble crumbles extra-firm tofu into a skillet with softened onion and coats it in a whisked almond milk, nutritional yeast, and turmeric sauce. Prep takes 5 minutes and cooking takes 13 minutes. Ready in 18 min. Serves 4.",
+  "datePublished": "2026-12-30",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT13M",
+  "cookLabel": "13 min",
+  "totalTime": "PT18M",
+  "totalLabel": "18 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 13 minutes, on the stovetop over medium heat, then low heat.",
+  "tags": ["Breakfast"],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": ["vegan", "tofu scramble", "scrambled tofu", "turmeric", "nutritional yeast"],
+  "ingredients": [
+    { "amount": "14 oz", "item": "extra-firm tofu" },
+    { "amount": "1/2 cup", "item": "diced yellow onion" },
+    { "amount": "1 Tbsp", "item": "extra-virgin olive oil" },
+    { "amount": "1/3 cup", "item": "unsweetened almond milk" },
+    { "amount": "2 Tbsp", "item": "nutritional yeast" },
+    { "amount": "2", "item": "garlic cloves, minced" },
+    { "amount": "1/2 tsp", "item": "Dijon mustard" },
+    { "amount": "1/4 tsp", "item": "ground turmeric" },
+    { "amount": "1/4 tsp", "item": "ground cumin" },
+    { "amount": "1/2 tsp", "item": "sea salt" },
+    { "amount": "1 pinch", "item": "black pepper" }
+  ],
+  "steps": [
+    "Whisk 1/3 cup almond milk, 2 Tbsp nutritional yeast, 2 minced garlic cloves, 1/2 tsp Dijon mustard, 1/4 tsp turmeric, 1/4 tsp cumin, and 1/2 tsp sea salt.",
+    "Heat 1 Tbsp olive oil in a large skillet over medium heat; add 1 pinch black pepper and 1/2 cup diced yellow onion, and cook for about 5 minutes until soft.",
+    "Pat 14 oz extra-firm tofu dry, crumble it, and add it to the skillet; cook for 3 to 5 minutes until thoroughly heated.",
+    "Reduce to low heat, stir in the whisked sauce, and cook for 3 minutes, stirring occasionally."
+  ],
+  "notes": [
+    "There's no need to press the tofu for this scramble; simply pat the extra-firm tofu dry and crumble it. Extra-firm tofu stays soft but doesn't fall apart as it cooks.",
+    "Serve on its own or with toast; optional sides include hot sauce and avocado.",
+    "Store leftovers in an airtight container in the refrigerator for up to 3 days. Reheat in the microwave.",
+    "Swap the unsweetened almond milk for another non-dairy milk, such as oat milk or soy milk. Optional vegetables: sauté mushrooms or peppers with the onion, or add diced zucchini, small broccoli florets, or chopped kale with the tofu.",
+    "Ground turmeric gives the tofu scramble its bright yellow color. Nutritional yeast combined with a little Dijon mustard gives the scramble a savory flavor. The finished scramble is soft and creamy; the whisked almond milk mixture gives it flavor and a soft texture. It cooks in one pan.",
+    "Use plain extra-firm tofu and Dijon mustard without wine. Extra-firm tofu, yellow onion, extra-virgin olive oil, unsweetened almond milk, nutritional yeast, garlic, Dijon mustard, ground turmeric, ground cumin, sea salt, and black pepper are all plant-based."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "3XEzwQ9bOoo",
+    "title": "Tofu Scramble Recipe (Soft, Creamy One-Pan Breakfast)",
+    "url": "https://www.youtube.com/watch?v=3XEzwQ9bOoo",
+    "uploadDate": "2026-12-30",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Vegan tofu scramble crumbles extra-firm tofu into a skillet with softened onion and coats it in a whisked almond milk, nutritional yeast, and turmeric sauce. Prep takes 5 minutes and cooking takes 13 minutes. Ready in 18 min. Serves 4."
+  },
+  "image": "/images/3XEzwQ9bOoo.jpg",
+  "imageAlt": "Orange plate of yellow tofu scramble with diced onion and black pepper on light wood.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}

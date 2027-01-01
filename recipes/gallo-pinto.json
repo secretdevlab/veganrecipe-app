@@ -1,0 +1,59 @@
+{
+  "slug": "gallo-pinto",
+  "title": "Vegan Costa Rican Gallo Pinto",
+  "description": "Vegan Costa Rican gallo pinto combines cooked white rice and black beans with onion, red bell pepper, cilantro, cumin, and Salsa Lizano in one skillet. Prep takes 5 minutes and cooking takes 15 minutes. Ready in 20 min. Serves 5.",
+  "datePublished": "2026-12-31",
+  "yield": "5 servings",
+  "yieldLabel": "5 servings",
+  "yieldCount": 5,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT15M",
+  "cookLabel": "15 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 15 minutes, on the stovetop over medium heat.",
+  "tags": ["World dishes", "Breakfast"],
+  "cuisine": "Costa Rican",
+  "category": "Breakfast",
+  "keywords": ["vegan", "gallo pinto", "rice and beans", "black beans", "salsa lizano"],
+  "ingredients": [
+    { "amount": "1 tsp", "item": "olive oil" },
+    { "amount": "1/4 cup", "item": "finely chopped yellow onion" },
+    { "amount": "1/4 cup", "item": "finely chopped red bell pepper" },
+    { "amount": "2 Tbsp", "item": "chopped cilantro" },
+    { "amount": "1/4 tsp", "item": "kosher salt" },
+    { "amount": "2 cups", "item": "cooked black beans" },
+    { "amount": "1/4 cup", "item": "black bean liquid" },
+    { "amount": "1 Tbsp", "item": "Salsa Lizano" },
+    { "amount": "1/4 tsp", "item": "ground cumin" },
+    { "amount": "3 cups", "item": "cooked white rice" }
+  ],
+  "steps": [
+    "Heat 1 tsp olive oil in a large skillet over medium heat; add 1/4 cup onion, 1/4 cup red bell pepper, 2 Tbsp cilantro, and 1/4 tsp kosher salt, and cook until the vegetables are soft.",
+    "Stir in 2 cups black beans, 1/4 cup bean liquid, 1 Tbsp Salsa Lizano, and 1/4 tsp cumin; bring to a boil and simmer 1 minute.",
+    "Add 3 cups cooked white rice, stir to combine, and cook 2 to 3 minutes until heated through."
+  ],
+  "notes": [
+    "Gallo pinto is made with leftover cooked rice and beans, so cook the rice and beans ahead of time. Canned black beans work; save some of their liquid.",
+    "Serve with avocado, warm corn tortillas, and/or sweet plantains.",
+    "Refrigerate in an airtight container for up to 4 days, or freeze up to 3 months.",
+    "The base is a sofrito of onion, red bell pepper, cilantro, and salt. Salsa Lizano is the traditional seasoning. Red kidney beans can replace black beans.",
+    "Gallo pinto is Costa Rican and Central American rice and beans, eaten for breakfast.",
+    "Check the Salsa Lizano label. Olive oil, onion, red bell pepper, cilantro, kosher salt, black beans, bean liquid, Salsa Lizano, ground cumin, and white rice are plant-based. Do not substitute Worcestershire unless it is labeled vegan."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "EBUL4LDRRLg",
+    "title": "Gallo Pinto Recipe (Costa Rican Rice and Beans)",
+    "url": "https://www.youtube.com/watch?v=EBUL4LDRRLg",
+    "uploadDate": "2026-12-31",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Vegan Costa Rican gallo pinto combines cooked white rice and black beans with onion, red bell pepper, cilantro, cumin, and Salsa Lizano in one skillet. Prep takes 5 minutes and cooking takes 15 minutes. Ready in 20 min. Serves 5."
+  },
+  "image": "/images/EBUL4LDRRLg.jpg",
+  "imageAlt": "Beige bowl of rice and black beans with diced red bell pepper and chopped cilantro on light wood.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
