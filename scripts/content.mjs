@@ -343,6 +343,26 @@ function assertImagePath(image, where, root) {
   if (!existsSync(imageFile)) fail(`${where} is missing ${imageFile}`);
 }
 
+function normalizeCatalogVideo(raw, fileName, root) {
+  const video = normalizeVideo(raw, fileName);
+  if (video.id !== fileName.replace(/\.json$/, "")) fail(`${fileName} id must match the file name`);
+  const imageFile = join(root, "assets", "images", `${video.id}.jpg`);
+  if (!existsSync(imageFile)) fail(`${fileName} is missing ${imageFile}`);
+  assertPublicCopy(video, fileName);
+  return video;
+}
+
+function loadUnavailable(root) {
+  const file = join(root, "videos", "_unavailable.json");
+  if (!existsSync(file)) return [];
+  const data = JSON.parse(readFileSync(file, "utf8"));
+  if (!Array.isArray(data)) fail("videos/_unavailable.json must be an array of video ids");
+  for (const id of data) {
+    if (!VIDEO_ID.test(id)) fail(`videos/_unavailable.json has an invalid id ${id}`);
+  }
+  return data;
+}
+
 function normalizeCollection(raw, fileName, recipes) {
   assertKeys(raw, COLLECTION_KEYS, fileName);
   const required = [
@@ -429,9 +449,20 @@ export function loadAll(root) {
       fail(`${recipe.slug} points at missing collection ${recipe.collection}`);
     }
   }
+  const videos = readJsonFiles(join(root, "videos"))
+    .map(({ name, data }) => normalizeCatalogVideo(data, name, root))
+    .sort((a, b) => b.uploadDate.localeCompare(a.uploadDate) || a.title.localeCompare(b.title));
+  const videoIds = new Set();
+  for (const video of videos) {
+    if (videoIds.has(video.id)) fail(`duplicate catalog video ${video.id}`);
+    videoIds.add(video.id);
+  }
+  const unavailable = loadUnavailable(root);
   return {
     site,
     recipes: recipes.sort(compareRecipes),
     collections,
+    videos,
+    unavailable,
   };
 }

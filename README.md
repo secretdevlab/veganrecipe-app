@@ -23,6 +23,21 @@ python3 -m http.server 4173 -d _site
 
 `scripts/check.mjs` fails the build if a page drops a locked amount, the JSON-LD does not match the recipe file, a banned phrase appears, or a temperature is not Fahrenheit then Celsius.
 
+## YouTube sync
+
+`.github/workflows/sync-youtube.yml` runs once a day and can also be started by hand. It reads the channel RSS feed, adds new public videos to `videos/`, downloads thumbnails into `assets/images/<videoId>.jpg`, and writes a video page at `/videos/<videoId>/` when the site does not already have a recipe or collection page for that upload.
+
+Recipe JSON stays manual. The sync does not create recipe pages from a YouTube description and does not edit locked recipe files.
+
+The RSS feed only lists the newest videos. An older video is removed only after an availability check confirms it is deleted, private, or otherwise unavailable. Timeouts, rate limits, and other temporary errors leave the existing entry in place. If a removed video is still named on a recipe, collection, or blog page, that page keeps its written content and shows that the video is no longer available.
+
+When the sync commits to `main`, the same workflow rebuilds and deploys GitHub Pages. A push that uses `GITHUB_TOKEN` does not start the separate Pages workflow.
+
+```bash
+node scripts/sync-youtube.mjs --dry-run
+node --test scripts/sync-youtube.test.mjs
+```
+
 ## Add a recipe
 
 After a video is uploaded, add one JSON file and one image. Do not edit the HTML. The next build picks the file up.
@@ -170,4 +185,4 @@ These addresses are GitHub Pages' documented anycast addresses: [Managing a cust
 
 ## Layout
 
-Recipes live in `recipes/`. Shared video pages live in `collections/`. Thumbnails live in `assets/images/`. Fonts are self-hosted under `assets/fonts/` (Fraunces and Outfit, SIL Open Font License; see the `OFL-*.txt` files). `scripts/build.mjs` writes the HTML, sitemap, robots.txt, and CNAME. `site.json` holds the channel URL and the category list.
+Recipes live in `recipes/`. Shared video pages live in `collections/`. The public video catalog lives in `videos/`. Thumbnails live in `assets/images/`. Fonts are self-hosted under `assets/fonts/` (Fraunces and Outfit, SIL Open Font License; see the `OFL-*.txt` files). `scripts/build.mjs` writes the HTML, sitemap, robots.txt, and CNAME. `site.json` holds the channel URL and the category list.

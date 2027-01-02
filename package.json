@@ -6,7 +6,10 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
-    "preview": "node scripts/build.mjs && python3 -m http.server 4173 -d _site"
+    "preview": "node scripts/build.mjs && python3 -m http.server 4173 -d _site",
+    "sync": "node scripts/sync-youtube.mjs",
+    "sync:dry": "node scripts/sync-youtube.mjs --dry-run",
+    "test": "node --test scripts/sync-youtube.test.mjs"
   },
   "engines": {
     "node": ">=20"
