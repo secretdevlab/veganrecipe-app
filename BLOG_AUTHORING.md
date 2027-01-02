@@ -27,7 +27,7 @@ tags:
 hero: /blog/images/your-image.png
 heroAlt: What the picture shows.
 youtube:
-  - 2s23_wuJlMc
+  - MwxmAEAeliE
 recipes:
   - chana-masala
 tools:

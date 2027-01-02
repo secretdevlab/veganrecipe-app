@@ -16,6 +16,7 @@ youtube:
   - m4j-mbEryzk
   - 9whDrXnudx4
 recipes:
+  - coconut-rice-pudding
   - chocolate-peanut-smoothie
   - vegan-cinnamon-rolls
 tools:

@@ -18,6 +18,7 @@ recipes:
   - chana-masala
   - peanut-tofu-bowl
   - vegan-pesto-pasta
+  - garlic-sesame-noodles
   - mujaddara
   - red-lentil-soup
 tools:

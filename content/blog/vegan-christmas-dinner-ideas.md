@@ -15,9 +15,13 @@ youtube:
   - EpAXy8QHU7Y
   - Y3VdOcH5L80
   - VTmcgrVXXhw
+  - UgHR0HaJRoU
 recipes:
   - tomato-basil-bruschetta
   - red-lentil-soup
+  - sticky-maple-tempeh
+  - batata-harra
+  - vegan-puff-pastry-christmas-tree
   - vegan-cinnamon-rolls
 tools:
   - name: Lodge 12-inch cast iron skillet

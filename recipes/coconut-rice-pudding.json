@@ -1,0 +1,76 @@
+{
+  "slug": "coconut-rice-pudding",
+  "title": "Coconut Rice Pudding",
+  "description": "Creamy coconut rice pudding with no dairy, cooked in light coconut milk and ready in about 25 minutes. Arborio rice simmers until soft, thick, and creamy with cinnamon, vanilla, maple syrup, and orange zest. It serves 4.",
+  "datePublished": "2026-12-18",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT20M",
+  "cookLabel": "20 min",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 20 minutes.",
+  "tags": [
+    "Sweets"
+  ],
+  "category": "Dessert",
+  "keywords": [
+    "vegan",
+    "rice pudding",
+    "coconut milk",
+    "arborio rice"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "2 cups light coconut milk"
+    },
+    {
+      "amount": "",
+      "item": "3/4 cup arborio rice"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp pure maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp ground cinnamon"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp vanilla extract"
+    },
+    {
+      "amount": "",
+      "item": "2 tsp orange zest"
+    },
+    {
+      "amount": "",
+      "item": "1/2 cup water, only if needed"
+    }
+  ],
+  "steps": [
+    "In a medium saucepan, combine 2 cups light coconut milk, 1/2 tsp ground cinnamon, 1/2 tsp vanilla extract, and 2 tbsp pure maple syrup. Set over medium-high heat and bring to a light boil.",
+    "Lower the heat to medium-low, add 3/4 cup arborio rice, and stir.",
+    "Stir every couple of minutes until the rice is soft and the pudding is thick and creamy, about 20 minutes. If the pudding is thick but the rice is still a little firm, stir in up to 1/2 cup water and keep cooking on medium-low.",
+    "Stir in 2 tsp orange zest. Spoon into bowls and serve warm."
+  ],
+  "notes": [
+    "Light coconut milk replaces dairy milk and cream. Check that the light coconut milk has no dairy additives, and use pure vanilla extract."
+  ],
+  "video": {
+    "id": "S1yyblK7JYc",
+    "title": "Creamy Coconut Rice Pudding in 25 Minutes | No Dairy",
+    "url": "https://www.youtube.com/watch?v=S1yyblK7JYc",
+    "uploadDate": "2026-12-18",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Creamy coconut rice pudding with no dairy, cooked in light coconut milk and ready in about 25 minutes. Arborio rice simmers until soft, thick, and creamy with cinnamon, vanilla, maple syrup, and orange zest. It serves 4."
+  },
+  "image": "/images/S1yyblK7JYc.jpg",
+  "imageAlt": "Video thumbnail of coconut rice pudding with cinnamon and orange zest."
+}

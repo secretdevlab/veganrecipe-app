@@ -15,6 +15,7 @@ youtube:
   - MwxmAEAeliE
 recipes:
   - mujaddara
+  - garlic-sesame-noodles
   - red-lentil-soup
   - chana-masala
 tools:

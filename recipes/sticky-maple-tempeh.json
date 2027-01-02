@@ -1,0 +1,87 @@
+{
+  "slug": "sticky-maple-tempeh",
+  "title": "Sticky Maple Tempeh",
+  "description": "Crispy-edged, glossy sticky maple tempeh in 20 minutes, with no steaming and no marinating, in one skillet. Prep takes 10 minutes, cooking takes 10 minutes, and it serves 2 as a main.",
+  "datePublished": "2026-12-18",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 10 minutes.",
+  "temperatures": [
+    "375°F (190°C)",
+    "212°F (100°C)"
+  ],
+  "tags": [
+    "Quick dinners"
+  ],
+  "category": "Main course",
+  "keywords": [
+    "vegan",
+    "tempeh",
+    "maple syrup",
+    "one skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "",
+      "item": "1 block (8 oz / 227 g) plain soy tempeh, cut into 1-inch cubes"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp soy sauce or tamari"
+    },
+    {
+      "amount": "",
+      "item": "2 tbsp pure maple syrup"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp rice vinegar"
+    },
+    {
+      "amount": "",
+      "item": "1 clove garlic, minced"
+    },
+    {
+      "amount": "",
+      "item": "1/2 tsp smoked paprika"
+    },
+    {
+      "amount": "",
+      "item": "1/4 tsp ground ginger"
+    },
+    {
+      "amount": "",
+      "item": "2 green onions, thinly sliced"
+    },
+    {
+      "amount": "",
+      "item": "1 tbsp olive or avocado oil"
+    }
+  ],
+  "steps": [
+    "Cut 8 oz tempeh into 1-inch cubes. Whisk the soy sauce or tamari, pure maple syrup, rice vinegar, minced garlic, smoked paprika, and ground ginger in a small bowl.",
+    "Heat 1 tbsp oil in a skillet over medium-high heat, about 375°F (190°C). Brown the tempeh cubes in a single layer, turning, 6 to 8 minutes until golden on several sides.",
+    "Pour in the glaze and toss 2 to 3 minutes, simmering about 212°F (100°C), until thick, sticky, and glossy. Take off the heat and top with thinly sliced green onions."
+  ],
+  "notes": [
+    "Use plain soy tempeh, vegan soy sauce or tamari, pure maple syrup (not pancake syrup), and rice vinegar with no added honey."
+  ],
+  "video": {
+    "id": "EpAXy8QHU7Y",
+    "title": "Sticky Maple Tempeh — Crisp, Glossy & Ready in One Skillet",
+    "url": "https://www.youtube.com/watch?v=EpAXy8QHU7Y",
+    "uploadDate": "2026-12-18",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Crispy-edged, glossy sticky maple tempeh in 20 minutes, with no steaming and no marinating, in one skillet. Prep takes 10 minutes, cooking takes 10 minutes, and it serves 2 as a main."
+  },
+  "image": "/images/EpAXy8QHU7Y.jpg",
+  "imageAlt": "Video thumbnail of sticky maple tempeh with green onions."
+}
