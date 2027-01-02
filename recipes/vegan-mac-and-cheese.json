@@ -1,0 +1,59 @@
+{
+  "slug": "vegan-mac-and-cheese",
+  "title": "Vegan Mac and Cheese",
+  "description": "Creamy golden sauce coats every bite of elbow pasta in this vegan mac and cheese, ready on the stovetop in 20 minutes without packaged vegan cheese. Prep takes 10 minutes and cooking takes 10 minutes. Ready in 20 min. Serves 8.",
+  "datePublished": "2027-01-01",
+  "yield": "8 servings",
+  "yieldLabel": "8 servings",
+  "yieldCount": 8,
+  "prepTime": "PT10M",
+  "prepLabel": "10 min",
+  "cookTime": "PT10M",
+  "cookLabel": "10 min",
+  "totalTime": "PT20M",
+  "totalLabel": "20 min",
+  "timeSummary": "Prep takes 10 minutes and cooking takes 10 minutes, on the stovetop. Cashews soak for 5 minutes in boiling water at 212°F (100°C) while the pasta cooks; final mixing is off the heat.",
+  "temperatures": ["212°F (100°C)"],
+  "tags": ["Quick dinners"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["vegan", "mac and cheese", "elbow pasta", "nutritional yeast", "cashews"],
+  "ingredients": [
+    { "amount": "1 1/2 cups", "item": "raw cashews" },
+    { "amount": "12 oz", "item": "elbow pasta" },
+    { "amount": "1 cup", "item": "water" },
+    { "amount": "3 Tbsp", "item": "fresh lemon juice" },
+    { "amount": "1/2 cup", "item": "nutritional yeast" },
+    { "amount": "1/4 tsp", "item": "turmeric" },
+    { "amount": "1/2 tsp", "item": "garlic powder" },
+    { "amount": "1 1/2 tsp", "item": "salt" }
+  ],
+  "steps": [
+    "Cover 1 1/2 cups raw cashews with boiling water for 5 minutes while boiling 12 oz elbow pasta according to package directions.",
+    "Drain the cashews and blend with 1 cup water, 3 Tbsp lemon juice, 1/2 cup nutritional yeast, 1/4 tsp turmeric, 1/2 tsp garlic powder, and 1 1/2 tsp salt.",
+    "Drain the pasta, return it to the pot, and stir in the sauce until thickened; serve immediately."
+  ],
+  "notes": [
+    "Use freshly squeezed lemon juice rather than bottled lemon juice for better flavor.",
+    "You will also need boiling water to soak the cashews and water to boil the pasta; both are drained off.",
+    "Pair with vegetables or a salad. Optional add-ins include thawed frozen green peas, roasted broccoli, roasted brussels sprouts, roasted cauliflower, roasted asparagus, or cooked kale.",
+    "Leftovers last 3 to 4 days in the refrigerator. Add warm water a few tablespoons at a time and stir if the sauce becomes too thick; reheat leftovers in the microwave.",
+    "Garlic powder can be replaced with a little onion powder.",
+    "Nutritional yeast adds cheesiness to the sauce. A quarter teaspoon of turmeric is mostly for color. The sauce thickens as it sits, even after 20 minutes. Avoid overcooking the pasta.",
+    "Use dry pasta whose label contains no egg or dairy. Use plain nutritional yeast labeled vegan. Raw cashews, fresh lemon juice, water, salt, and spices are plant-based or mineral."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "9vJpiJ3EgFw",
+    "title": "Vegan Mac and Cheese Recipe (Easy 20-Minute Stovetop Pasta)",
+    "url": "https://www.youtube.com/watch?v=9vJpiJ3EgFw",
+    "uploadDate": "2027-01-01",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "Creamy golden sauce coats every bite of elbow pasta in this vegan mac and cheese, ready on the stovetop in 20 minutes without packaged vegan cheese. Prep takes 10 minutes and cooking takes 10 minutes. Ready in 20 min. Serves 8."
+  },
+  "image": "/images/9vJpiJ3EgFw.jpg",
+  "imageAlt": "Green bowl of elbow pasta coated in golden-yellow sauce on a light linen cloth.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}

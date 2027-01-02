@@ -1,0 +1,57 @@
+{
+  "slug": "vegan-tomato-soup",
+  "title": "Vegan Tomato Soup",
+  "description": "Vegan tomato soup is silky and creamy from raw cashews blended right into the soup, with no dairy at all. 1 tsp organic granulated sugar is stirred in at the end to cut the acidity of the tomatoes a little. Prep takes 5 minutes and cooking takes 25 minutes. Ready in 30 min. Serves 4.",
+  "datePublished": "2026-12-31",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "prepTime": "PT5M",
+  "prepLabel": "5 min",
+  "cookTime": "PT25M",
+  "cookLabel": "25 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "Prep takes 5 minutes and cooking takes 25 minutes, on the stovetop over medium heat, then lower heat to simmer.",
+  "tags": ["Quick dinners", "Soups"],
+  "cuisine": null,
+  "category": "Soup",
+  "keywords": ["vegan", "tomato soup", "cashews", "dairy-free"],
+  "ingredients": [
+    { "amount": "2 Tbsp", "item": "olive oil" },
+    { "amount": "1 medium", "item": "sweet onion, chopped" },
+    { "amount": "28 oz", "item": "canned crushed tomatoes" },
+    { "amount": "2 cups", "item": "vegetable broth" },
+    { "amount": "1/2 cup", "item": "raw cashews" },
+    { "amount": "1/2 tsp", "item": "salt" },
+    { "amount": "1 tsp", "item": "organic granulated sugar" }
+  ],
+  "steps": [
+    "Heat 2 Tbsp olive oil in a large pot over medium heat and sauté the chopped onion for 4 to 5 minutes until soft.",
+    "Add 28 oz crushed tomatoes and 2 cups vegetable broth; bring to a boil, then simmer about 20 minutes.",
+    "Turn off the heat and blend the soup with 1/2 cup raw cashews until smooth; return to the pot and stir in the salt and sugar."
+  ],
+  "notes": [
+    "Use good-quality canned tomatoes rather than the cheapest generic ones for the best tomato soup.",
+    "Transfer hot soup to the blender carefully and keep the blender lid securely on while blending; use a towel to protect against splatters.",
+    "Serve with salad, croutons, a loaf of bread, or dip a vegan grilled cheese into it.",
+    "Store leftovers in the refrigerator for 4 days. It freezes very well.",
+    "For tomato basil soup, add about 1/2 cup of fresh basil leaves to the blender and blend with the other ingredients. For a nut-free version, replace the cashews with 1/2 cup canned coconut milk, or unsweetened soy, hemp, or oat milk, and blend with an immersion blender.",
+    "The soup is made without dairy; cashews are blended into it for a silky smooth texture. 1 tsp sugar is stirred in at the end to cut the acidity a little.",
+    "Use plain canned tomatoes and vegetable broth labeled vegan; check labels for animal-derived additives. Use certified-vegan organic granulated sugar. Olive oil, sweet onion, cashews, and salt are plant-based or mineral."
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "xkb5_BPHXO8",
+    "title": "Vegan Tomato Soup Recipe (Creamy and Dairy-Free)",
+    "url": "https://www.youtube.com/watch?v=xkb5_BPHXO8",
+    "uploadDate": "2026-12-31",
+    "duration": "PT46S",
+    "type": "short",
+    "description": "Vegan tomato soup is silky and creamy from raw cashews blended right into the soup, with no dairy at all. 1 tsp organic granulated sugar is stirred in at the end to cut the acidity of the tomatoes a little. Prep takes 5 minutes and cooking takes 25 minutes. Ready in 30 min. Serves 4."
+  },
+  "image": "/images/xkb5_BPHXO8.jpg",
+  "imageAlt": "White bowl of smooth orange-red tomato soup on a light linen cloth.",
+  "imageWidth": 720,
+  "imageHeight": 1280
+}
